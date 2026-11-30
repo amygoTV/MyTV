@@ -377,56 +377,7 @@
             "filterable":1,
             "changeable":1
         },
-        {
-            "key":"索尼资源",
-            "name":"索尼┃资源",
-            "type":1,
-            "api":"https://suoniapi.com/api.php/provide/vod/from/snm3u8/",
-            "categories":[
-                "电影",
-                "电视剧",
-                "连续剧",
-                "综艺",
-                "动漫",
-                "短剧",
-                "动作片",
-                "喜剧片",
-                "爱情片",
-                "科幻片",
-                "恐怖片",
-                "剧情片",
-                "战争片",
-                "国产剧",
-                "欧美剧",
-                "韩剧",
-                "日剧",
-                "港剧",
-                "台剧",
-                "泰剧",
-                "海外剧",
-                "纪录片",
-                "大陆综艺",
-                "日韩综艺",
-                "港台综艺",
-                "欧美综艺",
-                "国产动漫",
-                "日韩动漫",
-                "欧美动漫",
-                "动画片",
-                "港台动漫",
-                "海外动漫",
-                "演唱会",
-                "影视解说",
-                "体育赛事",
-                "篮球",
-                "足球",
-                "预告片",
-                "斯诺克"
-            ],
-            "searchable":1,
-            "quickSearch":1
-        },
-        {
+                {
             "key":"csp_Sp360",
             "name":"360影视┃弹幕",
             "type":3,
@@ -509,23 +460,23 @@
             "key":"暴風",
             "name":"暴風",
             "type":1,
-            "api":"https://bfzyapi.com/api.php/provide/vod",
+            "api":"https://bfzy2.tv/api.php/provide/vod/",
             "searchable":1,
             "changeable":1
         },
         {
-            "key":"索尼",
-            "name":"索尼 ",
+            "key":"闪电",
+            "name":"闪电",
             "type":1,
-            "api":"https://suoniapi.com/api.php/provide/vod",
+            "api":"https://xsd.sdzyapi.com/api.php/provide/vod",
             "searchable":1,
             "changeable":1
         },
         {
-            "key":"快帆",
-            "name":"快帆",
+            "key":"无尽",
+            "name":"无尽",
             "type":1,
-            "api":"https://api.kuaifan.tv/api.php/provide/vod",
+            "api":"https://api.wujinapi.net/api.php/provide/vod/",
             "searchable":1,
             "changeable":1
         },
@@ -533,7 +484,7 @@
             "key":"量子",
             "name":"量子",
             "type":0,
-            "api":"https://cj.lziapi.com/api.php/provide/vod/",
+            "api":"https://lzizy1.com/api.php/provide/vod/",
             "playerType":1,
             "searchable":1,
             "changeable":1
@@ -542,7 +493,7 @@
             "key":"非凡",
             "name":"非凡",
             "type":0,
-            "api":"http://cj.ffzyapi.com/api.php/provide/vod/",
+            "api":"https://api.ffzyapi.com/api.php/provide/vod/",
             "playerType":1,
             "searchable":1,
             "changeable":1,
@@ -628,8 +579,140 @@
             "changeable":0,
             "timeout":30,
             "ext":"./json/tokenm.json"
-        }
-    ],
+        },
+    {
+      "key": "无限采集",
+      "name": "🎀无限┃采集",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "categories": [
+        "电影",
+        "连续剧",
+        "综艺",
+        "动漫",
+        "资讯"
+      ]
+    },
+    {
+      "key": "丫丫采集",
+      "name": "🎀丫丫┃采集",
+      "type": 1,
+      "api": "https://cj.yayazy.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "categories": [
+        "电影",
+        "电视剧",
+        "综艺",
+        "动漫"
+      ]
+    },
+    {
+      "key": "牛牛采集",
+      "name": "🎀牛牛┃采集",
+      "type": 1,
+      "api": "https://api.niuniuzy.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "categories": [
+        "电影",
+        "电视剧",
+        "综艺",
+        "动漫"
+      ]
+    },
+    {
+      "key": "第一采集",
+      "name": "🎀第一┃采集",
+      "type": 1,
+      "api": "https://caiji.diyizy.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "categories": [
+        "电影",
+        "电视剧",
+        "综艺",
+        "动漫"
+      ]
+    },
+    {
+      "key": "模都采集",
+      "name": "🎀模都┃采集",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "categories": [
+        "国产动漫",
+        "日韩动漫",
+        "欧美动漫",
+        "港台动漫",
+        "动漫电影"
+      ]
+    },
+    {
+      "key": "茅台采集",
+      "name": "🎀茅台┃采集",
+      "type": 1,
+      "api": "https://caiji.maotaizy.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "categories": [
+        "电影",
+        "连续剧",
+        "综艺片",
+        "动漫",
+        "纪录片"
+      ]
+    },
+    {
+      "key": "金鹰采集",
+      "name": "🎀金鹰┃采集",
+      "type": 1,
+      "api": "https://jyzyapi.com/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "categories": [
+        "电视剧",
+        "电影",
+        "欧美剧",
+        "香港剧",
+        "韩剧"
+      ]
+    },
+    {
+      "key": "优库采集",
+      "name": "🎀优库┃采集",
+      "type": 1,
+      "api": "https://api.ukuapi88.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1,
+      "categories": [
+        "电影",
+        "电视剧",
+        "综艺",
+        "动漫"
+      ]
+    }
+  ],
     "lives":[
         {
             "name":"TVLives",
