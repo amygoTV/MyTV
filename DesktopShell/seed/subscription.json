@@ -1,6 +1,6 @@
 {
  "sites": [
-  {
+   {
    "key": "光速影视",
    "name": "⚡光速影视｜CMS",
    "type": "cms",
@@ -52,7 +52,7 @@
     "韩剧"
    ]
   },
-  {
+   {
    "key": "红牛影视",
    "name": "🐂红牛影视｜CMS",
    "type": "cms",
@@ -104,7 +104,7 @@
     "韩剧"
    ]
   },
-  {
+   {
    "key": "虎牙采集",
    "name": "🐯虎牙采集｜CMS",
    "type": "cms",
@@ -156,7 +156,7 @@
     "马泰剧"
    ]
   },
-  {
+   {
    "key": "虎牙HLS",
    "name": "🐅虎牙HLS｜HLS",
    "type": "cms",
@@ -208,7 +208,7 @@
     "马泰剧"
    ]
   },
-  {
+   {
    "key": "量子资源",
    "name": "⚛️量子资源｜CMS",
    "type": "cms",
@@ -258,7 +258,7 @@
     "香港剧"
    ]
   },
-  {
+   {
    "key": "闪电影视",
    "name": "💫闪电影视｜CMS",
    "type": "cms",
@@ -325,7 +325,7 @@
     "韩剧"
    ]
   },
-  {
+   {
    "key": "淘片采集",
    "name": "🎞️淘片采集｜CMS",
    "type": "cms",
@@ -334,7 +334,7 @@
    "quickSearch": 1,
    "filterable": 1
   },
-  {
+   {
    "key": "短剧漫剧",
    "name": "🎬短剧漫剧｜AI原生",
    "type": "spider",
@@ -352,7 +352,7 @@
     "ratio": 1.597
    }
   },
-  {
+   {
    "key": "短剧点播",
    "name": "📺短剧点播｜CMS",
    "type": "cms",
@@ -373,7 +373,7 @@
     "漫剧"
    ]
   },
-  {
+   {
    "key": "漫剧点播",
    "name": "🎭漫剧点播｜CMS",
    "type": "cms",
@@ -390,7 +390,7 @@
     "现代都市"
    ]
   },
-  {
+   {
    "key": "看球赛事",
    "name": "⚽看球赛事｜直播",
    "type": "spider",
@@ -401,10 +401,11 @@
     "type": "list"
    }
   },
-  {
+   {
    "key": "吃瓜看球",
    "name": "🏀吃瓜看球｜直播",
    "type": "spider",
+   "timeout": 10,
    "api": "csp_LiveGzGuard",
    "searchable": 0,
    "quickSearch": 0,
@@ -412,18 +413,7 @@
     "type": "list"
    }
   },
-  {
-   "key": "比赛回放",
-   "name": "🏆比赛回放｜集锦",
-   "type": "spider",
-   "api": "csp_DoubaoGuard",
-   "searchable": 0,
-   "quickSearch": 0,
-   "style": {
-    "type": "list"
-   }
-  },
-  {
+   {
    "key": "赛事点播",
    "name": "🥅赛事点播｜CMS",
    "type": "cms",
@@ -436,28 +426,42 @@
     "其他赛事"
    ]
   },
-  {
+   {
+   "key": "比赛回放",
+   "name": "🏆比赛回放｜集锦",
+   "type": "spider",
+   "timeout": 10,
+   "api": "csp_DoubaoGuard",
+   "searchable": 0,
+   "quickSearch": 0,
+   "style": {
+    "type": "list"
+   }
+  },
+   {
    "key": "一直播",
    "name": "📱一直播｜平台",
    "type": "spider",
+   "timeout": 15,
    "api": "csp_AllliveGuard",
    "searchable": 0,
    "quickSearch": 0,
-   "ext": "uqGL1fpJNAUN8ORQgIPD+b6l+CzC2t8=",
+   "ext": "http://www.饭太硬.net/uqGL1fpJNAUN8ORQgIPD+b6l+CzC2t8=",
    "style": {
     "type": "rect",
     "ratio": 1.597
    }
   },
-  {
+   {
    "key": "少儿动漫",
    "name": "🌈少儿动漫｜巴士",
    "type": "spider",
+   "timeout": 10,
    "api": "csp_Dm84Guard",
    "searchable": 1,
    "quickSearch": 1
   },
-  {
+   {
    "key": "少儿动漫点播",
    "name": "🧸少儿动漫｜CMS",
    "type": "cms",
@@ -471,7 +475,7 @@
     "欧美动漫"
    ]
   },
-  {
+   {
    "key": "儿童启蒙",
    "name": "🧒儿童启蒙｜哔哩",
    "type": "spider",
@@ -502,7 +506,7 @@
     "学而思"
    ]
   },
-  {
+   {
    "key": "小学课堂",
    "name": "📚小学课堂｜哔哩",
    "type": "spider",
@@ -537,7 +541,7 @@
     "6年级英语"
    ]
   },
-  {
+   {
    "key": "初中课堂",
    "name": "🎓初中课堂｜哔哩",
    "type": "spider",
@@ -578,7 +582,7 @@
     "9年级化学"
    ]
   },
-  {
+   {
    "key": "高中课堂",
    "name": "🏫高中课堂｜哔哩",
    "type": "spider",
@@ -623,15 +627,20 @@
     "高中信息技术"
    ]
   },
- {
+   {
    "key": "红果短剧",
    "name": "🍎红果┃短剧",
    "type": 3,
-   "api": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/xiaosa/api/红果短剧.py",
+   "api": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/xiaosa/api/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7.py",
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 0,
-   "genre": "shortdrama"
+   "genre": "shortdrama",
+   "categories": [
+     "真人剧",
+     "漫剧",
+     "漫画"
+   ]
  }
  ],
  "lives": [

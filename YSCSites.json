@@ -369,20 +369,6 @@
       ]
     },
     {
-      "key": "赛事点播",
-      "name": "🥅赛事点播｜CMS",
-      "type": 1,
-      "api": "https://api.juliang.live/api/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "categories": [
-        "足球",
-        "篮球",
-        "其他赛事"
-      ]
-    },
-    {
       "key": "短剧漫剧",
       "name": "🎬短剧漫剧｜AI原生",
       "type": 3,
@@ -400,6 +386,21 @@
         "type": "rect",
         "ratio": 1.597
       }
+    },
+    {
+      "key": "红果短剧",
+      "name": "🍎红果┃短剧",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/xiaosa/api/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "genre": "shortdrama",
+      "categories": [
+        "真人剧",
+        "漫剧",
+        "漫画"
+      ]
     },
     {
   "key": "bili",
@@ -429,6 +430,7 @@
       "key": "吃瓜看球",
       "name": "🏀吃瓜看球｜直播",
       "type": 3,
+      "timeout": 10,
       "api": "csp_LiveGzGuard",
       "searchable": 0,
       "quickSearch": 0,
@@ -438,9 +440,24 @@
       }
     },
     {
+      "key": "赛事点播",
+      "name": "🥅赛事点播｜CMS",
+      "type": 1,
+      "api": "https://api.juliang.live/api/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 0,
+      "categories": [
+        "足球",
+        "篮球",
+        "其他赛事"
+      ]
+    },
+    {
       "key": "比赛回放",
       "name": "🏆比赛回放｜集锦",
       "type": 3,
+      "timeout": 10,
       "api": "csp_DoubaoGuard",
       "searchable": 0,
       "quickSearch": 0,
@@ -453,12 +470,13 @@
       "key": "一直播",
       "name": "📱一直播｜平台",
       "type": 3,
+      "timeout": 15,
       "api": "csp_AllliveGuard",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
       "playerType": 2,
-      "ext": "uqGL1fpJNAUN8ORQgIPD+b6l+CzC2t8=",
+      "ext": "http://www.饭太硬.net/uqGL1fpJNAUN8ORQgIPD+b6l+CzC2t8=",
       "style": {
         "type": "rect",
         "ratio": 1.597
@@ -468,10 +486,11 @@
       "key": "少儿动漫",
       "name": "🌈少儿动漫｜巴士",
       "type": 3,
+      "timeout": 10,
       "api": "csp_Dm84Guard",
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 0
+      "changeable": 1
     },
     {
       "key": "儿童启蒙",
@@ -628,16 +647,6 @@
         "高三化学",
         "高中信息技术"
       ]
-    },
-    {
-      "key": "红果短剧",
-      "name": "🍎红果┃短剧",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/xiaosa/api/红果短剧.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "genre": "shortdrama"
     }
   ],
   "lives": [
