@@ -622,7 +622,17 @@
     "高三化学",
     "高中信息技术"
    ]
-  }
+  },
+ {
+   "key": "红果短剧",
+   "name": "🍎红果┃短剧",
+   "type": 3,
+   "api": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/xiaosa/api/红果短剧.py",
+   "searchable": 1,
+   "quickSearch": 1,
+   "changeable": 0,
+   "genre": "shortdrama"
+ }
  ],
  "lives": [
   {
