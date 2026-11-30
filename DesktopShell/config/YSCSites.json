@@ -740,12 +740,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
-      "genre": "shortdrama",
-      "categories": [
-        "真人剧",
-        "漫剧",
-        "漫画"
-      ]
+      "genre": "shortdrama"
     }
   ],
   "lives": [

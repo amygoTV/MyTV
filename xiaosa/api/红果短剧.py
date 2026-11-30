@@ -6319,6 +6319,14 @@ class Spider(_BaseSpider):
             pass
         return {"class": class_list, "filters": filters, "list": vlist}
 
+    def homeVideoContent(self):
+        """影视仓首页会单独调用本方法；复用首页推荐，避免基类返回空 list。"""
+        try:
+            vlist = _hg_home_sections()
+        except Exception:
+            vlist = []
+        return {"list": vlist}
+
     def categoryContent(self, tid, pg, filter, extend):
         """走官方分类页 /category/{route}/{item}?page=N，标题取官方 series_name。"""
         try:
