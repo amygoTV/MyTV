@@ -5,7 +5,7 @@
       "key": "赛事点播",
       "name": "🥅赛事点播｜CMS",
       "type": 1,
-      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+      "api": "https://api.juliang.live/api/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,

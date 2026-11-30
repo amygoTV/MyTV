@@ -10,8 +10,8 @@
       "quickSearch": 1,
       "changeable": 0,
       "ext": {
-        "type": "video",
-        "name": "短剧",
+        "type": "http://www.饭太硬.net/video",
+        "name": "http://www.饭太硬.net/短剧",
         "danMu": false
       },
       "indexs": 0,

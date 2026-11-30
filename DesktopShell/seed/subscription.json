@@ -4,7 +4,7 @@
    "key": "光速影视",
    "name": "⚡光速影视｜CMS",
    "type": "cms",
-   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+   "api": "https://api.juliang.live/api/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
@@ -342,8 +342,8 @@
    "searchable": 1,
    "quickSearch": 1,
    "ext": {
-    "type": "video",
-    "name": "短剧",
+    "type": "http://www.饭太硬.net/video",
+    "name": "http://www.饭太硬.net/短剧",
     "danMu": false
    },
    "indexs": 0,
@@ -356,19 +356,21 @@
    "key": "短剧点播",
    "name": "📺短剧点播｜CMS",
    "type": "cms",
-   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+   "api": "https://api.juliang.live/api/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [
+    "短剧",
     "AI漫剧",
     "擦边短剧",
-    "现代都市",
-    "古装仙侠",
+    "古装仙侠短剧",
+    "年代穿越短剧",
+    "脑洞悬疑短剧",
+    "现代都市短剧",
+    "女频恋爱短剧",
     "反转爽剧",
-    "言情总裁",
-    "穿越年代",
-    "重生民国",
-    "脑洞悬疑"
+    "其他短剧",
+    "漫剧"
    ]
   },
   {
@@ -425,7 +427,7 @@
    "key": "赛事点播",
    "name": "🥅赛事点播｜CMS",
    "type": "cms",
-   "api": "https://api.guangsuapi.com/api.php/provide/vod/",
+   "api": "https://api.juliang.live/api/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "categories": [
