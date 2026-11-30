@@ -638,7 +638,7 @@
       "key": "红果短剧",
       "name": "红果 • 短剧",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/xiaosa/api/红果短剧.py",
+      "api": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/xiaosa/api/hongguo.py",
       "genre": "shortdrama"
     },
     {

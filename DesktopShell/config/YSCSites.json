@@ -736,7 +736,7 @@
       "key": "红果短剧",
       "name": "🍎红果┃短剧",
       "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/xiaosa/api/%E7%BA%A2%E6%9E%9C%E7%9F%AD%E5%89%A7.py",
+      "api": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/xiaosa/api/hongguo.py",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 0,
