@@ -6,7 +6,10 @@ import bisect
 import hashlib
 import json
 import os
-import lzma
+try:
+    import lzma
+except Exception:  # 精简运行时可能未编入 lzma
+    lzma = None
 import random
 import re
 import struct
@@ -18,7 +21,189 @@ from collections.abc import Mapping
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from typing import Any
 from urllib.parse import parse_qs, quote, urlencode, urlparse
-import requests
+# --- 兼容层：requests 缺失时用 urllib 兜底（TVBox/影视仓内置 Python 不带 requests）---
+try:
+    import requests
+except Exception:  # pragma: no cover - 取决于运行时装了哪些第三方库
+    import io as _io
+    import json as _json
+    import ssl as _ssl
+    import gzip as _gzip
+    import zlib as _zlib
+    import urllib.request as _urllib_request
+    import urllib.error as _urllib_error
+    import urllib.parse as _urllib_parse
+
+    class _RequestsRequestException(Exception):
+        pass
+
+    class _RequestsConnectionError(_RequestsRequestException):
+        pass
+
+    class _RequestsTimeout(_RequestsRequestException):
+        pass
+
+    class _RequestsHTTPError(_RequestsRequestException):
+        pass
+
+    class _CompatResponse(object):
+        """最小 requests.Response 替身：只实现本脚本用到的属性。"""
+
+        def __init__(self, status_code, headers, content, url):
+            self.status_code = status_code
+            self.headers = headers or {}
+            self.content = content or b""
+            self.url = url
+            self.encoding = None
+
+        @property
+        def text(self):
+            raw = self.content
+            enc = self.encoding or "utf-8"
+            try:
+                return raw.decode(enc, "replace")
+            except Exception:
+                return raw.decode("utf-8", "replace")
+
+        def json(self):
+            return _json.loads(self.text)
+
+        def raise_for_status(self):
+            if self.status_code >= 400:
+                raise _RequestsHTTPError("HTTP %s for %s" % (self.status_code, self.url))
+            return None
+
+        def iter_content(self, chunk_size=1):
+            data = self.content
+            if not chunk_size or chunk_size <= 0:
+                chunk_size = 8192
+            for i in range(0, len(data), chunk_size):
+                yield data[i:i + chunk_size]
+
+        def close(self):
+            pass
+
+        @property
+        def ok(self):
+            return self.status_code < 400
+
+    def _decompress_body(raw, encoding):
+        if not raw:
+            return raw
+        enc = (encoding or "").lower()
+        try:
+            if enc == "gzip":
+                return _gzip.GzipFile(fileobj=_io.BytesIO(raw)).read()
+            if enc == "deflate":
+                try:
+                    return _zlib.decompress(raw)
+                except Exception:
+                    return _zlib.decompress(raw, -zlib.MAX_WBITS)
+        except Exception:
+            return raw
+        return raw
+
+    def _compat_request(method, url, params=None, data=None, headers=None,
+                        timeout=None, allow_redirects=True, stream=False, **kwargs):
+        if params:
+            sep = "&" if ("?" in url) else "?"
+            url = url + sep + _urllib_parse.urlencode(params, doseq=True)
+        hdrs = dict(headers or {})
+        body = data
+        if isinstance(body, str):
+            body = body.encode("utf-8")
+        req = _urllib_request.Request(url, data=body, headers=hdrs, method=method)
+        ctx = None
+        try:
+            ctx = _ssl.create_default_context()
+            ctx.check_hostname = False
+            ctx.verify_mode = _ssl.CERT_NONE
+        except Exception:
+            ctx = None
+        handlers = []
+        if not allow_redirects:
+            class _NoRedirect(_urllib_request.HTTPRedirectHandler):
+                def redirect_request(self, *args, **kwargs):
+                    return None
+
+            handlers.append(_NoRedirect())
+        opener = _urllib_request.build_opener(*handlers)
+        if ctx is not None:
+            opener.add_handler(_urllib_request.HTTPSHandler(context=ctx))
+        try:
+            resp = opener.open(req, timeout=timeout)
+        except _urllib_error.HTTPError as err:
+            try:
+                body_bytes = err.read()
+            except Exception:
+                body_bytes = b""
+            return _CompatResponse(err.code, dict(err.headers or {}), body_bytes, url)
+        except _urllib_error.URLError as err:
+            reason = getattr(err, "reason", err)
+            if isinstance(reason, Exception) and "timed out" in str(reason).lower():
+                raise _RequestsTimeout(str(reason))
+            raise _RequestsConnectionError(str(reason))
+        except Exception as err:
+            raise _RequestsConnectionError(str(err))
+        with resp:
+            raw = resp.read()
+            hdrs_out = dict(resp.headers or {})
+        content = _decompress_body(raw, hdrs_out.get("Content-Encoding"))
+        out = _CompatResponse(getattr(resp, "status", 200) or 200, hdrs_out, content, url)
+        return out
+
+    class _CompatSession(object):
+        """最小 requests.Session 替身。"""
+
+        def __init__(self):
+            self.headers = {}
+            self.trust_env = True
+
+        def request(self, method, url, **kwargs):
+            merged = dict(self.headers or {})
+            merged.update(kwargs.pop("headers", None) or {})
+            return _compat_request(method, url, headers=merged, **kwargs)
+
+        def get(self, url, **kwargs):
+            return self.request("GET", url, **kwargs)
+
+        def post(self, url, **kwargs):
+            return self.request("POST", url, **kwargs)
+
+        def head(self, url, **kwargs):
+            return self.request("HEAD", url, **kwargs)
+
+        def close(self):
+            pass
+
+    class _CompatRequests(object):
+        """模块级替身，暴露 requests.get/post/head/Session 等名字。"""
+
+        RequestException = _RequestsRequestException
+        ConnectionError = _RequestsConnectionError
+        Timeout = _RequestsTimeout
+        HTTPError = _RequestsHTTPError
+        Response = _CompatResponse
+        Session = _CompatSession
+
+        @staticmethod
+        def request(method, url, **kwargs):
+            return _compat_request(method, url, **kwargs)
+
+        @staticmethod
+        def get(url, **kwargs):
+            return _compat_request("GET", url, **kwargs)
+
+        @staticmethod
+        def post(url, **kwargs):
+            return _compat_request("POST", url, **kwargs)
+
+        @staticmethod
+        def head(url, **kwargs):
+            return _compat_request("HEAD", url, **kwargs)
+
+    requests = _CompatRequests()
+# --- 兼容层结束 ---
 try:
     from cryptography.hazmat.primitives import hashes
     from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
@@ -37,8 +222,15 @@ except Exception:
         _sys.path.append("..")
         from base.spider import Spider as _BaseSpider
     except Exception:
-        class _BaseSpider:
-            pass
+        try:
+            # T4 壳提供的是 BaseSpider
+            from base.spider import BaseSpider as _BaseSpider
+        except Exception:
+            try:
+                from t4.base.spider import BaseSpider as _BaseSpider
+            except Exception:
+                class _BaseSpider:
+                    pass
 
 # FongMi/TVBox 的 Chaquopy 环境未必带 cryptography，多数壳只带 pycryptodome。
 # 统一入口，避免调用点直接依赖某一个库。
@@ -2128,6 +2320,8 @@ def _b64(value: str) -> bytes:
 
 def _branch_one_bytes() -> bytes:
     if not hasattr(_branch_one_bytes, "value"):
+        if lzma is None:
+            raise RuntimeError("当前 Python 运行时缺少 lzma 模块，无法解析红果签名参数")
         _branch_one_bytes.value = lzma.decompress(base64.b85decode(_BRANCH_ONE_B85))
     return _branch_one_bytes.value
 
@@ -6012,6 +6206,12 @@ def _dm_push_local(url: str, vid: str) -> None:
 
 class Spider(_BaseSpider):
     def __init__(self):
+        # 影视仓/T3/T4 的 base.spider 基类会在 __init__ 里做初始化，必须调用；
+        # 独立运行（无 base.spider）时基类是空壳，调用也不会报错。
+        try:
+            super().__init__()
+        except Exception:
+            pass
         self.device_id = str(random.randint(10**17, 10**18 - 1))
         self.install_id = str(random.randint(10**17, 10**18 - 1))
 
