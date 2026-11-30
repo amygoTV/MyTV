@@ -25,14 +25,6 @@
       "name": "🌾小米线路🌾"
     },
     {
-      "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/FongMI/api.json",
-      "name": "🎬FongMI线路🎬"
-    },
-    {
-      "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/xiaosa/api.json",
-      "name": "🎬潇洒线路🎬"
-    },
-    {
       "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/YSCv3/YSCSites_v2.json",
       "name": "💣王炸资源💣"
     },
@@ -91,6 +83,14 @@
     {
       "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/YSCv3/%E9%AB%98%E4%B8%AD%E8%AF%BE%E5%A0%82.json",
       "name": "🏫高中课堂🏫"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/FongMI/api.json",
+      "name": "🎬FongMI线路🎬"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/xiaosa/api.json",
+      "name": "🎬潇洒线路🎬"
     }
   ]
 }
