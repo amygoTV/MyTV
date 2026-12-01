@@ -390,12 +390,37 @@
     {
       "key": "红果短剧",
       "name": "🍎红果┃短剧",
-      "type": 3,
-      "api": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/xiaosa/api/hongguo.py",
+      "type": 1,
+      "api": "https://lzizy1.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
+      "filterable": 1,
       "changeable": 0,
-      "genre": "shortdrama"
+      "categories": [
+        "短剧",
+        "AI漫剧"
+      ]
+    },
+    {
+      "key": "红果短剧·备源",
+      "name": "🍎红果┃短剧(备)",
+      "type": 1,
+      "api": "https://api.juliang.live/api/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0,
+      "categories": [
+        "短剧",
+        "漫剧",
+        "AI漫剧",
+        "古装仙侠短剧",
+        "年代穿越短剧",
+        "脑洞悬疑短剧",
+        "现代都市短剧",
+        "女频恋爱短剧",
+        "其他短剧"
+      ]
     },
     {
       "key": "bili",
