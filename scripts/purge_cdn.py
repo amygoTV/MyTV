@@ -41,6 +41,7 @@ ENTRY_INDEXES = [
     "aizheteng_v2.json",
     "YSCSites.json",
     "YSCv3/YSCSites.json",
+    "YSCv3/YSCSites_v2.json",
     "TVBoxDesktop.json",
 ]
 
@@ -55,6 +56,9 @@ DEFAULT_PATHS = [
     # standalone interfaces users subscribe directly
     "YSCSites.json",
     "TVBoxDesktop.json",
+    # 主入口（王炸资源）：aizheteng.json 里指向它，必须一起 purge，
+    # 否则订阅拉到的是旧内容（历史「主配置刷不动」的根因）
+    "YSCv3/YSCSites_v2.json",
     # cache-busted aggregate config used by "王炸资源" in aizheteng.json
     "YSCv2/YSCSites.json",
     # per-site configs that aizheteng references
