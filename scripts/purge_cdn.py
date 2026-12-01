@@ -21,14 +21,19 @@ fails the content workflow.
 """
 import argparse
 import os
+import re
 import subprocess
 import sys
+import time
 import urllib.request
 from urllib.parse import quote
 
 REPO = "amygoTV/MyTV"
 REF = "master"
 PURGE_BASE = "https://purge.jsdelivr.net/gh/%s@%s/" % (REPO, REF)
+# jsDelivr 按路径限流：连续 purge 会返回 "finished" 但缓存未真正清除。
+# 每个路径之间必须留间隔。
+PURGE_INTERVAL = 3
 
 # Entry indexes reachable from the fixed @master subscription URL.
 # Used by --changed mode: whenever ANY config changed, these must be purged
@@ -190,8 +195,19 @@ def main():
 
     ok = 0
     failed = []
-    for path in paths:
+    for i, path in enumerate(paths):
         good, msg = purge(path)
+        # jsDelivr 按路径限流：连续 purge 会返回 "finished" 但实际未清除缓存。
+        # 每个路径之间留出间隔，并在疑似被限流时重试一次。
+        if good and i < len(paths) - 1:
+            time.sleep(PURGE_INTERVAL)
+        if not good and "throttled" in msg:
+            reset = 8
+            m = re.search(r"reset in (\d+)s", msg)
+            if m:
+                reset = min(int(m.group(1)), 30)
+            time.sleep(reset)
+            good, msg = purge(path)
         if good:
             ok += 1
         else:
