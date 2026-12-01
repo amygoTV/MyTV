@@ -183,6 +183,11 @@ def check_script_python_layer():
         record("homeVideoContent 遇网络异常不抛异常", BAD, str(e))
     m._hg_home_sections = orig
 
+    # 必须优先使用宿主注入的 self.net（走壳的 OkHttp，零第三方依赖）
+    src = io.open(path, encoding="utf-8").read()
+    record("脚本优先用宿主 self.net", OK if "_hg_host_session" in src else BAD,
+           "已注入宿主网络适配层" if "_hg_host_session" in src else "未使用宿主网络")
+
     # Java 端解析
     print("\n=== 3. Java 端 Gson 解析层（复刻 Result.fromJson）===")
     try:
@@ -202,8 +207,15 @@ def check_script_python_layer():
 
 
 def check_config():
-    """主线路配置里，红果必须走 jar（不依赖 Python 运行时）。"""
-    print("\n=== 4. 主线路配置（红果必须走 jar，绕开 Python 运行时）===")
+    """主线路配置里，红果必须走 py 路线（jar 版依赖 QuickJS 模块，已废弃）。
+
+    为什么红果不能用 jar：
+      下载的新版小米 jar（xiaomi_hg.txt）实测 141 个类引用 QuickJS 类型，
+      其中包含 csp_HongGuo 本身 → 需要独立安装的 QuickJS 运行时模块
+      （com.fongmi.runtime.quickjs），模块缺失则整个 jar 的站点一起空。
+      py 路线只依赖 Chaquopy Python 模块，且脚本已改为优先用宿主 self.net。
+    """
+    print("\n=== 4. 主线路配置（红果必须走 py 路线，不依赖 QuickJS 模块）===")
     targets = ["YSCv3/YSCSites_v2.json", "YSCSites.json", "TVBoxDesktop.json",
                "DesktopShell/config/YSCSites.json", "DesktopShell/seed/subscription.json"]
     allok = True
@@ -223,12 +235,11 @@ def check_config():
             record("红果条目存在 " + rel, WARN, "无红果条目")
             continue
         e = hg[0]
-        is_jar = str(e.get("api", "")).startswith("csp_")
-        has_jar = bool(e.get("jar"))
-        if is_jar and has_jar:
-            record("红果走 jar " + rel, OK, "%s" % e.get("api"))
+        api = str(e.get("api", ""))
+        if api.endswith(".py"):
+            record("红果走 py " + rel, OK, api.split("/")[-1])
         else:
-            record("红果走 jar " + rel, BAD, "api=%s jar=%s" % (e.get("api"), bool(e.get("jar"))))
+            record("红果走 py " + rel, BAD, "api=%s（jar 版依赖 QuickJS 模块）" % api)
             allok = False
     return allok
 
