@@ -636,21 +636,6 @@
       "key": "红果短剧",
       "name": "🍎红果┃短剧",
       "type": 3,
-      "api": "csp_HongGuo",
-      "jar": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/spider/xiaomi_hg.txt;md5;97a855a3c8afa87b82a0fac5bdf26ba2",
-      "ext": {
-        "danmu": true,
-        "danmu_api": "https://dm.211.li/nonay"
-      },
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 0,
-      "genre": "shortdrama"
-    },
-    {
-      "key": "红果短剧·py",
-      "name": "🍎红果┃短剧(PY)",
-      "type": 3,
       "api": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/xiaosa/api/hongguo.py",
       "searchable": 1,
       "quickSearch": 1,

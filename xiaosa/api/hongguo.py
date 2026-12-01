@@ -204,6 +204,96 @@ except Exception:  # pragma: no cover - 取决于运行时装了哪些第三方�
 
     requests = _CompatRequests()
 # --- 兼容层结束 ---
+
+
+# --- 宿主网络适配层：优先使用影视仓注入的 self.net（走壳的 OkHttp，零第三方依赖）---
+class _HostResponse(object):
+    """把宿主 NetAdapter.req() 的结果包装成 requests 风格的响应对象。"""
+
+    def __init__(self, status_code, content, headers=None):
+        self.status_code = int(status_code or 0)
+        self.content = content if isinstance(content, bytes) else str(content or "").encode("utf-8")
+        self.headers = headers or {}
+        self.encoding = "utf-8"
+
+    @property
+    def text(self):
+        try:
+            return self.content.decode("utf-8", "replace")
+        except Exception:
+            return ""
+
+    def raise_for_status(self):
+        if self.status_code and (self.status_code < 200 or self.status_code >= 400):
+            raise RuntimeError("HTTP %s" % self.status_code)
+        return self
+
+    def json(self):
+        import json as _json2
+        return _json2.loads(self.text)
+
+    def close(self):
+        pass
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *a):
+        return False
+
+
+class _HostSession(object):
+    """requests.Session 的最小替身，走宿主 self.net。"""
+
+    def __init__(self, net):
+        self.net = net
+        self.trust_env = False
+        self.headers = {}
+
+    def request(self, method, url, headers=None, timeout=None, **kwargs):
+        options = {"method": str(method or "GET").upper()}
+        hdr = {}
+        try:
+            hdr.update(self.headers or {})
+        except Exception:
+            pass
+        try:
+            hdr.update(headers or {})
+        except Exception:
+            pass
+        if hdr:
+            options["headers"] = hdr
+        if timeout:
+            try:
+                options["timeout"] = int(timeout * 1000)
+            except Exception:
+                pass
+        try:
+            res = self.net.req(url, options)
+        except Exception as err:
+            raise RuntimeError("host net request failed: %s" % err)
+        if not isinstance(res, dict):
+            raise RuntimeError("host net returned unexpected result")
+        if res.get("error"):
+            raise RuntimeError("host net error: %s" % res.get("error"))
+        code = res.get("code", 0)
+        content = res.get("content", b"")
+        if isinstance(content, str):
+            content = content.encode("utf-8")
+        return _HostResponse(code, content, res.get("headers"))
+
+    def get(self, url, **kwargs):
+        return self.request("GET", url, **kwargs)
+
+    def post(self, url, **kwargs):
+        return self.request("POST", url, **kwargs)
+
+    def head(self, url, **kwargs):
+        return self.request("HEAD", url, **kwargs)
+
+    def close(self):
+        pass
+
 try:
     from cryptography.hazmat.primitives import hashes
     from cryptography.hazmat.primitives.ciphers import Cipher, algorithms, modes
@@ -4729,11 +4819,46 @@ def _key_seed_from_model(model: Mapping[str, Any]) -> bytes:
             if result:
                 return result
     return b""
+def _hg_host_session():
+    """取宿主注入的 self.net（影视仓 bindNet 提供）。没有则返回 None。"""
+    try:
+        net = getattr(_HG_TLS, "net", None)
+        if net is None:
+            net = getattr(_HG_SPIDER[0], "net", None)
+        if net is None:
+            return None
+        if not hasattr(net, "req"):
+            return None
+        return _HostSession(net)
+    except Exception:
+        return None
+
+
 def _page(url):
     last_err = None
     for attempt in range(2):
+        # 1) 优先走宿主网络（壳的 OkHttp）：不依赖 requests，UA/Cookie/代理齐全
+        ses = _hg_host_session()
+        if ses is not None:
+            try:
+                r = ses.get(
+                    url,
+                    headers={
+                        "Accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.8",
+                        "Cache-Control": "no-cache",
+                        "User-Agent": UA,
+                        "Referer": SITE + "/",
+                    },
+                    timeout=8,
+                )
+                r.raise_for_status()
+                if r.text and "_ROUTER_DATA" in r.text:
+                    return r.text
+                last_err = RuntimeError("empty or invalid page")
+            except Exception as err:
+                last_err = err
+        # 2) 兜底：requests（部分壳的 Python 模块自带）
         try:
-            # 复用线程本地 session（keep-alive），省掉每次新建连接 + TLS 握手的开销
             r = _hg_session().get(
                 url,
                 headers={
@@ -4744,16 +4869,16 @@ def _page(url):
             )
             r.raise_for_status()
             r.encoding = r.encoding or "utf-8"
-            if not r.text or "_ROUTER_DATA" not in r.text:
-                raise RuntimeError("empty or invalid page")
-            return r.text
+            if r.text and "_ROUTER_DATA" in r.text:
+                return r.text
+            last_err = RuntimeError("empty or invalid page")
         except Exception as err:
             last_err = err
-            if attempt == 0:
-                try:
-                    time.sleep(0.3)
-                except Exception:
-                    pass
+        if attempt == 0:
+            try:
+                time.sleep(0.3)
+            except Exception:
+                pass
     raise RuntimeError("page fetch failed: %s" % last_err)
 
 def _data(url):
@@ -4932,6 +5057,7 @@ def _hg_group_id(sd):
 
 
 _HG_TLS = threading.local()
+_HG_SPIDER = [None]  # 指向当前 Spider 实例，用于取宿主注入的 self.net
 
 
 def _hg_session():
@@ -6214,6 +6340,10 @@ class Spider(_BaseSpider):
             pass
         self.device_id = str(random.randint(10**17, 10**18 - 1))
         self.install_id = str(random.randint(10**17, 10**18 - 1))
+        try:
+            _HG_SPIDER[0] = self
+        except Exception:
+            pass
 
     def _adopt_working_pair(self):
         pair = _working_device_pair()
