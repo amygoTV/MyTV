@@ -6320,12 +6320,37 @@ class Spider(_BaseSpider):
         return {"class": class_list, "filters": filters, "list": vlist}
 
     def homeVideoContent(self):
-        """影视仓首页会单独调用本方法；复用首页推荐，避免基类返回空 list。"""
+        """影视仓首页会单独调用本方法；复用首页推荐，避免基类返回空 list。
+
+        注意：影视仓 SiteApi.homeContent() 里
+            String home  = spider.homeContent(true);
+            String video = spider.homeVideoContent();
+            result = Result.fromJson(home);   // ← 赋值在两个调用之后
+        任一调用抛异常，整个站点加载直接失败（推荐+分类同时为空）。
+        因此本方法必须绝对不抛异常：所有风险点全部兜底。
+        """
         try:
             vlist = _hg_home_sections()
         except Exception:
             vlist = []
-        return {"list": vlist}
+        try:
+            # 必须是可 JSON 序列化的纯结构（allow_nan=False，NaN/Inf 会抛 ValueError）
+            out = []
+            for item in (vlist or []):
+                if not isinstance(item, dict):
+                    continue
+                clean = {}
+                for k, v in item.items():
+                    if isinstance(v, float) and (v != v or v in (float("inf"), float("-inf"))):
+                        continue
+                    if isinstance(v, (str, int, float, bool)) or v is None:
+                        clean[k] = v
+                    elif isinstance(v, list):
+                        clean[k] = [x for x in v if isinstance(x, (str, int, float, bool))]
+                out.append(clean)
+            return {"list": out}
+        except Exception:
+            return {"list": []}
 
     def categoryContent(self, tid, pg, filter, extend):
         """走官方分类页 /category/{route}/{item}?page=N，标题取官方 series_name。"""
