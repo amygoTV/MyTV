@@ -118,12 +118,13 @@ def main():
 
     # v1.7.0 硬性规则：央视/卫视频道数量与名单绝对不可变。
     # 快照独立存放，防止「改了计划又拿改后的计划校验自己」的假通过。
-    imm_errs = live_groups.check_immutable(plan)
+    imm_errs = live_groups.check_immutable(plan) + live_groups.check_channel_order(plan)
     bad += ["硬性规则 " + e for e in imm_errs]
     frozen = live_groups.immutable_snapshot()
     if not imm_errs:
-        log("央视 %d / 卫视 %d 频道数量与名单未变（冻结快照校验通过）"
+        log("央视 %d / 卫视 %d 频道数量、名单与顺序未变（冻结快照校验通过）"
             % (len(frozen["央视频道"]), len(frozen["卫视频道"])))
+        log("CCTV5+ 紧跟 CCTV5，卫视顺序按冻结快照")
 
     # 权威频道表覆盖的「电视台」分组；其余分组（影视轮播/体育/B站/赛事）
     # 的房间名走 live_filters.is_spam_name，避免把片名当广告台误杀。
@@ -159,13 +160,35 @@ def main():
         warn.append("可变组频道缺失 %d 个（无资源可删减，允许）: %s"
                     % (len(missing_other), missing_other[:20]))
 
-    # 产物层面再校验一次：央视/卫视 分组里的频道集合必须与冻结快照完全相同。
+    # 产物层面再校验一次：央视/卫视 分组的频道集合**和顺序**都必须与冻结快照一致。
     for g in ("央视", "卫视"):
-        want = {canon(n) for n in frozen["央视频道" if g == "央视" else "卫视频道"]}
-        got = {canon(n) for n, _ in groups.get(g, [])}
-        if want != got:
+        want_list = frozen["央视频道" if g == "央视" else "卫视频道"]
+        want = [canon(n) for n in want_list]
+        got = []
+        for n, _ in groups.get(g, []):
+            cn = canon(n)
+            if cn not in got:
+                got.append(cn)
+        if set(want) != set(got):
             bad.append("%s 分组频道集合变化（不可变规则）：缺失 %s / 多出 %s"
-                       % (g, sorted(want - got), sorted(got - want)))
+                       % (g, sorted(set(want) - set(got)), sorted(set(got) - set(want))))
+        if got != want:
+            diff = next((i for i, (a, b) in enumerate(zip(want, got)) if a != b),
+                        min(len(want), len(got)))
+            bad.append("%s 分组频道顺序变化（不可变规则）：第 %d 位期望 %s，实际 %s"
+                       % (g, diff + 1,
+                          want[diff:diff + 3], got[diff:diff + 3]))
+    # 显式规则：CCTV5+ 必须紧邻 CCTV5 之后。
+    cctv_seq = []
+    for n, _ in groups.get("央视", []):
+        cn = canon(n)
+        if cn not in cctv_seq:
+            cctv_seq.append(cn)
+    if "CCTV5" in cctv_seq:
+        i = cctv_seq.index("CCTV5")
+        if cctv_seq[i + 1:i + 2] != ["CCTV5+"]:
+            bad.append("CCTV5+ 未紧跟 CCTV5：实际为 %s → %s"
+                       % (cctv_seq[i], cctv_seq[i + 1:i + 2]))
 
     few = []
     for n in guaranteed:

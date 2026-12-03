@@ -202,3 +202,32 @@ def immutable_names(base_dir=None):
     """不可删除的频道名集合（央视 + 卫视）。"""
     frozen = immutable_snapshot(base_dir)
     return set(n for g in IMMUTABLE_GROUPS for n in frozen[g])
+
+
+def check_channel_order(plan=None, base_dir=None):
+    """校验央视/卫视组内频道顺序不可变（CCTV5+ 紧跟 CCTV5、卫视固定次序）。
+
+    快照列表本身即权威顺序；同时单独断言 CCTV5+ 紧跟 CCTV5，
+    即使快照被误改也能拦住。返回错误列表，空列表表示通过。
+    """
+    try:
+        plan = plan if plan is not None else load_plan(base_dir)
+        frozen = immutable_snapshot(base_dir)
+    except Exception as e:
+        return ['无法读取频道顺序快照: %s' % e]
+    ch = plan.get('channels') or {}
+    order = channel_order(plan, base_dir)
+    errors = []
+    for g in IMMUTABLE_GROUPS:
+        want = frozen[g]
+        got = sorted((n for n, m in ch.items() if m.get('group') == g),
+                     key=lambda n: order.get(n, 10 ** 6))
+        if got != want:
+            errors.append('%s 频道顺序不可变：期望 %s，实际 %s'
+                          % (g, want, got))
+    cctv = frozen['央视频道']
+    if 'CCTV5' in cctv:
+        nxt = cctv[cctv.index('CCTV5') + 1:cctv.index('CCTV5') + 2]
+        if nxt != ['CCTV5+']:
+            errors.append('CCTV5+ 必须紧跟 CCTV5：快照实际为 %s' % nxt)
+    return errors

@@ -659,7 +659,7 @@ def main():
     # v1.7.0 硬性规则：央视/卫视 频道数量与名单绝不可变，禁止产物被重建出来。
     # 无资源只允许把线路删空（频道会从产物消失 → validate 会失败），
     # 因此这里也必须拦住，避免 CI 悄悄产出少频道的订阅。
-    imm_errs = live_groups.check_immutable(plan)
+    imm_errs = live_groups.check_immutable(plan) + live_groups.check_channel_order(plan)
     if imm_errs:
         print('央视/卫视 不可变频道规则被破坏，拒绝构建：', flush=True)
         for e in imm_errs:
