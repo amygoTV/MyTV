@@ -115,6 +115,16 @@ def main():
     bad, warn = [], []
     plan = json.loads(Path("scripts/channel_plan.json").read_text(encoding="utf-8"))
     guaranteed = plan["channels"]
+
+    # v1.7.0 硬性规则：央视/卫视频道数量与名单绝对不可变。
+    # 快照独立存放，防止「改了计划又拿改后的计划校验自己」的假通过。
+    imm_errs = live_groups.check_immutable(plan)
+    bad += ["硬性规则 " + e for e in imm_errs]
+    frozen = live_groups.immutable_snapshot()
+    if not imm_errs:
+        log("央视 %d / 卫视 %d 频道数量与名单未变（冻结快照校验通过）"
+            % (len(frozen["央视频道"]), len(frozen["卫视频道"])))
+
     # 权威频道表覆盖的「电视台」分组；其余分组（影视轮播/体育/B站/赛事）
     # 的房间名走 live_filters.is_spam_name，避免把片名当广告台误杀。
     tv_groups = {live_groups.to_output_name(meta.get("group", ""))
@@ -134,11 +144,28 @@ def main():
         for name, url in rows:
             flat.setdefault(canon(name), []).append((name, url))
 
-    missing = [n for n in guaranteed if canon(n) not in flat]
-    if missing:
-        bad.append("保底频道缺失 %d 个: %s" % (len(missing), missing[:20]))
+    # 不可变组（央视/卫视）：缺一个即失败；可变组：无资源允许删减，只警告。
+    imm_names = set(n for g in frozen.values() for n in g)
+    missing_imm = [n for n in imm_names if canon(n) not in flat]
+    if missing_imm:
+        bad.append("央视/卫视 不可变频道缺失 %d 个: %s"
+                   % (len(missing_imm), missing_imm[:20]))
     else:
-        log("71 个保底频道全部存在")
+        log("央视/卫视 不可变频道 %d 个全部存在" % len(imm_names))
+
+    missing_other = [n for n in guaranteed
+                     if n not in imm_names and canon(n) not in flat]
+    if missing_other:
+        warn.append("可变组频道缺失 %d 个（无资源可删减，允许）: %s"
+                    % (len(missing_other), missing_other[:20]))
+
+    # 产物层面再校验一次：央视/卫视 分组里的频道集合必须与冻结快照完全相同。
+    for g in ("央视", "卫视"):
+        want = {canon(n) for n in frozen["央视频道" if g == "央视" else "卫视频道"]}
+        got = {canon(n) for n, _ in groups.get(g, [])}
+        if want != got:
+            bad.append("%s 分组频道集合变化（不可变规则）：缺失 %s / 多出 %s"
+                       % (g, sorted(want - got), sorted(got - want)))
 
     few = []
     for n in guaranteed:

@@ -656,6 +656,16 @@ def main():
     with open(os.path.join(HERE, 'channel_plan.json'), encoding='utf-8') as f:
         plan = json.load(f)
 
+    # v1.7.0 硬性规则：央视/卫视 频道数量与名单绝不可变，禁止产物被重建出来。
+    # 无资源只允许把线路删空（频道会从产物消失 → validate 会失败），
+    # 因此这里也必须拦住，避免 CI 悄悄产出少频道的订阅。
+    imm_errs = live_groups.check_immutable(plan)
+    if imm_errs:
+        print('央视/卫视 不可变频道规则被破坏，拒绝构建：', flush=True)
+        for e in imm_errs:
+            print('  - ' + e, flush=True)
+        raise SystemExit(1)
+
     # 影视轮播已从公网直播间改为 movie_channels.json 权威表驱动（v1.6.38），
     # 读表+黑名单过滤+质量排序均为本地操作，不走公网，两种模式统一调用即可。
     special = build_special_lives(args.out_dir, args.workers, args.probe_limit)

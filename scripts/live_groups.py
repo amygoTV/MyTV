@@ -154,3 +154,51 @@ def sorted_channels(channels, plan=None, base_dir=None):
     order = channel_order(plan, base_dir)
     names = list(channels.keys())
     return sorted(names, key=lambda n: (order.get(n, 10 ** 6), names.index(n)))
+
+
+# ---------------------------------------------------------------------------
+# v1.7.0 用户硬性规则：央视/卫视频道数量与名单绝对不可变。
+# 允许的改动只有线路（增删/替换 IPv4、IPv6），以及可变组（港澳台/影视轮播/
+# 体育）按「无资源可删减、高清流畅可增加」处理。
+# 快照独立存放于 scripts/immutable_channels.json，构建与校验双方共用，
+# 避免因 channel_plan.json 被改而导致「拿改后名单校验改后名单」的假通过。
+# ---------------------------------------------------------------------------
+IMMUTABLE_GROUPS = ('央视频道', '卫视频道')
+
+
+def immutable_snapshot(base_dir=None):
+    path = os.path.join(base_dir or os.path.dirname(os.path.abspath(__file__)),
+                        'immutable_channels.json')
+    with open(path, encoding='utf-8') as f:
+        raw = json.load(f)
+    return {g: list(raw.get(g) or []) for g in IMMUTABLE_GROUPS}
+
+
+def check_immutable(plan=None, base_dir=None):
+    """校验权威频道表里央视/卫视的数量与名单是否与冻结快照一致。
+
+    返回错误列表；空列表表示通过。构建与校验两侧都必须调用。
+    """
+    try:
+        plan = plan if plan is not None else load_plan(base_dir)
+        frozen = immutable_snapshot(base_dir)
+    except Exception as e:
+        return ['无法读取不可变频道快照: %s' % e]
+    ch = plan.get('channels') or {}
+    errors = []
+    for g in IMMUTABLE_GROUPS:
+        want = frozen[g]
+        got = [n for n, m in ch.items() if m.get('group') == g]
+        missing = [n for n in want if n not in got]
+        extra = [n for n in got if n not in want]
+        if missing or extra or len(got) != len(want):
+            errors.append('%s 频道数量/名单不可变：应为 %d 个，实际 %d 个；'
+                          '缺失 %s / 多出 %s'
+                          % (g, len(want), len(got), missing, extra))
+    return errors
+
+
+def immutable_names(base_dir=None):
+    """不可删除的频道名集合（央视 + 卫视）。"""
+    frozen = immutable_snapshot(base_dir)
+    return set(n for g in IMMUTABLE_GROUPS for n in frozen[g])
