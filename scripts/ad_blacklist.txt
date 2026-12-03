@@ -3,7 +3,18 @@
 # 新增条目前请确认：台标与频道名不符、无正常台标、或整条流是纯广告/测试卡；
 # 仅“正在播广告”不构成拉黑理由。
 # 每行一条；空行和 # 开头忽略。
-38\.75\.136\.137:98/gslb/dsdqbv/
+# 2026-12-03 dsdqbv 池解封为精确清单（实测该池干净）：
+#   抽帧核验 cctv5hd / zjwshd(浙江卫视) / sdwshd(山东卫视) / bjwshd(北京卫视) / dfwshd(东方卫视)
+#   台标全部正确、画质清晰 → 不再整池拉黑，改为只拉黑下列广告路径。
+38\.75\.136\.137:98/gslb/dsdqbv/sxwshd\.m3u8
+38\.75\.136\.137:98/gslb/dsdqbv/qhws\.m3u8
+38\.75\.136\.137:98/gslb/dsdqbv/gswshd\.m3u8
+38\.75\.136\.137:98/gslb/dsdqbv/lnwshd\.m3u8
+38\.75\.136\.137:98/gslb/dsdqbv/nmgws\.m3u8
+38\.75\.136\.137:98/gslb/dsdqbv/szwshd\.m3u8
+38\.75\.136\.137:98/gslb/dsdqbv/tjwshd\.m3u8
+38\.75\.136\.137:98/gslb/dsdqbv/gzwshd\.m3u8
+38\.75\.136\.137:98/gslb/dsdqbv/gdwshd\.m3u8
 173\.208\.212\.130:8181/720p/cctv1\.m3u8
 173\.208\.212\.130:8181/720p/haws\.m3u8
 173\.208\.212\.130:8181/720p/fyjc\.m3u8
@@ -213,15 +224,6 @@ www\.dalitv\.com\.tw:4568/live/dali/index\.m3u8
 38\.75\.136\.137:98/gslb/dsdqpub/cetv3\.m3u8
 38\.75\.136\.137:98/gslb/dsdqpub/cetv4\.m3u8
 # ⑩ dsdqbv 池：同 IP 的干净池，但下列路径仍是广告流
-38\.75\.136\.137:98/gslb/dsdqbv/sxwshd\.m3u8
-38\.75\.136\.137:98/gslb/dsdqbv/qhws\.m3u8
-38\.75\.136\.137:98/gslb/dsdqbv/gswshd\.m3u8
-38\.75\.136\.137:98/gslb/dsdqbv/lnwshd\.m3u8
-38\.75\.136\.137:98/gslb/dsdqbv/nmgws\.m3u8
-38\.75\.136\.137:98/gslb/dsdqbv/szwshd\.m3u8
-38\.75\.136\.137:98/gslb/dsdqbv/tjwshd\.m3u8
-38\.75\.136\.137:98/gslb/dsdqbv/gzwshd\.m3u8
-38\.75\.136\.137:98/gslb/dsdqbv/gdwshd\.m3u8
 
 # ============================================================================
 # 2026-11-27 影视轮播频道逐源抽帧核验（ffmpeg 26s/fps=1/6 + 人工逐格看台标）
@@ -282,3 +284,9 @@ http://173\.208\.212\.130:8181/720p/dfws\.m3u8
 http://183\.250\.156\.180:9999/newlive/live/hls/28/live\.m3u8
 # 台标河南卫视，标注深圳卫视，错台
 http://221\.226\.51\.220:50081/newlive/live/hls/37/live\.m3u8
+
+# 2026-12-03 东方卫视错台专项（ffmpeg 抽帧台标实读）：
+#   112.27.5.218:9901/tsfile/live/0136_1.m3u8 = 陕西卫视台标（ID 0136 属陕西台）
+112\.27\.5\.218:9901/tsfile/live/0136_1\.m3u8
+#   107.150.60.122/live/dfwshd.m3u8 = 陕西卫视购物广告（康家之路 + 400-1106-678 抢购热线）
+107\.150\.60\.122/live/dfwshd\.m3u8
