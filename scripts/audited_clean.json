@@ -109,7 +109,9 @@
   "http://107.150.60.122/live/tjwshd.m3u8"
  ],
  "西藏卫视": [
-  "http://107.150.60.122/live/xzws.m3u8"
+  "http://107.150.60.122/live/xzws.m3u8",
+  "http://192.151.150.154/live/xzwshd.m3u8",
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws"
  ],
  "新疆卫视": [
   "http://107.150.60.122/live/xjws.m3u8"
@@ -122,5 +124,34 @@
  ],
  "东森新闻": [
   "https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8"
+ ],
+ "TVBS欢乐台": [
+  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477042.m3u8",
+  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477068.m3u8",
+  "https://hrtv.118138.xyz/hr/VFZCUw.m3u8"
+ ],
+ "三立都会台": [
+  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476232.m3u8"
+ ],
+ "华视": [
+  "http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8",
+  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476985.m3u8"
+ ],
+ "中天综合台": [
+  "http://50.7.233.114:8278/ctizhonghe/playlist.m3u8",
+  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477084.m3u8"
+ ],
+ "中天娱乐台": [
+  "http://50.7.233.114:8278/ctient/playlist.m3u8",
+  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476996.m3u8"
+ ],
+ "厦门卫视": [
+  "http://183.11.239.36:808/hls/17/index.m3u8",
+  "http://120.198.86.186:9901/tsfile/live/1093_1.m3u8?key=txiptv&playlive=1&authid=0"
+ ],
+ "延边卫视": [
+  "https://srs.iyb983.cn/video/CYS/index.m3u8",
+  "http://stream2.jlntv.cn/jlyb/sd/live.m3u8",
+  "http://gmxw.7766.org:808/hls/15/index.m3u8"
  ]
 }

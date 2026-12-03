@@ -84,9 +84,9 @@
   "ok": false
  },
  "http://107.150.60.122/live/cctv1hd.m3u8": {
-  "w": 1280,
-  "h": 720,
-  "tier": "HD",
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
   "ok": true
  },
  "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226946/1.m3u8?": {
@@ -108,9 +108,9 @@
   "ok": true
  },
  "http://107.150.60.122/live/cctv6hd.m3u8": {
-  "w": 1280,
-  "h": 720,
-  "tier": "HD",
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
   "ok": true
  },
  "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226485/1.m3u8?": {
@@ -126,10 +126,10 @@
   "ok": false
  },
  "http://38.75.136.137:98/gslb/dsdqpub/cctv5hd.m3u8?auth=testpub": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://107.150.60.122/live/cctv8hd.m3u8": {
   "w": 1920,
@@ -246,9 +246,9 @@
   "ok": false
  },
  "http://107.150.60.122/live/cctv10hd.m3u8": {
-  "w": 1280,
-  "h": 720,
-  "tier": "HD",
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
   "ok": true
  },
  "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226947/1.m3u8?": {
@@ -264,16 +264,16 @@
   "ok": false
  },
  "http://107.150.60.122/live/cctv12hd.m3u8": {
-  "w": 1280,
-  "h": 720,
-  "tier": "HD",
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
   "ok": true
  },
  "http://107.150.60.122/live/cctv9hd.m3u8": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
  },
  "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226333/1.m3u8?": {
   "w": 0,
@@ -372,10 +372,10 @@
   "ok": true
  },
  "http://173.208.212.130:8181/720p/cctv17.m3u8": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "https://english-livebkali.cgtn.com/live/encgtn.m3u8": {
   "w": 1920,
@@ -648,9 +648,9 @@
   "ok": false
  },
  "http://74.91.26.218:82/live/hnwshd.m3u8": {
-  "w": 1280,
-  "h": 720,
-  "tier": "HD",
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
   "ok": true
  },
  "https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8": {
@@ -804,10 +804,10 @@
   "ok": true
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gdwshd": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://112.27.5.218:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "w": 1920,
@@ -858,10 +858,10 @@
   "ok": true
  },
  "http://204.12.221.218:8181/3m1080p/tjws.m3u8": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226956/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7Ei6ZIpVizXlewg-YfGvH8dA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND": {
   "w": 0,
@@ -882,9 +882,9 @@
   "ok": true
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
+  "w": 1280,
+  "h": 720,
+  "tier": "HD",
   "ok": true
  },
  "http://112.27.5.218:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0": {
@@ -936,10 +936,10 @@
   "ok": true
  },
  "http://192.151.150.154/live/tjwshd.m3u8": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://112.27.5.218:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "w": 1920,
@@ -996,10 +996,10 @@
   "ok": false
  },
  "http://204.12.221.218:8181/3m1080p/scws.m3u8": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd": {
   "w": 1920,
@@ -1020,10 +1020,10 @@
   "ok": false
  },
  "http://204.12.221.218:8181/3m1080p/lnws.m3u8": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://112.27.5.218:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "w": 720,
@@ -1050,10 +1050,10 @@
   "ok": true
  },
  "http://107.150.60.122/live/hljwshd.m3u8": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
  },
  "http://107.150.60.122/live/gzwshd.m3u8": {
   "w": 1920,
@@ -1074,10 +1074,10 @@
   "ok": false
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gzwshd": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
  },
  "http://112.27.5.218:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "w": 1920,
@@ -1152,9 +1152,9 @@
   "ok": false
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=snwshd": {
-  "w": 1280,
-  "h": 720,
-  "tier": "HD",
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
   "ok": true
  },
  "http://107.150.60.122/live/dnwshd.m3u8": {
@@ -1182,10 +1182,10 @@
   "ok": false
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cqwshd": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
  },
  "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227018/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7ErN_hoRDwApMKnJqiNHvn9w%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND": {
   "w": 0,
@@ -1320,9 +1320,9 @@
   "ok": true
  },
  "http://107.150.60.122/live/hewshd.m3u8": {
-  "w": 1280,
-  "h": 720,
-  "tier": "HD",
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
   "ok": true
  },
  "http://112.27.5.218:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0": {
@@ -1338,9 +1338,9 @@
   "ok": false
  },
  "http://107.150.60.122/live/gswshd.m3u8": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
+  "w": 1280,
+  "h": 720,
+  "tier": "HD",
   "ok": true
  },
  "http://107.150.60.122/live/adws.m3u8": {
@@ -1434,10 +1434,10 @@
   "ok": false
  },
  "http://107.150.60.122/live/xmws.m3u8": {
-  "w": 720,
-  "h": 576,
-  "tier": "SD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://112.27.5.218:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "w": 720,
@@ -1458,10 +1458,10 @@
   "ok": true
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xmws": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
+  "w": 720,
+  "h": 576,
+  "tier": "SD",
+  "ok": true
  },
  "http://aktv.top/AKTV/live/aktv/null-5/AKTV.m3u8": {
   "w": 0,
@@ -1584,9 +1584,9 @@
   "ok": false
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ystq": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
+  "w": 1280,
+  "h": 720,
+  "tier": "HD",
   "ok": true
  },
  "https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8": {
@@ -1596,9 +1596,9 @@
   "ok": true
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dszn": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
+  "w": 1280,
+  "h": 720,
+  "tier": "HD",
   "ok": true
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hjjc": {
@@ -1608,10 +1608,10 @@
   "ok": true
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dyjc": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nxss": {
   "w": 1920,
@@ -1626,10 +1626,10 @@
   "ok": true
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gfjs": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=fyyy": {
   "w": 1920,
@@ -2652,10 +2652,10 @@
   "ok": true
  },
  "http://38.75.136.137:98/gslb/dsdqbv/cctv2hd.m3u8?auth=test20251009": {
-  "w": 1280,
-  "h": 720,
-  "tier": "HD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009": {
   "w": 1280,
@@ -2664,10 +2664,10 @@
   "ok": true
  },
  "http://60.187.246.195:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "w": 1920,
@@ -2676,10 +2676,10 @@
   "ok": true
  },
  "http://38.75.136.137:98/gslb/dsdqbv/cctv4hd.m3u8?auth=test20251009": {
-  "w": 1280,
-  "h": 720,
-  "tier": "HD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "w": 1920,
@@ -2694,10 +2694,10 @@
   "ok": true
  },
  "http://38.75.136.137:98/gslb/dsdqbv/cctv3hd.m3u8?auth=test20251009": {
-  "w": 1280,
-  "h": 720,
-  "tier": "HD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://38.75.136.137:98/gslb/dsdqbv/cctv5hd.m3u8?auth=test20251009": {
   "w": 1280,
@@ -2712,10 +2712,10 @@
   "ok": true
  },
  "http://60.187.246.195:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://107.150.60.122/live/cctv3hd.m3u8": {
   "w": 1920,
@@ -2730,10 +2730,10 @@
   "ok": true
  },
  "http://173.208.212.130:8181/1080p/cctv4.m3u8": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://112.123.243.37:50085/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "w": 1920,
@@ -2778,10 +2778,10 @@
   "ok": true
  },
  "http://60.187.246.195:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "w": 1920,
@@ -2826,10 +2826,10 @@
   "ok": true
  },
  "http://38.75.136.137:98/gslb/dsdqbv/cctv11hd.m3u8?auth=test20251009": {
-  "w": 1280,
-  "h": 720,
-  "tier": "HD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://112.123.243.37:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "w": 1920,
@@ -2856,10 +2856,10 @@
   "ok": true
  },
  "http://38.75.136.137:98/gslb/dsdqbv/cctv13hd.m3u8?auth=test20251009": {
-  "w": 1280,
-  "h": 720,
-  "tier": "HD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://38.75.136.137:98/gslb/dsdqbv/cctv15hd.m3u8?auth=test20251009": {
   "w": 1280,
@@ -2868,9 +2868,9 @@
   "ok": true
  },
  "http://107.150.60.122/live/cctv13hd.m3u8": {
-  "w": 1280,
-  "h": 720,
-  "tier": "HD",
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
   "ok": true
  },
  "http://120.238.84.45:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0": {
@@ -2928,16 +2928,16 @@
   "ok": true
  },
  "http://107.150.60.122/live/cetv1hd.m3u8": {
+  "w": 1280,
+  "h": 720,
+  "tier": "HD",
+  "ok": true
+ },
+ "http://38.75.136.137:98/gslb/dsdqbv/cetv1hd.m3u8?auth=test20251009": {
   "w": 1920,
   "h": 1080,
   "tier": "FHD",
   "ok": true
- },
- "http://38.75.136.137:98/gslb/dsdqbv/cetv1hd.m3u8?auth=test20251009": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
  },
  "http://38.75.136.137:98/gslb/dsdqbv/cetv3.m3u8?auth=test20251009": {
   "w": 720,
@@ -3000,10 +3000,10 @@
   "ok": true
  },
  "http://60.187.246.195:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://39.165.39.49:19901/tsfile/live/1127_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "w": 1920,
@@ -3036,9 +3036,9 @@
   "ok": true
  },
  "http://38.75.136.137:98/gslb/dsdqbv/zjwshd.m3u8?auth=test20251009": {
-  "w": 1280,
-  "h": 720,
-  "tier": "HD",
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
   "ok": true
  },
  "http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0": {
@@ -3102,16 +3102,16 @@
   "ok": true
  },
  "http://38.75.136.137:98/gslb/dsdqbv/dfwshd.m3u8?auth=test20251009": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
- },
- "http://111.4.59.41:60901/tsfile/live/1027_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "w": 1920,
   "h": 1080,
   "tier": "FHD",
   "ok": true
+ },
+ "http://111.4.59.41:60901/tsfile/live/1027_1.m3u8?key=txiptv&playlive=0&authid=0": {
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://120.238.84.45:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "w": 1920,
@@ -3120,10 +3120,10 @@
   "ok": true
  },
  "http://60.187.246.195:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://39.165.39.49:19901/tsfile/live/1133_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "w": 1920,
@@ -3132,10 +3132,10 @@
   "ok": true
  },
  "http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
  },
  "http://38.75.136.137:98/gslb/dsdqbv/ahwshd.m3u8?auth=test20251009": {
   "w": 1920,
@@ -3192,10 +3192,10 @@
   "ok": true
  },
  "http://60.187.246.195:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://120.238.84.45:9901/tsfile/live/1051_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "w": 1920,
@@ -3216,10 +3216,10 @@
   "ok": true
  },
  "http://111.4.59.41:60901/tsfile/live/1040_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
  },
  "http://218.13.139.26:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "w": 1920,
@@ -3234,10 +3234,10 @@
   "ok": true
  },
  "http://173.208.212.130:8181/720p/tjws.m3u8": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://120.238.84.45:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "w": 1920,
@@ -3246,10 +3246,10 @@
   "ok": true
  },
  "http://60.187.246.195:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://218.13.139.26:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "w": 1920,
@@ -3324,9 +3324,9 @@
   "ok": true
  },
  "http://38.75.136.137:98/gslb/dsdqbv/jlwshd.m3u8?auth=test20251009": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
+  "w": 1280,
+  "h": 720,
+  "tier": "HD",
   "ok": true
  },
  "http://107.150.60.122/live/snwshd.m3u8": {
@@ -3366,10 +3366,10 @@
   "ok": true
  },
  "http://116.76.254.170:44330/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
  },
  "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8": {
   "w": 1920,
@@ -3384,16 +3384,16 @@
   "ok": true
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=gxwshd": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
- },
- "http://111.4.59.41:60901/tsfile/live/1041_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "w": 0,
   "h": 0,
   "tier": "UNKNOWN",
   "ok": false
+ },
+ "http://111.4.59.41:60901/tsfile/live/1041_1.m3u8?key=txiptv&playlive=0&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
  },
  "http://218.13.139.26:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "w": 1920,
@@ -3426,9 +3426,9 @@
   "ok": true
  },
  "http://107.150.60.122/live/nmgws.m3u8": {
-  "w": 1280,
-  "h": 720,
-  "tier": "HD",
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
   "ok": true
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=sxwshd": {
@@ -3438,10 +3438,10 @@
   "ok": true
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hewshd": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws": {
   "w": 1920,
@@ -3486,16 +3486,16 @@
   "ok": true
  },
  "http://107.150.60.122/live/xzws.m3u8": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
- },
- "http://101.23.150.94:9901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "w": 0,
   "h": 0,
   "tier": "UNKNOWN",
   "ok": false
+ },
+ "http://101.23.150.94:9901/tsfile/live/0141_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
  },
  "http://221.7.175.154:8445/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "w": 1920,
@@ -3558,22 +3558,22 @@
   "ok": true
  },
  "http://38.75.136.137:98/gslb/dsdqpub/hjjc.m3u8?auth=testpub": {
-  "w": 1280,
-  "h": 720,
-  "tier": "HD",
-  "ok": true
- },
- "http://107.150.60.122/live/chcdz.m3u8": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
- },
- "http://192.151.150.154/live/chcjt.m3u8": {
   "w": 1920,
   "h": 1080,
   "tier": "FHD",
   "ok": true
+ },
+ "http://107.150.60.122/live/chcdz.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://192.151.150.154/live/chcjt.m3u8": {
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://107.150.60.122/live/chcjt.m3u8": {
   "w": 1920,
@@ -3582,27 +3582,27 @@
   "ok": true
  },
  "http://38.75.136.137:98/gslb/dsdqpub/dyjc.m3u8?auth=testpub": {
-  "w": 1280,
-  "h": 720,
-  "tier": "HD",
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
   "ok": true
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcjt": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
- },
- "http://38.75.136.137:98/gslb/dsdqpub/hxjchd.m3u8?auth=testpub": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
- },
- "http://38.75.136.137:98/gslb/dsdqpub/dsjchd.m3u8?auth=testpub": {
   "w": 1280,
   "h": 720,
   "tier": "HD",
+  "ok": true
+ },
+ "http://38.75.136.137:98/gslb/dsdqpub/hxjchd.m3u8?auth=testpub": {
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
+ },
+ "http://38.75.136.137:98/gslb/dsdqpub/dsjchd.m3u8?auth=testpub": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
   "ok": true
  },
  "http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub": {
@@ -3612,22 +3612,22 @@
   "ok": true
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dsjchd": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
- },
- "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcdz": {
   "w": 0,
   "h": 0,
   "tier": "UNKNOWN",
   "ok": false
  },
- "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub": {
+ "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=chcdz": {
   "w": 1920,
   "h": 1080,
   "tier": "FHD",
   "ok": true
+ },
+ "http://38.75.136.137:98/gslb/dsdqpub/fyjc.m3u8?auth=testpub": {
+  "w": 0,
+  "h": 0,
+  "tier": "UNKNOWN",
+  "ok": false
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hxjchd": {
   "w": 1920,

@@ -290,3 +290,35 @@ http://221\.226\.51\.220:50081/newlive/live/hls/37/live\.m3u8
 112\.27\.5\.218:9901/tsfile/live/0136_1\.m3u8
 #   107.150.60.122/live/dfwshd.m3u8 = 陕西卫视购物广告（康家之路 + 400-1106-678 抢购热线）
 107\.150\.60\.122/live/dfwshd\.m3u8
+
+# 2026-12-04 每周巡检抽帧终判（ffmpeg -ss 10 + 台标放大读字，逐条精确列出）
+# 三立都会台标注 epg.pw 流 = NO SIGNAL 信号中断 APP 下载页
+epg\.pw/stream/88146d531cab5a517d5e756a2bb39e9b362c87716cc0adf1debc1cb97b3996e9\.m3u8
+# 华视标注 epg.pw 流 = NO SIGNAL APP 下载页
+epg\.pw/stream/2ef08642072574008f65939021951a59fe9fc71369c751393f40a1b2234e18c9\.m3u8
+# 凤凰香港标注 epg.pw 流 = NO SIGNAL APP 下载页
+epg\.pw/stream/8770e89223a086eb1b8a0c931e42296d772a8069ad3eb72540e0c434e7cb3e93\.m3u8
+# 中天综合台标注 app.kds666 id=127 = APP 下载二维码页
+app\.kds666\.top:5566/api\.php\?id=127
+# 中天娱乐台标注 app.kds666 id=128 = APP 下载二维码页
+app\.kds666\.top:5566/api\.php\?id=128
+# 东森超视标注 bhzz WMHS = 首尔520 舞蹈节目，非东森超视
+jy\.bhzz\.today:2026/YY1/WMHS\.php
+# 东森超视标注 38.64.72.148 list/2013 = 民视台标
+38\.64\.72\.148:80/hls/modn/list/2013/chunklist[01]\.m3u8
+# 厦门卫视标注 221.226.51.220 hls/28 = 重庆卫视台标
+221\.226\.51\.220:50081/newlive/live/hls/28/live\.m3u8
+# 厦门卫视标注 118.122.144.115 hls/28 = 湖北卫视台标
+118\.122\.144\.115:8888/newlive/live/hls/28/live\.m3u8
+# 厦门卫视标注 204.12.221.218 xmws = 订购热线 400-689-3979 购物广告
+204\.12\.221\.218:8181/3m1080p/xmws\.m3u8
+# 西藏卫视标注 112.27.5.218 0119_1 = 四川卫视台标
+112\.27\.5\.218:9901/tsfile/live/0119_1\.m3u8
+# 延边卫视标注 cztvcloud SXxinchang2 = 直行冰道节目，无台标
+l\.cztvcloud\.com/channels/lantian/SXxinchang2/720p\.m3u8
+# 安多卫视标注 110.72.84.64 hls/4 = 青海台标/中国海监
+110\.72\.84\.64:808/hls/4/index\.m3u8
+# 安多卫视标注 39.164.143.66 1004_1 = CCTV1/青海卫视台标
+39\.164\.143\.66:13994/tsfile/live/1004_1\.m3u8
+# 凤凰香港标注 fengshows 0701phk72 = 凤凰卫视资讯台标，非凤凰香港
+43\.152\.224\.209/qctv\.fengshows\.cn/live/0701phk72\.flv
