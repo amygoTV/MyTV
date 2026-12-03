@@ -164,6 +164,8 @@ def sorted_channels(channels, plan=None, base_dir=None):
 # 避免因 channel_plan.json 被改而导致「拿改后名单校验改后名单」的假通过。
 # ---------------------------------------------------------------------------
 IMMUTABLE_GROUPS = ('央视频道', '卫视频道')
+# 顺序口径：央视 CCTV5+ 紧跟 CCTV5；卫视按**收视率排名**（用户明确要求），
+# 当前冻结列表即榜单，不因线路可用性/清晰度/流畅度而调整。
 
 
 def immutable_snapshot(base_dir=None):

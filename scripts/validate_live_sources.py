@@ -124,7 +124,7 @@ def main():
     if not imm_errs:
         log("央视 %d / 卫视 %d 频道数量、名单与顺序未变（冻结快照校验通过）"
             % (len(frozen["央视频道"]), len(frozen["卫视频道"])))
-        log("CCTV5+ 紧跟 CCTV5，卫视顺序按冻结快照")
+        log("CCTV5+ 紧跟 CCTV5，卫视按收视率排名（顺序冻结）")
 
     # 权威频道表覆盖的「电视台」分组；其余分组（影视轮播/体育/B站/赛事）
     # 的房间名走 live_filters.is_spam_name，避免把片名当广告台误杀。
