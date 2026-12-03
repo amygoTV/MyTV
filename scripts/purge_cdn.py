@@ -45,6 +45,7 @@ ENTRY_INDEXES = [
     "aizheteng.json",
     "aizheteng_v2.json",
     "YSCSites.json",
+    "YSCv2/YSCSites.json",
     "YSCv3/YSCSites.json",
     "YSCv3/YSCSites_v2.json",
     "TVBoxDesktop.json",
