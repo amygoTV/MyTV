@@ -207,7 +207,7 @@
       "key": "红果短剧",
       "name": "🍎红果┃短剧",
       "type": 1,
-      "api": "https://lzizy1.com/api.php/provide/vod/",
+      "api": "https://api.juliang.live/api/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -215,19 +215,6 @@
       "categories": [
         "短剧",
         "AI漫剧"
-      ]
-    },
-    {
-      "key": "红果短剧·备源",
-      "name": "🍎红果┃短剧(备)",
-      "type": 1,
-      "api": "https://api.juliang.live/api/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 0,
-      "categories": [
-        "短剧"
       ]
     },
     {
