@@ -131,28 +131,26 @@
       ]
     },
     {
-      "key": "量子资源",
-      "name": "⚛️量子资源｜CMS",
-      "type": 1,
-      "api": "https://lzizy1.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "categories": [
-        "剧情片",
-        "短剧",
-        "国产剧",
-        "喜剧片",
-        "恐怖片",
-        "动作片",
-        "欧美剧",
-        "韩国剧",
-        "大陆综艺",
-        "国产动漫",
-        "日韩动漫",
-        "记录片"
-      ]
+        "key": "无尽资源",
+        "name": "♻️无尽资源｜CMS",
+        "type": 1,
+        "api": "https://api.wujinapi.com/api.php/provide/vod",
+        "searchable": 1,
+        "quickSearch": 1,
+        "filterable": 1,
+        "changeable": 1,
+        "categories": ["剧情片", "国产剧", "喜剧片", "恐怖片", "动作片", "海外剧", "韩国剧", "大陆综艺", "国产动漫", "日韩动漫", "纪录片", "短剧", "反转爽剧", "漫剧"]
+    },
+    {
+        "key": "360资源",
+        "name": "💿360资源｜CMS",
+        "type": 1,
+        "api": "https://360zyzz.com/api.php/provide/vod",
+        "searchable": 1,
+        "quickSearch": 1,
+        "filterable": 1,
+        "changeable": 1,
+        "categories": ["剧情片", "国产剧", "喜剧片", "动作片", "欧美剧", "韩国剧", "大陆综艺", "国产动漫", "日韩动漫", "纪录片", "爽文短剧"]
     },
     {
       "key": "短剧点播",
