@@ -111,7 +111,9 @@
  "西藏卫视": [
   "http://107.150.60.122/live/xzws.m3u8",
   "http://192.151.150.154/live/xzwshd.m3u8",
-  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws"
+  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws",
+  "http://192.151.150.154/live/xzws.m3u8",
+  "http://sagrad.org:8181/3m1080p/xzws.m3u8"
  ],
  "新疆卫视": [
   "http://107.150.60.122/live/xjws.m3u8"
@@ -135,7 +137,8 @@
  ],
  "华视": [
   "http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8",
-  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476985.m3u8"
+  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476985.m3u8",
+  "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV12.m3u8"
  ],
  "中天综合台": [
   "http://50.7.233.114:8278/ctizhonghe/playlist.m3u8",
@@ -147,7 +150,8 @@
  ],
  "厦门卫视": [
   "http://183.11.239.36:808/hls/17/index.m3u8",
-  "http://120.198.86.186:9901/tsfile/live/1093_1.m3u8?key=txiptv&playlive=1&authid=0"
+  "http://120.198.86.186:9901/tsfile/live/1093_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "http://121.199.48.54/live1/jsbv2b.m3u8?id=xmws&usign=ylrAEd0VjmOW3BhAenKV4A"
  ],
  "延边卫视": [
   "https://srs.iyb983.cn/video/CYS/index.m3u8",

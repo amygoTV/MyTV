@@ -322,3 +322,23 @@ l\.cztvcloud\.com/channels/lantian/SXxinchang2/720p\.m3u8
 39\.164\.143\.66:13994/tsfile/live/1004_1\.m3u8
 # 凤凰香港标注 fengshows 0701phk72 = 凤凰卫视资讯台标，非凤凰香港
 43\.152\.224\.209/qctv\.fengshows\.cn/live/0701phk72\.flv
+# [2026-12-04 巡检] 凤凰香港 epg.pw#2 = NO SIGNAL APP 下载页
+https://epg\.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e\.m3u8
+# [2026-12-04 巡检] 凤凰资讯 fengshows 0701pin72 = 无台标监控画面
+43\.152\.224\.209/qctv\.fengshows\.cn/live/0701pin72\.flv
+# [2026-12-04 巡检] 凤凰资讯 31.43.191.125:8080/34641 = Asia 亚洲天气预报（错台）
+31\.43\.191\.125:8080/restream/restream/34641
+# [2026-12-04 巡检] 西藏卫视 112.27.5.218 0111_1 = 四川卫视台标（错台）
+112\.27\.5\.218:9901/tsfile/live/0111_1\.m3u8
+# [2026-12-04 巡检] 延边卫视 stream2.jlntv.cn jlyb/sd = 无台标风景（错台）
+stream2\.jlntv\.cn/jlyb/sd/live\.m3u8
+# [2026-12-04 巡检] 安多卫视 121.199.48.54 qhtv = CCTV1/青海台标（错台）
+121\.199\.48\.54/live1/qhtv\.m3u8
+# [2026-12-04 巡检] 安多卫视 shangyan-livod-cdn G_ANDUO = CCTV1 台标（错台）
+shangyan-livod-cdn\.cmsrict\.com/gitv_live/G_ANDUO/G_ANDUO\.m3u8
+# [2026-12-04 巡检] 华视 38.64.72.148 modn/4013 = 第一世家/民视（错台）
+38\.64\.72\.148/hls/modn/list/4013/chunklist1\.m3u8
+# [2026-12-04 巡检] 三立都会台 metvbox 476232 = NO SIGNAL APP 下载页
+cdn\.metvbox\.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476232\.m3u8
+# [2026-12-04 巡检] TVBS欢乐台 50.7.233.114 tvbs = 400-880-3839 购物广告
+50\.7\.233\.114:8278/tvbs/playlist\.m3u8

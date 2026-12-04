@@ -774,6 +774,9 @@
         "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=xzws",
         "http://107.150.60.122/live/xzws.m3u8",
         "http://192.151.150.154/live/xzwshd.m3u8"
+,
+        "http://192.151.150.154/live/xzws.m3u8",
+        "http://sagrad.org:8181/3m1080p/xzws.m3u8"
       ],
       "ipv6": [
         "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227033/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EdeTB7OZ9G_VNJk5C3t96fQ%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND",
@@ -844,6 +847,8 @@
       "order": 7,
       "ipv4": [
         "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476985.m3u8"
+,
+        "https://raw.githubusercontent.com/ChiSheng9/iptv/master/TV12.m3u8"
       ],
       "ipv6": []
     },
@@ -860,6 +865,8 @@
       "order": 9,
       "ipv4": [
         "http://50.7.233.114:8278/ctizhonghe/playlist.m3u8"
+,
+        "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/477084.m3u8"
       ],
       "ipv6": []
     },
@@ -868,6 +875,8 @@
       "order": 10,
       "ipv4": [
         "http://50.7.233.114:8278/ctient/playlist.m3u8"
+,
+        "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476996.m3u8"
       ],
       "ipv6": []
     },
@@ -892,6 +901,8 @@
         "http://107.150.60.122/live/xmws.m3u8",
         "http://183.11.239.36:808/hls/17/index.m3u8",
         "http://120.198.86.186:9901/tsfile/live/1093_1.m3u8?key=txiptv&playlive=1&authid=0"
+,
+        "http://121.199.48.54/live1/jsbv2b.m3u8?id=xmws&usign=ylrAEd0VjmOW3BhAenKV4A"
       ],
       "ipv6": []
     },
