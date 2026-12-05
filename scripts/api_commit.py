@@ -20,6 +20,15 @@ API = "https://api.github.com"
 
 
 def token():
+    """优先直接读本地 token 文件（不触发 Windows Credential Manager 登录弹窗）；
+    仅在文件缺失时才回退到 git credential fill。"""
+    import pathlib
+    tok_file = pathlib.Path(__file__).resolve().parent / "_gh_token.tmp"
+    if tok_file.exists():
+        t = tok_file.read_text(encoding="utf-8").strip()
+        if t:
+            return t
+    # 兜底：文件缺失时才走 credential manager
     env = dict(os.environ)
     for k in ("http_proxy", "https_proxy", "HTTP_PROXY", "HTTPS_PROXY"):
         env.pop(k, None)
