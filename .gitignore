@@ -23,3 +23,7 @@ scripts/_crawl_audit.py
 
 # 抽帧核验图片目录
 _audit/
+
+# 本地 GitHub PAT（明文凭据，绝不入库；推送脚本从此文件读取）
+scripts/_gh_token.tmp
+token.txt
