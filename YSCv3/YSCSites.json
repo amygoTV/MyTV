@@ -184,7 +184,18 @@
     },
     {
       "key": "红果短剧",
-      "name": "🍎红果┃短剧",
+      "name": "🍎红果║短剧|官方",
+      "type": 3,
+      "api": "csp_HongGuo",
+      "jar": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/spider/hg_v133.txt;md5;e30b95eea8d34d370ea1a825d7ce4f32",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "红果短剧CMS",
+      "name": "🍎红果║短剧|CMS备兔",
       "type": 1,
       "api": "https://api.juliang.live/api/provide/vod",
       "searchable": 1,
