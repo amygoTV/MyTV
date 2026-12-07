@@ -57,9 +57,10 @@ UA_PLAYER = 'okHttp/Mursor-1.4.0.0'
 RESOLUTION_MAP_FILE = os.path.join(HERE, 'resolution_map.json')
 _TIER_SCORE = {'4K': 4, 'FHD': 3, 'HD': 2, 'SD': 1, 'UNKNOWN': 0}
 
-# ---------------------------------------------------------------- 响应速度表（v1.6.44）
-# 用户要求：同一电视台的多条线路按「响应速度 > 分辨率 > IPv6」排列，
-# 且线路数量不做硬性上限（只要可用即可）。
+# ---------------------------------------------------------------- 响应速度表（v1.8.10 调整用途）
+# 用户要求（v1.7.2 明确、v1.8.10 落实到代码）：同一电视台的多条线路按
+# 「分辨率 > 同清晰度内响应速度 > IPv6」排列，且线路数量不做硬性上限（只要可用即可）。
+# 速度表仍是同清晰度档内的第二排序键，用于区分同一分辨率档的线路快慢。
 # 速度数据来自 scripts/probe_speed.py 的实测（TTFB 首字节时间 + 首个分片首字节），
 # 不靠 URL 字样猜——同一条线路不同时间测出的速度能差好几倍。
 SPEED_MAP_FILE = os.path.join(HERE, 'speed_map.json')
@@ -102,28 +103,30 @@ def _speed_score(info):
 
 
 def sort_by_quality(urls, res_map, speed_map=None):
-    """同一频道内排序：**响应速度 > 分辨率 > IPv6 沉底**。
+    """同一频道内排序：**分辨率 > 同清晰度内响应速度 > IPv6 沉底**（v1.8.10）。
 
-    v1.6.44：原先只按分辨率排（4K>FHD>HD>SD），用户要求把响应速度提到
-    第一优先级——实际使用中「点开 1 秒出画面」比「标称 1080P 但卡顿」更重要。
+    历史：v1.6.37 起按分辨率排（4K>FHD>HD>SD）；v1.6.44 曾把响应速度提到
+    第一优先级。v1.7.2 用户明确改为「高清优先、同清晰度看流畅度」，但当时
+    只同步了规则文档与巡检提示词，代码未跟上；v1.8.10 把排序键改回分辨率优先，
+    使 CI 每日重建与用户规则一致（此前巡检按高清排好后，次日重建会被代码按速度排回去）。
 
     分档策略（避免毫秒级抖动把顺序冲得忽快忽慢）：
-      1. 速度档位（很快/较快/一般/慢/未测）
-      2. 同档内按分辨率档位（4K>FHD>HD>SD>UNKNOWN）
-      3. 同档同分辨率保持传入顺序（稳定排序）
+      1. 分辨率档位（4K>FHD>HD>SD>UNKNOWN）——高清源永远在前
+      2. 同分辨率档内按速度档位（很快/较快/一般/慢/未测）
+      3. 同分辨率同速度档保持传入顺序（稳定排序）
     IPv6 无出口环境实测不到速度与分辨率，一律沉底。
     """
     speed_map = speed_map or {}
 
     def key(u):
         if is_ipv6(u):
-            # IPv6 沉底：速度 0 + 分辨率 0 + 显式标记排在所有 IPv4 之后
+            # IPv6 沉底：分辨率 -1 + 速度 -1，显式标记排在所有 IPv4 之后
             return (-1, -1, 0)
-        sp = _speed_score(speed_map.get(u))
         rs = _TIER_SCORE.get((res_map.get(u) or {}).get('tier', 'UNKNOWN'), 0)
-        return (sp, rs, 0)
+        sp = _speed_score(speed_map.get(u))
+        return (rs, sp, 0)
 
-    # 降序：速度档 → 分辨率档；IPv6 的 -1 保证永远垫底
+    # 降序：分辨率档 → 速度档；IPv6 的 -1 保证永远垫底
     return sorted(urls, key=key, reverse=True)
 
 # ---------------------------------------------------------------- 上游源
@@ -449,9 +452,9 @@ def build_tvlives(plan, special, out_dir, workers, probe_limit, max_per_source, 
             for u in urls:
                 if u and u not in item['urls']:
                     item['urls'].append(u)
-            # v1.6.44：同一频道的线路可能来自多次 add（保底 + 影视组补充），
-            # 合并后必须重新按「速度 > 分辨率 > IPv6」整体排序，否则会出现
-            # 「慢—一般—慢」的乱序（风云剧场曾因此不满足单调）。
+            # v1.8.10：同一频道的线路可能来自多次 add（保底 + 影视组补充），
+            # 合并后必须重新按「分辨率 > 同档速度 > IPv6」整体排序，否则会出现
+            # 「高清—标清—高清」的乱序（风云剧场曾因此不满足单调）。
             item['urls'] = sort_by_quality(item['urls'], res_map, speed_map)
         else:
             index[key] = len(group_items[group])
@@ -474,7 +477,7 @@ def build_tvlives(plan, special, out_dir, workers, probe_limit, max_per_source, 
         rest = [u for u in v4_all if u not in alive_urls]
         urls = [u for u in alive + rest + v6_map.get(name, [])
                 if not is_blacklisted(u)]
-        # v1.6.44：同一频道内线路按「响应速度 > 分辨率 > IPv6 沉底」排序。
+        # v1.8.10：同一频道内线路按「分辨率 > 同档速度 > IPv6 沉底」排序。
         # 频道间顺序由上面的 sorted_channels(channels, plan) 决定，不受影响。
         urls = sort_by_quality(urls, res_map, speed_map)
         add(GROUP_MAP.get(meta['group'], meta['group']), name, urls)
