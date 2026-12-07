@@ -5,24 +5,12 @@
       "name": "🍚饭太硬🍚"
     },
     {
-      "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/feimao/api.json",
-      "name": "🐼肥猫宝贝🐼"
-    },
-    {
-      "url": "https://9280.kstore.vip/newwex.json",
-      "name": "🐮王二小🐮"
-    },
-    {
-      "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/PG/api.json",
-      "name": "🍎PG线路🍎"
-    },
-    {
       "url": "http://www.y456y.com",
       "name": "🐟摸鱼儿🐟"
     },
     {
-      "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/xiaomi/api.json",
-      "name": "🌾小米线路🌾"
+      "url": "https://9280.kstore.vip/newwex.json",
+      "name": "🐮王二小🐮"
     },
     {
       "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/YSCv3/YSCSites_v2.json",
@@ -35,6 +23,18 @@
     {
       "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/xiaosa/api.json",
       "name": "🎬潇洒线路🎬"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/feimao/api.json",
+      "name": "🐼肥猫宝贝🐼"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/xiaomi/api.json",
+      "name": "🌾小米线路🌾"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/PG/api.json",
+      "name": "🍎PG线路🍎"
     }
   ]
 }
