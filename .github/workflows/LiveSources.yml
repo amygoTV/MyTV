@@ -1,6 +1,6 @@
 name: Live Sources Rebuild
 
-# 直播源自动重建（每天凌晨 02:17 北京时间跑一次）
+# 直播源自动重建（每天北京时间重建一次；多 cron 时隙 + 当日去重，抗 GitHub 排队延迟）
 # 流程：权威频道表保底(CCTV1-17/31省卫视+深圳/教育台) + 上游补充 → 过滤广告台名称/错台
 #       （台标正确的正常频道即使插播广告也保留）→ 逐条实测 IPv4 可播性 → IPv6 备用保留
 #       → 3 IPv4 + 2 IPv6 组装 → 校验 → 提交
@@ -12,13 +12,18 @@ name: Live Sources Rebuild
 
 on:
   schedule:
-    # ⭐ 避开 GitHub Actions 排队高峰（2026-11-23 依据实测调整，v1.6.34）
-    #   - GitHub 官方：每小时「整点」是最高峰，负载过高会直接丢弃排队任务；建议用非整点分钟。
-    #   - 本仓库 12 次 schedule 实际触发散布在 UTC 00/07/11/15/19/20/23（11、15 点各 3 次最拥堵）；
-    #     原 UTC 18:17（北京 02:17）常被推迟 1.5~5 小时到 19/20/23 点才跑。
-    #   - 新时间 UTC 08:47 = 北京 16:47 = 美东 EST 03:47（深夜低峰），历史数据中 UTC 08 零拥堵；
-    #     分钟 47 避开整点。直播源傍晚更新完，正好覆盖晚间收视高峰。
-    - cron: '47 8 * * *'
+    # ⭐ 多时隙 + 当日去重（2026-12-07，v1.6.69）
+    #   - 根因：GitHub Actions schedule 是 best-effort。单一 cron 实测被固定推迟约 8h41m
+    #     （UTC 08:47 配好却总在 UTC 17:2x 才跑），「挑低峰时段」无法根治。
+    #   - 对策：全天布 6 个非整点 cron，任一命中即可落地；precheck job 按北京时间判断
+    #     当天是否已有自动重建 commit，有则后续时隙全部跳过 → 每天只重建一次。
+    #   - 首个时隙 UTC 00:07 若按实测延迟 ~8h41m 落地，正好是北京 16:47（原目标时间）。
+    - cron: '7 0 * * *'     # 北京 08:07 → 延迟后约 16:47
+    - cron: '13 4 * * *'    # 北京 12:13 → 延迟后约 20:53
+    - cron: '47 8 * * *'    # 北京 16:47（原主时隙，保留）
+    - cron: '23 12 * * *'   # 北京 20:23
+    - cron: '31 16 * * *'   # 北京 00:31（次日）
+    - cron: '41 20 * * *'   # 北京 04:41（次日）
   workflow_dispatch:
     inputs:
       probe_limit:
@@ -35,7 +40,44 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # 当日去重：北京时间当天已有自动重建 commit 则跳过，避免 6 个时隙重复重建。
+  # workflow_dispatch 手动触发永远强制跑（用户主动点就是想立刻重建）。
+  precheck:
+    runs-on: ubuntu-latest
+    outputs:
+      should_run: ${{ steps.gate.outputs.should_run }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          # 必须全历史：若最近一次 rebuild 之后夹了人工 commit，浅 clone 会漏掉
+          # rebuild commit → gate 误判「今天没跑过」→ 6 个时隙重复重建。
+          fetch-depth: 0
+      - name: Gate - skip if already rebuilt today (Asia/Shanghai)
+        id: gate
+        run: |
+          set -euo pipefail
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "手动触发：强制重建"
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          today="$(TZ=Asia/Shanghai date +%Y-%m-%d)"
+          last_ts="$(git log -1 --format=%ct --grep='自动重建直播源' || true)"
+          if [ -n "$last_ts" ]; then
+            last_day="$(TZ=Asia/Shanghai date -d "@${last_ts}" +%Y-%m-%d)"
+            if [ "$last_day" = "$today" ]; then
+              echo "今天($today)已成功重建过，跳过本次时隙"
+              echo "should_run=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+          echo "今天($today)尚未重建，继续执行"
+          echo "should_run=true" >> "$GITHUB_OUTPUT"
+
   rebuild:
+    needs: precheck
+    if: needs.precheck.outputs.should_run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
