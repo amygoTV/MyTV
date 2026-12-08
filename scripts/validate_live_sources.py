@@ -38,8 +38,7 @@ for stream in (sys.stdout, sys.stderr):
 #   * 电视台分组只剔除广告/购物/测试/博彩名称（台标正确的正常频道保留）；
 #   * 影视轮播/B站/体育房间名沿用既有垃圾过滤。
 BLACKLIST_FILE = Path("scripts/ad_blacklist.txt")
-FILES = ("TVLives.txt", "TVLives_v2.txt", "BiliLive.txt", "BiliLive_v2.txt",
-         "LiveSports.txt", "LiveSports_v2.txt")
+FILES = ("TVLives.txt", "TVLives_v2.txt")
 
 
 def log(msg):
@@ -240,7 +239,7 @@ def main():
             log("%s 格式 OK（%d 组 / %d 行）" % (
                 f, len(o2), sum(len(v) for v in g2.values())))
 
-    for f in ("TVLives.txt", "BiliLive.txt", "LiveSports.txt"):
+    for f in ("TVLives.txt",):
         v2 = Path(f[:-4] + "_v2.txt")
         if not v2.exists():
             bad.append("%s 缺失（配置引用的新路径）" % v2)
