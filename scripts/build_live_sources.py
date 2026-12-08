@@ -23,7 +23,7 @@
    不输出空行，频道名不重复。逗号多地址写法客户端只取第一栏（表现为每频道
    只有一条线路），同名多行则会让客户端建表报错（表现为直播列表为空）。
 
-输出文件：TVLives.txt（央视/卫视/港澳台/NewTV电影/NewTV体育）、BiliLive.txt、LiveSports.txt
+输出文件：TVLives.txt（央视/卫视/港澳台/NewTV电影/NewTV体育）[v1.8.17 起 BiliLive/LiveSports 已废弃]
 
 用法：
     python3 scripts/build_live_sources.py                       # 全量
