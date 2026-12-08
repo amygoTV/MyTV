@@ -23,8 +23,6 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TARGETS = [
     ('直播源(TXT)', 'TVLives.txt', 'TVLives.txt'),
     ('直播源(M3U)', 'TVLives.m3u', 'TVLives.m3u'),
-    ('B站直播', 'BiliLive.txt', 'BiliLive.txt'),
-    ('体育直播', 'LiveSports.txt', 'LiveSports.txt'),
 ]
 
 
