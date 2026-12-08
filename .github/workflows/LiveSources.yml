@@ -159,9 +159,9 @@ jobs:
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          # ⚠️ 必须连 *_v2.* 一起 add：客户端配置引用的是 TVLives_v2.txt /
-          # LiveSports_v2.txt / BiliLive_v2.txt（v1.6.6 起改用 v2 新路径规避
-          # CDN 陈旧缓存）。此前只 add 主文件，导致 v2 永远停留在旧版本——
+          # ⚠️ 必须连 *_v2.* 一起 add：客户端配置引用的是 TVLives_v2.txt
+          # （v1.6.6 起改用 v2 新路径规避 CDN 陈旧缓存）。此前只 add 主文件，
+          # 导致 v2 永远停留在旧版本——
           # 工作区里两者一致、validate 照样通过，仓库却已不一致。
           # ⚠️⚠️ 刻意**不要**把 TVLivesBackup.txt / TVLivesBackup.m3u 加进来：
           #   它们是**静态备选源**，不参与每晚重建（2026-11-23 用户明确决定「不动」）。
@@ -169,8 +169,7 @@ jobs:
           #   供客户端「(备)」/「备选直播源」入口使用。
           #   代价：主源新增/删除频道时备选源会落后 —— 这是接受的取舍，
           #   需要时手工同步一次（cp TVLives_v2.txt TVLivesBackup.txt 等）。
-          git add TVLives.txt TVLives_v2.txt TVLives.m3u TVLives_v2.m3u \
-                  BiliLive.txt BiliLive_v2.txt LiveSports.txt LiveSports_v2.txt
+          git add TVLives.txt TVLives_v2.txt TVLives.m3u TVLives_v2.m3u
           if git diff --cached --name-only | grep -q .; then
             # 简短统计来自上一步的变更报告（step id: report），
             # 写进 commit message → git log 一眼看出这次改了啥
@@ -203,7 +202,7 @@ jobs:
         if: env.PURGE == '1'
         run: |
           set -e
-          for pair in "TVLives.txt TVLives_v2.txt" "LiveSports.txt LiveSports_v2.txt" "BiliLive.txt BiliLive_v2.txt"; do
+          for pair in "TVLives.txt TVLives_v2.txt"; do
             set -- $pair
             if ! git show "HEAD:$1" | cmp -s - <(git show "HEAD:$2"); then
               echo "::error::已提交的 $1 与 $2 内容不一致（漏提交？），客户端读的是 $2"
@@ -213,7 +212,7 @@ jobs:
           echo "已提交内容一致性校验通过"
 
       # 防回归：jsdelivr 的 purge **只覆盖 CF+FY，不覆盖 Gcore 边缘**。
-      #   而 TVLives_v2.* / BiliLive_v2.* / LiveSports_v2.* 每天由本工作流重建 →
+      #   而 TVLives_v2.* 每天由本工作流重建 →
       #   一旦有配置把它们指向 gcore，该入口就永远是旧版（v1.6.30 实测：gcore 上
       #   的 TVLives_v2.txt 仍是含广告污染源的旧内容，主 cdn 已是新版）。
       #   规则：**每天会变的文件只走 cdn；gcore 只放静态不变的 TVLivesBackup.m3u**。
@@ -222,7 +221,7 @@ jobs:
           set -e
           bad=0
           while IFS= read -r f; do
-            hits=$(grep -n "gcore\..*master/TVLives_v2\|gcore\..*master/BiliLive_v2\|gcore\..*master/LiveSports_v2" "$f" || true)
+            hits=$(grep -n "gcore\..*master/TVLives_v2" "$f" || true)
             if [ -n "$hits" ]; then
               echo "::error::$f 把每天重建的源指向 gcore（purge 不覆盖 Gcore → 永远陈旧）: $hits"
               bad=1
@@ -253,8 +252,6 @@ jobs:
             echo ""
             echo "产物文件（**主文件 + v2 一起提交**，客户端订阅的是 _v2 那份）："
             echo "- TVLives.txt / **TVLives_v2.txt** / TVLives.m3u / **TVLives_v2.m3u**"
-            echo "- BiliLive.txt / **BiliLive_v2.txt**"
-            echo "- LiveSports.txt / **LiveSports_v2.txt**"
             echo ""
             echo "静态备选源 TVLivesBackup.txt / TVLivesBackup.m3u **不在重建范围**（抗每晚覆盖，需手工同步）"
             echo ""
