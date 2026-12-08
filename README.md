@@ -22,7 +22,7 @@ https://gcore.jsdelivr.net/gh/amygoTV/MyTV@master/TVLives_v2.m3u
 
 GitHub Actions 每天北京时间 02:17 运行一次（`.github/workflows/LiveSources.yml`）：权威频道表保底 + 上游拉取 → 广告台名称/错台过滤 → 逐条实测可播 → 组装。校验「保底频道齐全 + 央视顺序 + 无地方频道 + 无广告台名称/黑名单源」通过才提交，无变化不提交。IPv6 源（移动 IPTV）无探测出口，作为备用排 IPv4 之后。
 
-> 平台直播（抖音 / B站 / 虎牙 / 斗鱼 / Twitch）已从订阅中移除（原 `PlatformLive.txt` 上游失效，现已停止提供）。B站直播专线见 `BiliLive.txt`。
+> 平台直播（抖音 / B站 / 虎牙 / 斗鱼 / Twitch）及赛事聚合均已从订阅中移除。当前只保留央视 / 卫视 / 港澳台主直播源。
 
 ## 一之二、影视仓单仓配置 YSCSites.json
 
@@ -39,26 +39,8 @@ https://gcore.jsdelivr.net/gh/amygoTV/MyTV@master/YSCSites.json
 - 兼容 **LuckyWDGS/YingShiCang 3.6.1**：该版本按 `sites[].categories` 做每站独立的分类白名单。聚合配置里每个站只声明自己的分类；若只想看某一类，可直接导入下面 `YSC/*.json` 单用途配置（每份只有一个站）。
 - 原有 CMS 7 站分类继续按 `ac=videolist&t=<type_id>&pg=1` 实测校准：大类标记在前、有数据的子分类在后。短剧 / 漫剧真正有内容的是 `AI漫剧`、`擦边短剧`、`漫剧`、`爽文短剧` 等子分类，点空壳父类可能没资源。
 - `spider` 已改为本仓库自托管 `spider/fan.txt`（MD5 `654fb7dcb0aeaaea7dba0e662395f38e`），与影视仓内置 `source-20261022.jar` 完全一致；`csp_AiDjGuard`、`csp_BiliGuard`、`csp_KanqiuGuard`、`csp_LiveGzGuard`、`csp_DoubaoGuard`、`csp_AllliveGuard`、`csp_Dm84Guard` 均可由影视仓内置插件直接加载，不必再依赖第三方 jar 地址。
-- 内置直播 `lives`：`TVLives_v2.txt`（央视 CCTV1-17 / CETV-1 / 31 省卫视 + 深圳 / 影视轮播）、`BiliLive_v2.txt`（B站直播专线）与赛事轮播源。
+- 内置直播 `lives`：`TVLives_v2.txt`（央视 CCTV1-17 / CETV-1 / 31 省卫视 + 深圳 / 影视轮播）。
 - 采集接口来自公开采集站，可用性随时间变化；某个源失效时在影视仓内切换其它源即可。
-
-### B站直播镜像
-
-- `BiliLive.txt`：B站直播专线，按分区（情感杂谈 / 户外 / 疗愈助眠等）分组，由工作流每天重建。走 `cdn.jsdelivr.net` 加速，电视端无需直连海外域名。
-- 说明：抖音 / 虎牙 / 斗鱼 / Twitch 等平台直播订阅（原 `PlatformLive.txt`）因上游失效已移除。
-- 说明：快手自 2025 年底起对匿名访问限流，没有稳定的公开直播订阅；若必须看快手直播，需在「纯粹直播」等客户端中填入自己的快手 Cookie，TVBox 的静态订阅无法提供。
-
-## 一之二之二、电脑桌面版（TVBox Desktop）
-
-Windows 桌面客户端 [TVBox Desktop](https://github.com/hgtuj5688/tvbox-desktop) 可直接加载本仓库的桌面专用配置：
-
-```text
-https://gcore.jsdelivr.net/gh/amygoTV/MyTV@master/TVBoxDesktop.json
-```
-
-- 该客户端把数字 `type=3` 当苹果 CMS、`type=1` 当网页规则站，与安卓 TVBox 不同；`TVBoxDesktop.json` 已做转换：11 个 CMS 站写为 `type: "cms"`，10 个 `csp_*` Spider 站写为 `type: "spider"`（桌面端会灰显并提示无法运行）。
-- 直播线路含 TVLives / BiliLive 与赛事 M3U（原 PlatformLive 已移除）。
-- 需要完整短剧 / 赛事 / 课堂 Spider 体验时，请用安卓影视仓加载 `YSCSites.json`；桌面版主要覆盖影视点播与直播。
 
 ## 一之三、垂直分类独立采集站（YSC/*.json）
 
@@ -112,7 +94,7 @@ https://gcore.jsdelivr.net/gh/amygoTV/MyTV@master/aizheteng_v2.json
 
 - `urls`：21 条线路，全部指向 `github.com/amygoTV/MyTV` 本仓库：原有 6 条 + `💣王炸资源💣` 聚合配置 + 14 条垂直分类单用途配置；**实际输出不含外部站点**，`scripts/aizheteng_sources.json` 里保留的少数外部地址仅作 CI 验活兜底（自托管节点都挂时才可能启用）。
 - `zheteng.json` 的 `storeHouse` 只保留 2 条：主节点 `cdn.jsdelivr.net` 与备节点 `gcore.jsdelivr.net`，均指向 `aizheteng.json`；不再放入 `YSCSites.json` 或各垂直分类配置。
-- 各单仓配置内的 `lives` 统一指向本仓库的 `TVLives.txt`、`BiliLive.txt`（均通过 `cdn.jsdelivr.net` 加速）。
+- 各单仓配置内的 `lives` 统一指向本仓库的 `TVLives_v2.txt`（通过 `cdn.jsdelivr.net` 加速）。
 
 ### 自动更新
 
