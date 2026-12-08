@@ -310,6 +310,8 @@ def write_txt(path, lines):
       * 数据行之间不能有空行——空行不含 :// 会被当成频道指令行，
         轻则解析中断、重则整个直播列表为空。
     """
+    # v1.8.16: strip residual U+FEFF at line start (prev content may carry BOM as char)
+    lines = [ln.lstrip('\ufeff') for ln in lines]
     data = '\r\n'.join(lines) + '\r\n'
     with open(path, 'wb') as f:
         f.write(b'\xef\xbb\xbf' + data.encode('utf-8'))
@@ -630,7 +632,7 @@ def load_prev(out_dir, name):
     p = os.path.join(out_dir, name)
     if os.path.exists(p):
         try:
-            with open(p, encoding='utf-8', newline='') as f:
+            with open(p, encoding='utf-8-sig', newline='') as f:
                 return f.read()
         except Exception:
             pass
