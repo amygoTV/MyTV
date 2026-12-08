@@ -676,14 +676,9 @@ def main():
     special = build_special_lives(args.out_dir, args.workers, args.probe_limit)
 
     summary, failed, built = {}, [], []
+    # v1.8.17: bilibili / livesports abandoned, keep TVLives only
     jobs = [('TVLives.txt', lambda: build_tvlives(plan, special, args.out_dir, args.workers,
                     args.probe_limit, args.max_per_source))]
-    if not args.only_tvlives:
-        jobs += [
-            ('BiliLive.txt', lambda: build_simple('BiliLive.txt', BILI_SOURCES, args.out_dir,
-                            args.workers, args.probe_limit, args.max_per_source)),
-            ('LiveSports.txt', lambda: build_live_sports(args.out_dir, args.workers, args.probe_limit)),
-        ]
     for name, fn in jobs:
         prev = load_prev(args.out_dir, name)
         res = fn()
