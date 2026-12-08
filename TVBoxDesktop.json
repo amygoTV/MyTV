@@ -682,11 +682,6 @@
       "epg": "http://epg.112114.xyz/?ch={name}&date={date}"
     },
     {
-      "name": "📺B站直播适配📺",
-      "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/BiliLive_v2.txt"
-    },
-    {
       "name": "⚽赛事直播·虎牙",
       "type": 0,
       "url": "https://sub.ottiptv.cc/huyayqk.m3u"
