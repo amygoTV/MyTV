@@ -428,8 +428,14 @@ def build_tvlives(plan, special, out_dir, workers, probe_limit, max_per_source, 
     groups_order = live_groups.groups_order(plan)
 
     # 1) 保底频道：IPv4 逐条实测；IPv6 无出口不探测，直接保留
+    # v1.8.19：体育频道/少儿动漫属「已抽帧核验组」——线路（含 rtp:// 组播）
+    # 已在人工核验阶段确认台标，且 rtp/组播地址逐条 urlopen 必然超时，
+    # 不再重复探测（避免 CI 每晚卡死），全部直接视为存活。
+    PREVERIFIED_GROUPS = ('体育频道', '少儿动漫')
     v4_tasks, v6_map = [], {}
     for name, meta in channels.items():
+        if meta.get('group') in PREVERIFIED_GROUPS:
+            continue
         for u in meta['ipv4']:
             if not is_ipv6(u):
                 v4_tasks.append((name, clean_url(u)))

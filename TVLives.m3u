@@ -95,8 +95,8 @@ http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221
 http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001241/index.m3u8
 #EXTINF:-1 group-title="央视",CETV-1
 http://198.204.228.26/live/cetv1hd.m3u8
-http://xch819.cn:7788/923287154
 http://175.24.134.198:1234/923287154
+http://xch819.cn:7788/923287154
 http://110.72.84.44:808/hls/129/index.m3u8
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226494/1.m3u8?
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226494/1.m3u8?&bak=2
@@ -341,19 +341,10 @@ http://204315.xyz:20204/rtp/233.18.204.48:5140
 http://204.12.221.218:8181/3m1080p/fyjc.m3u8
 #EXTINF:-1 group-title="影视轮播",兵器科技
 http://60.4.28.14:8077/rtp/239.253.93.47:6435
-#EXTINF:-1 group-title="影视轮播",央视台球
-http://183.237.95.108:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0
-http://198.204.228.26/live/ystq.m3u8
 #EXTINF:-1 group-title="影视轮播",女性时尚
 http://111.61.236.247:9081/hls/59/index.m3u8
 #EXTINF:-1 group-title="影视轮播",风云音乐
 http://198.204.228.26/live/fyyy.m3u8
-#EXTINF:-1 group-title="影视轮播",动漫秀场
-http://1.192.242.60:8188/rtp/239.16.20.40:10400
-http://39.77.24.223:4002/rtp/239.253.254.115:8000
-http://39.77.158.179:4002/rtp/239.253.254.115:8000
-http://39.77.255.68:4002/rtp/239.253.254.115:8000
-http://39.77.158.156:4002/rtp/239.253.254.115:8000
 #EXTINF:-1 group-title="影视轮播",老故事
 http://175.24.134.198:1234/884121956
 http://124.165.188.116:7788/884121956
@@ -371,15 +362,41 @@ http://124.165.188.116:7788/624878970
 https://iptv.raind.fun/624878970
 #EXTINF:-1 group-title="影视轮播",世界地理
 http://111.61.236.247:9081/hls/62/index.m3u8
-#EXTINF:-1 group-title="影视轮播",游戏风云
+#EXTINF:-1 group-title="体育频道",广东体育
+http://167.88.62.43:64013/0.ts
+#EXTINF:-1 group-title="体育频道",央视台球
+http://183.237.95.108:9901/tsfile/live/1072_1.m3u8?key=txiptv&playlive=1&authid=0
+http://198.204.228.26/live/ystq.m3u8
+#EXTINF:-1 group-title="体育频道",游戏风云
 http://1.192.242.60:8188/rtp/239.16.20.112:11120
 http://39.77.255.68:4002/rtp/239.253.254.95:8000
 http://39.77.158.156:4002/rtp/239.253.254.95:8000
 http://39.77.24.223:4002/rtp/239.253.254.95:8000
-#EXTINF:-1 group-title="影视轮播",睛彩篮球
+#EXTINF:-1 group-title="体育频道",睛彩篮球
 http://114.254.36.150:8888/rtp/239.3.1.126:8001
 http://111.196.134.194:20000/rtp/239.3.1.126:8001
-#EXTINF:-1 group-title="影视轮播",高尔夫网球
+#EXTINF:-1 group-title="体育频道",高尔夫网球
 http://204315.xyz:20204/rtp/233.18.204.181:5140
-#EXTINF:-1 group-title="体育频道",广东体育
-http://167.88.62.43:64013/0.ts
+#EXTINF:-1 group-title="体育频道",劲爆体育
+http://120.238.94.82:9901/tsfile/live/1086_1.m3u8
+#EXTINF:-1 group-title="少儿动漫",动漫秀场
+http://1.192.242.60:8188/rtp/239.16.20.40:10400
+http://39.77.24.223:4002/rtp/239.253.254.115:8000
+http://39.77.158.179:4002/rtp/239.253.254.115:8000
+http://39.77.255.68:4002/rtp/239.253.254.115:8000
+http://39.77.158.156:4002/rtp/239.253.254.115:8000
+#EXTINF:-1 group-title="少儿动漫",金鹰卡通
+http://120.198.95.220:9901/tsfile/live/1033_1.m3u8?key=txiptv
+http://218.77.84.102:85/tsfile/live/153/2009_1.m3u8?key=txiptv
+http://120.198.86.186:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="少儿动漫",卡酷少儿
+http://218.13.170.98:9901/tsfile/live/1021_1.m3u8
+http://110.72.84.47:808/hls/138/index.m3u8
+#EXTINF:-1 group-title="少儿动漫",优漫卡通
+http://175.24.134.198:1234/626064703
+http://116.237.170.51:7788/626064703
+#EXTINF:-1 group-title="少儿动漫",嘉佳卡通
+http://116.237.170.51:7788/614952364
+http://39.165.39.49:85/tsfile/live/1157_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 group-title="少儿动漫",浙江少儿
+http://ali-xwl.cztv.com/live/channel081080Plxw.m3u8
