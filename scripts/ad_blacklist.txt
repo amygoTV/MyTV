@@ -376,3 +376,11 @@ epg\.pw/stream/25677ac2e8c1f7c3dd6359c43eb5f0f54efb3f5c11f9dda18d01b3e0308ed017\
 110\.72\.84\.47:808/hls/61/index\.m3u8
 # [2026-12-04 补源核验] VIUTV app.kds666 id=11 = APP下载广告
 app\.kds666\.top:5566/api\.php\?id=11
+# [2026-12-11 每周巡检] CCTV-12 107.150.60.122/live//cctv12hd = 常驻 400-689-3979 购物热线污染
+107\.150\.60\.122/live//cctv12hd\.m3u8
+# [2026-12-11 每周巡检] CCTV-8 192.151.150.154/cctv8k = CCTV8K 超高清彩条测试卡（错台）
+192\.151\.150\.154/live/cctv8k\.m3u8
+# [2026-12-11 每周巡检] 湖南卫视 satellitepull.cnr.cn wx32hunws = 已知坏域名/抽帧失败
+satellitepull\.cnr\.cn/live/wx32hunws/playlist\.m3u8
+# [2026-12-11 每周巡检] 都市剧场 satellitepull.cnr.cn wxcqxwgb = 已知坏域名/抽帧失败
+satellitepull\.cnr\.cn/live/wxcqxwgb/playlist\.m3u8
