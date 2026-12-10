@@ -945,6 +945,15 @@
         "http://ali-xwl.cztv.com/live/channel081080Plxw.m3u8"
       ],
       "ipv6": []
+    },
+    "风云足球": {
+      "group": "体育频道",
+      "order": 6,
+      "ipv4": [
+        "http://204.12.221.218:8181/3m1080p/fyzq.m3u8",
+        "http://120.238.84.45:9901/tsfile/live/1087_1.m3u8?key=txiptv&playlive=1&authid=0"
+      ],
+      "ipv6": []
     }
   },
   "hktw_order": [
