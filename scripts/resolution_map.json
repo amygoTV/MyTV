@@ -575,12 +575,6 @@
   "tier": "UNKNOWN",
   "ok": false
  },
- "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8": {
-  "w": 3840,
-  "h": 2160,
-  "tier": "4K",
-  "ok": true
- },
  "http://112.27.5.218:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "w": 720,
   "h": 576,
@@ -900,12 +894,6 @@
   "ok": false
  },
  "http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001130/index.m3u8": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
- },
- "http://112.27.5.218:9901/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "w": 0,
   "h": 0,
   "tier": "UNKNOWN",
@@ -2963,12 +2951,6 @@
   "tier": "FHD",
   "ok": true
  },
- "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8": {
-  "w": 3840,
-  "h": 2160,
-  "tier": "4K",
-  "ok": true
- },
  "http://38.75.136.137:98/gslb/dsdqpub/cetv4.m3u8?auth=testpub": {
   "w": 720,
   "h": 576,
@@ -2993,19 +2975,7 @@
   "tier": "SD",
   "ok": true
  },
- "http://39.165.39.49:19901/tsfile/live/1140_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
- },
  "http://60.187.246.195:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
- },
- "http://39.165.39.49:19901/tsfile/live/1127_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "w": 0,
   "h": 0,
   "tier": "UNKNOWN",
@@ -3028,12 +2998,6 @@
   "h": 1080,
   "tier": "FHD",
   "ok": true
- },
- "http://39.165.39.49:19901/tsfile/live/1129_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
  },
  "http://38.75.136.137:98/gslb/dsdqbv/zjwshd.m3u8?auth=test20251009": {
   "w": 1920,
@@ -3059,12 +3023,6 @@
   "tier": "FHD",
   "ok": true
  },
- "http://39.165.39.49:19901/tsfile/live/1128_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
- },
  "http://173.208.212.130:8181/720p/hnws.m3u8": {
   "w": 1920,
   "h": 1080,
@@ -3082,12 +3040,6 @@
   "h": 1080,
   "tier": "FHD",
   "ok": true
- },
- "http://39.165.39.49:19901/tsfile/live/1134_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
  },
  "http://38.75.136.137:98/gslb/dsdqbv/jswshd.m3u8?auth=test20251009": {
   "w": 1920,
@@ -3125,12 +3077,6 @@
   "tier": "UNKNOWN",
   "ok": false
  },
- "http://39.165.39.49:19901/tsfile/live/1133_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
- },
  "http://38.75.136.137:98/gslb/dsdqbv/bjwshd.m3u8?auth=test20251009": {
   "w": 1920,
   "h": 1080,
@@ -3148,24 +3094,6 @@
   "h": 1080,
   "tier": "FHD",
   "ok": true
- },
- "http://39.165.39.49:19901/tsfile/live/1131_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
- },
- "http://39.165.39.49:19901/tsfile/live/1141_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
- },
- "http://39.165.39.49:19901/tsfile/live/1105_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
  },
  "http://38.75.136.137:98/gslb/dsdqbv/sdwshd.m3u8?auth=test20251009": {
   "w": 1920,
@@ -3226,12 +3154,6 @@
   "h": 1080,
   "tier": "FHD",
   "ok": true
- },
- "http://39.165.39.49:19901/tsfile/live/1143_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
  },
  "http://173.208.212.130:8181/720p/tjws.m3u8": {
   "w": 1280,
@@ -3340,12 +3262,6 @@
   "h": 1080,
   "tier": "FHD",
   "ok": true
- },
- "http://39.165.39.49:19901/tsfile/live/1149_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=jlwshd": {
   "w": 1280,
@@ -3738,6 +3654,90 @@
   "ok": true
  },
  "http://124.165.251.82:85/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://124.165.251.82:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://124.165.251.82:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://124.165.251.82:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://124.165.251.82:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://124.165.251.82:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://124.165.251.82:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://124.165.251.82:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://120.238.84.45:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://120.238.84.45:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://120.238.84.45:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://120.238.84.45:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://124.165.251.82:85/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "w": 1920,
   "h": 1080,
   "tier": "FHD",
