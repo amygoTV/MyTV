@@ -345,8 +345,9 @@
       "group": "卫视频道",
       "order": 4,
       "ipv4": [
-        "http://39.165.39.49:19901/tsfile/live/1130_1.m3u8?key=txiptv&playlive=0&authid=0",
-        "http://112.27.5.218:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "https://iptv.acgomo.top//relay/ysp-bjws.m3u8",
+        "https://iptv.acgomo.top/relay/ysp-bjws.m3u8",
+        "http://iptv.acgomo.top//relay/ysp-bjws.m3u8"
       ],
       "ipv6": [
         "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226900/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EcYPi33WFyhvd6SjmqUKhJg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND",
