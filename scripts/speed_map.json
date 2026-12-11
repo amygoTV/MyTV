@@ -1762,5 +1762,11 @@
   "seg_ttfb_ms": 517.3,
   "total_ms": 983.7,
   "ttfb_ms": 466.4
+ },
+ "http://124.165.251.82:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 109.4,
+  "total_ms": 109.4,
+  "ttfb_ms": 109.4
  }
 }

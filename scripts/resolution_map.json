@@ -3706,5 +3706,11 @@
   "h": 720,
   "tier": "HD",
   "ok": true
+ },
+ "http://124.165.251.82:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
  }
 }

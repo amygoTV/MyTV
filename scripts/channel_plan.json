@@ -68,6 +68,7 @@
       "group": "央视频道",
       "order": 0,
       "ipv4": [
+        "http://124.165.251.82:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://112.27.5.218:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0"
       ],
       "ipv6": [
