@@ -345,9 +345,9 @@
       "group": "卫视频道",
       "order": 4,
       "ipv4": [
-        "https://iptv.acgomo.top//relay/ysp-bjws.m3u8",
-        "https://iptv.acgomo.top/relay/ysp-bjws.m3u8",
-        "http://iptv.acgomo.top//relay/ysp-bjws.m3u8"
+        "http://116.237.170.51:7788/630287636",
+        "http://198.204.228.26/live/bjwshd.m3u8",
+        "http://192.151.150.154/live/bjwshd.m3u8"
       ],
       "ipv6": [
         "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226900/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EcYPi33WFyhvd6SjmqUKhJg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND",

@@ -384,3 +384,7 @@ app\.kds666\.top:5566/api\.php\?id=11
 satellitepull\.cnr\.cn/live/wx32hunws/playlist\.m3u8
 # [2026-12-11 每周巡检] 都市剧场 satellitepull.cnr.cn wxcqxwgb = 已知坏域名/抽帧失败
 satellitepull\.cnr\.cn/live/wxcqxwgb/playlist\.m3u8
+# [2026-12-11 北京卫视补源] acgomo relay ysp-bjws = 6秒解码 I/O error/TIMEOUT 全死(3轮0帧)
+iptv\.acgomo\.top/(//)?relay/ysp-bjws\.m3u8
+# [2026-12-11 北京卫视补源] acgomo 数字转发 630287636 = HEAD快但6秒解码 I/O error
+iptv\.acgomo\.top/(//)?630287636
