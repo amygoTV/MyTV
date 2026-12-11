@@ -32,6 +32,7 @@
   "http://112.27.5.218:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "CCTV10": [
+  "http://120.198.86.186:9901/tsfile/live/1092_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://112.27.5.218:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://116.237.170.51:7788/624878405"
  ],
@@ -116,6 +117,7 @@
   "http://58.56.162.102:4466/newlive/live/hls/32/live.m3u8"
  ],
  "陕西卫视": [
+  "http://124.165.251.82:85/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://112.27.5.218:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "四川卫视": [
@@ -262,6 +264,7 @@
   "http://116.237.170.51:7788/630291707"
  ],
  "青海卫视": [
+  "http://124.165.251.82:85/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://112.27.5.218:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://116.237.170.51:7788/947472506",
   "http://58.56.162.102:4466/newlive/live/hls/42/live.m3u8"
@@ -310,6 +313,7 @@
   "http://112.27.5.218:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "CCTV16": [
+  "http://120.198.86.186:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "CCTV17": [
@@ -336,7 +340,9 @@
   "http://222.71.55.147:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0",
   "http://112.27.5.218:9901/tsfile/live/0116_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
- "甘肃卫视": [],
+ "甘肃卫视": [
+  "http://120.198.86.186:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0"
+ ],
  "安多卫视": [
   "http://107.150.60.122/live/adws.m3u8"
  ]

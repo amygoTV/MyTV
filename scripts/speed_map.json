@@ -1768,5 +1768,35 @@
   "seg_ttfb_ms": 109.4,
   "total_ms": 109.4,
   "ttfb_ms": 109.4
+ },
+ "http://120.198.86.186:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 73.5,
+  "total_ms": 73.5,
+  "ttfb_ms": 73.5
+ },
+ "http://120.198.86.186:9901/tsfile/live/1092_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 91.2,
+  "total_ms": 91.2,
+  "ttfb_ms": 91.2
+ },
+ "http://120.198.86.186:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 87.3,
+  "total_ms": 87.3,
+  "ttfb_ms": 87.3
+ },
+ "http://124.165.251.82:85/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 112.5,
+  "total_ms": 112.5,
+  "ttfb_ms": 112.5
+ },
+ "http://124.165.251.82:85/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 98.6,
+  "total_ms": 98.6,
+  "ttfb_ms": 98.6
  }
 }
