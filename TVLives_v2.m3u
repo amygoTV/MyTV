@@ -262,8 +262,8 @@ http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221
 http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001298/index.m3u8
 #EXTINF:-1 group-title="卫视",青海卫视
 http://112.27.5.218:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0
-http://116.237.170.51:7788/947472506
 http://58.56.162.102:4466/newlive/live/hls/42/live.m3u8
+http://116.237.170.51:7788/947472506
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221227017/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EacviHy_ucMT27Ymf2iLtZA%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND
 http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001450/index.m3u8
 #EXTINF:-1 group-title="卫视",西藏卫视
@@ -361,6 +361,8 @@ http://173.208.212.130:8181/720p/gefwq.m3u8
 http://198.204.228.26/live/gefwq.m3u8
 http://192.151.150.154/live/gefwq.m3u8
 #EXTINF:-1 group-title="体育频道",劲爆体育
+http://192.151.150.154/live/jbtyhd.m3u8
+http://38.75.136.137:98/gslb/dsdqpub/jbtyhd.m3u8?auth=testpub
 #EXTINF:-1 group-title="体育频道",风云足球
 http://107.150.60.122/live/fyzq.m3u8
 http://173.208.212.130:8181/720p/fyzq.m3u8

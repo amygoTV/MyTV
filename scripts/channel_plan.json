@@ -862,7 +862,10 @@
     "劲爆体育": {
       "group": "体育频道",
       "order": 5,
-      "ipv4": [],
+      "ipv4": [
+        "http://192.151.150.154/live/jbtyhd.m3u8",
+        "http://38.75.136.137:98/gslb/dsdqpub/jbtyhd.m3u8?auth=testpub"
+      ],
       "ipv6": []
     },
     "动漫秀场": {
