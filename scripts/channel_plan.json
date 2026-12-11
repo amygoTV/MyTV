@@ -68,7 +68,8 @@
       "group": "央视频道",
       "order": 0,
       "ipv4": [
-        ],
+        "http://112.27.5.218:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0"
+      ],
       "ipv6": [
         "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226895/1.m3u8?",
         "http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001022/index.m3u8"

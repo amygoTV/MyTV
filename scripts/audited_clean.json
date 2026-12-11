@@ -1,5 +1,7 @@
 {
- "CCTV1": [],
+ "CCTV1": [
+  "http://112.27.5.218:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0"
+ ],
  "CCTV2": [
   "http://221.226.51.220:50081/newlive/live/hls/2/live.m3u8"
  ],

@@ -1,5 +1,6 @@
 #EXTM3U
 #EXTINF:-1 group-title="央视",CCTV-1
+http://112.27.5.218:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226895/1.m3u8?
 http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001022/index.m3u8
 #EXTINF:-1 group-title="央视",CCTV-2
@@ -67,8 +68,8 @@ http://116.237.170.51:7788/624878440
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226947/1.m3u8?
 http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001240/index.m3u8
 #EXTINF:-1 group-title="央视",CCTV-15
-http://116.237.170.51:7788/673168223
 http://173.208.234.146/live/cctv15.m3u8
+http://116.237.170.51:7788/673168223
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226333/1.m3u8?
 http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001338/index.m3u8
 #EXTINF:-1 group-title="央视",CCTV-16
