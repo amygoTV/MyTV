@@ -1,6 +1,7 @@
 {
  "CHC动作电影": [
-  "http://192.151.150.154/live/chcdz.m3u8"
+  "http://192.151.150.154/live/chcdz.m3u8",
+  "http://120.238.94.82:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "CHC家庭影院": [
   "http://192.151.150.154/live/chcjt.m3u8",
@@ -18,7 +19,8 @@
  ],
  "第一剧场": [
   "https://iptv.raind.fun/relay/ysp-cctvdyjc.m3u8",
-  "http://173.208.212.130:8181/720p/dyjc.m3u8"
+  "http://173.208.212.130:8181/720p/dyjc.m3u8",
+  "http://120.198.84.146:9901/tsfile/live/1076_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "都市剧场": [
   "http://173.208.212.130:8181/1080p/dsjchd.m3u8",
@@ -43,7 +45,8 @@
   "http://124.165.188.116:7788/884121956",
   "http://xch819.cn:7788/884121956",
   "http://116.237.170.51:7788/884121956",
-  "https://iptv.raind.fun/884121956"
+  "https://iptv.raind.fun/884121956",
+  "http://gslbmgsplive.miguvideo.com/migu/kailu/cctvlaogushi/50/20231109/index.m3u8?msisdn=a8a3b929dd321ab7d5757596fc49565c&mdspid=&spid=699004&netType=0&sid=5910022002&pid=2028597139&timestamp=20261213072404&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=884121956&ParentNodeID=-99&assertID=5910022002&client_ip=8.142.213.0&SecurityKey=20261213072404&promotionId=&mvid=5900006372&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=143029b8026dc46d4b2a3bfa3584ab96&ddCalcu=6194vb3aa0l42a895b38a0f2b63dac24b64d&sv=10004&ct=android"
  ],
  "发现之旅": [
   "http://175.24.134.198:1234/624878970",
@@ -52,7 +55,8 @@
   "http://124.165.188.116:7788/624878970",
   "http://114.228.118.207:7788/624878970",
   "http://116.237.170.51:7788/624878970",
-  "https://iptv.raind.fun/624878970"
+  "https://iptv.raind.fun/624878970",
+  "http://gslbmgsplive.miguvideo.com/wd_r3/cnr/faxianzhilv/2000/index.m3u8?msisdn=cefab90145aa5f1acc1a0e758027c366&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261213072404&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=39.103.155.149&SecurityKey=20261213072404&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1989c91572dc4b445034bf9c1986c73c&ddCalcu=c139v78ac9l6ca899115c792fdbc443b0454&sv=10004&ct=android"
  ],
  "世界地理": [
   "http://111.61.236.247:9081/hls/62/index.m3u8"
