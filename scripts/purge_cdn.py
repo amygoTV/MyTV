@@ -49,6 +49,8 @@ ENTRY_INDEXES = [
     "YSCv3/YSCSites.json",
     "YSCv3/YSCSites_v2.json",
     "TVBoxDesktop.json",
+    "TVLives_v2.txt",
+    "TVLives_v2.m3u",
 ]
 
 # Every path reachable from the fixed subscription URL. Purge is idempotent,
@@ -118,6 +120,12 @@ DEFAULT_PATHS = [
     # referenced by the configs (fresh path => no stale edge cache)
     "TVLives.txt",
     "TVLives_v2.txt",
+    "TVLives.m3u",
+    "TVLives_v2.m3u",
+    "BiliLive.txt",
+    "BiliLive_v2.txt",
+    "LiveSports.txt",
+    "LiveSports_v2.txt",
 ]
 
 
