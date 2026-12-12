@@ -806,7 +806,9 @@
       "group": "体育频道",
       "order": 0,
       "ipv4": [
+        "http://107.150.60.122/live/gdty.m3u8",
         "http://173.208.234.146/live/gdty.m3u8",
+        "http://38.75.136.137:98/gslb/dsdqpub/gdty.m3u8?auth=testpub",
         "http://192.151.150.154/live/gdty.m3u8"
       ],
       "ipv6": []
@@ -816,6 +818,7 @@
       "order": 1,
       "ipv4": [
         "http://107.150.60.122/live/ystq.m3u8",
+        "http://173.208.212.130:8181/720p/ystq.m3u8",
         "http://198.204.228.26/live/ystq.m3u8"
       ],
       "ipv6": []
@@ -837,6 +840,7 @@
       "order": 4,
       "ipv4": [
         "http://107.150.60.122/live/gefwq.m3u8",
+        "http://173.208.212.130:8181/1080p/gefwq.m3u8",
         "http://173.208.212.130:8181/720p/gefwq.m3u8",
         "http://198.204.228.26/live/gefwq.m3u8",
         "http://192.151.150.154/live/gefwq.m3u8"
@@ -855,13 +859,7 @@
     "动漫秀场": {
       "group": "少儿动漫",
       "order": 0,
-      "ipv4": [
-        "http://1.192.242.60:8188/rtp/239.16.20.40:10400",
-        "http://39.77.24.223:4002/rtp/239.253.254.115:8000",
-        "http://39.77.158.179:4002/rtp/239.253.254.115:8000",
-        "http://39.77.255.68:4002/rtp/239.253.254.115:8000",
-        "http://39.77.158.156:4002/rtp/239.253.254.115:8000"
-      ],
+      "ipv4": [],
       "ipv6": []
     },
     "金鹰卡通": {
@@ -869,7 +867,6 @@
       "order": 1,
       "ipv4": [
         "http://120.198.95.220:9901/tsfile/live/1033_1.m3u8?key=txiptv",
-        "http://218.77.84.102:85/tsfile/live/153/2009_1.m3u8?key=txiptv",
         "http://120.198.86.186:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0"
       ],
       "ipv6": []
@@ -878,8 +875,7 @@
       "group": "少儿动漫",
       "order": 2,
       "ipv4": [
-        "http://218.13.170.98:9901/tsfile/live/1021_1.m3u8",
-        "http://110.72.84.47:808/hls/138/index.m3u8"
+        "http://120.198.86.186:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0"
       ],
       "ipv6": []
     },
@@ -887,8 +883,9 @@
       "group": "少儿动漫",
       "order": 3,
       "ipv4": [
-        "http://175.24.134.198:1234/626064703",
-        "http://116.237.170.51:7788/626064703"
+        "http://38.75.136.137:98/gslb/dsdqpub/ymkt.m3u8?auth=testpub",
+        "http://107.150.60.122/live/ymkt.m3u8",
+        "http://198.204.228.26/live/ymkt.m3u8"
       ],
       "ipv6": []
     },
@@ -896,8 +893,7 @@
       "group": "少儿动漫",
       "order": 4,
       "ipv4": [
-        "http://116.237.170.51:7788/614952364",
-        "http://39.165.39.49:85/tsfile/live/1157_1.m3u8?key=txiptv&playlive=0&authid=0"
+        "http://116.237.170.51:7788/614952364"
       ],
       "ipv6": []
     },
@@ -905,7 +901,8 @@
       "group": "少儿动漫",
       "order": 5,
       "ipv4": [
-        "http://ali-xwl.cztv.com/live/channel081080Plxw.m3u8"
+        "http://ali-xwl.cztv.com/live/channel08720Plxw.m3u8",
+        "http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8"
       ],
       "ipv6": []
     },
