@@ -187,8 +187,8 @@
       "group": "央视频道",
       "order": 13,
       "ipv4": [
-        "http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0"
-
+        "http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8"
         ],
       "ipv6": []
     },
@@ -279,8 +279,8 @@
       "group": "卫视频道",
       "order": 3,
       "ipv4": [
-        "http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0"
-
+        "http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8"
         ],
       "ipv6": []
     },
@@ -409,7 +409,8 @@
       "order": 17,
       "ipv4": [
         "http://120.238.84.45:9901/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://116.237.170.51:7788/947472500"
+        "http://116.237.170.51:7788/947472500",
+        "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0"
         ],
       "ipv6": []
     },
@@ -634,7 +635,8 @@
       "group": "港澳台频道",
       "order": 13,
       "ipv4": [
-        "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476959.m3u8"
+        "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476959.m3u8",
+        "http://120.198.86.186:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&authid=0"
       ],
       "ipv6": []
     },
