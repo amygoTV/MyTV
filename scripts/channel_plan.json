@@ -80,6 +80,7 @@
       "group": "央视频道",
       "order": 1,
       "ipv4": [
+        "http://116.237.170.51:7788/631780532",
         "http://221.226.51.220:50081/newlive/live/hls/2/live.m3u8",
         "http://124.165.251.82:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0"
 
@@ -106,6 +107,8 @@
       "group": "央视频道",
       "order": 3,
       "ipv4": [
+        "http://116.237.170.51:7788/631780421",
+        "http://107.150.60.122/live/cctv4hd.m3u8",
         "http://116.237.170.51:7788/608807419",
         "http://124.165.251.82:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0"
 
@@ -133,6 +136,7 @@
       "group": "央视频道",
       "order": 6,
       "ipv4": [
+        "http://116.237.170.51:7788/624878396",
         "http://120.70.60.179:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://112.27.5.218:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://124.165.251.82:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0"
@@ -147,6 +151,7 @@
       "group": "央视频道",
       "order": 7,
       "ipv4": [
+        "http://116.237.170.51:7788/673168121",
         "http://120.70.60.179:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://112.27.5.218:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://124.165.251.82:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0"
@@ -161,6 +166,7 @@
       "group": "央视频道",
       "order": 8,
       "ipv4": [
+        "http://116.237.170.51:7788/624878356",
         "http://112.27.5.218:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0"
 
@@ -174,6 +180,7 @@
       "group": "央视频道",
       "order": 9,
       "ipv4": [
+        "http://116.237.170.51:7788/673168140",
         "http://112.27.5.218:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0"
         ],
       "ipv6": [
@@ -212,6 +219,7 @@
       "group": "央视频道",
       "order": 12,
       "ipv4": [
+        "http://116.237.170.51:7788/673168185",
         "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://175.24.134.198:1234/673168185"
         ],
@@ -224,6 +232,7 @@
       "group": "央视频道",
       "order": 13,
       "ipv4": [
+        "http://116.237.170.51:7788/608807423",
         "http://111.4.59.41:60901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0"
 
@@ -262,6 +271,7 @@
       "group": "央视频道",
       "order": 16,
       "ipv4": [
+        "http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009",
         "http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://120.198.86.186:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0"
 
@@ -275,6 +285,7 @@
       "group": "央视频道",
       "order": 17,
       "ipv4": [
+        "http://116.237.170.51:7788/673168256",
         "http://120.238.84.45:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0"
         ],
       "ipv6": [
@@ -286,6 +297,7 @@
       "group": "央视频道",
       "order": 5,
       "ipv4": [
+        "http://116.237.170.51:7788/641886773",
         "http://120.238.84.45:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://120.76.248.139/live/bfgd/4200000246.m3u8"
         ],
@@ -298,6 +310,7 @@
       "group": "卫视频道",
       "order": 0,
       "ipv4": [
+        "https://txmov2.a.kwimgs.com/bs3/video-hls/5199687338554291078_hlsb.m3u8",
         "http://124.165.251.82:85/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0"
 
         ],
@@ -329,6 +342,7 @@
       "group": "卫视频道",
       "order": 2,
       "ipv4": [
+        "http://116.237.170.51:7788/623899368",
         "http://120.238.84.45:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://112.27.5.218:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0"
 
@@ -342,6 +356,7 @@
       "group": "卫视频道",
       "order": 3,
       "ipv4": [
+        "http://116.237.170.51:7788/651632648",
         "http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0"
 
         ],
@@ -365,6 +380,7 @@
       "group": "卫视频道",
       "order": 5,
       "ipv4": [
+        "http://107.150.60.122/live/ahwshd.m3u8",
         "http://120.238.84.45:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0"
 
         ],
@@ -391,6 +407,7 @@
       "group": "卫视频道",
       "order": 7,
       "ipv4": [
+        "http://116.237.170.51:7788/608831231",
         "http://120.238.84.45:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://112.27.5.218:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0"
 
@@ -416,6 +433,7 @@
       "group": "卫视频道",
       "order": 9,
       "ipv4": [
+        "http://116.237.170.51:7788/790187291",
         "http://120.238.84.45:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0"
 
         ],
@@ -439,6 +457,7 @@
       "group": "卫视频道",
       "order": 11,
       "ipv4": [
+        "http://116.237.170.51:7788/947472496",
         "http://120.238.84.45:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://112.27.5.218:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0"
 
@@ -452,6 +471,7 @@
       "group": "卫视频道",
       "order": 12,
       "ipv4": [
+        "http://116.237.170.51:7788/783847495",
         "http://120.238.84.45:9901/tsfile/live/1053_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://112.27.5.218:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0"
         ],
@@ -476,6 +496,7 @@
       "group": "卫视频道",
       "order": 14,
       "ipv4": [
+        "http://192.151.150.154/live/lnwshd.m3u8",
         "http://120.238.84.45:9901/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://116.237.170.51:7788/630291707"
         ],
@@ -522,6 +543,7 @@
       "group": "卫视频道",
       "order": 18,
       "ipv4": [
+        "http://116.237.170.51:7788/738910838",
         "http://112.27.5.218:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://124.165.251.82:85/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0"
 
@@ -535,6 +557,8 @@
       "group": "卫视频道",
       "order": 19,
       "ipv4": [
+        "http://116.237.170.51:7788/738910914",
+        "http://198.204.228.26/live/cqwshd.m3u8",
         "http://175.24.134.198:1234/738910914"
         ],
       "ipv6": [
@@ -546,6 +570,7 @@
       "group": "卫视频道",
       "order": 20,
       "ipv4": [
+        "http://116.237.170.51:7788/849116810",
         "http://120.238.84.45:9901/tsfile/live/1065_1.m3u8?key=txiptv&playlive=1&authid=0"
 
         ],
@@ -592,6 +617,7 @@
       "group": "卫视频道",
       "order": 24,
       "ipv4": [
+        "http://116.237.170.51:7788/962042070",
         "http://120.238.84.45:9901/tsfile/live/1064_1.m3u8?key=txiptv&playlive=1&authid=0"
         ],
       "ipv6": [
@@ -603,6 +629,7 @@
       "group": "卫视频道",
       "order": 25,
       "ipv4": [
+        "http://116.237.170.51:7788/947472502",
         "http://125.93.74.27:9002/tsfile/live/0109_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://120.76.248.139/live/bfgd/4200000473.m3u8",
         "http://107.150.60.122/live/hainws.m3u8"
