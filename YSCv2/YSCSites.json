@@ -417,24 +417,43 @@
     {
       "key": "红果短剧",
       "name": "🍎红果║短剧|官方",
-      "type": 3,
-      "api": "csp_HongGuo",
-      "jar": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/spider/hg_v133.txt;md5;e30b95eea8d34d370ea1a825d7ce4f32",
+      "type": 1,
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "changeable": 0
+      "changeable": 0,
+      "categories": [
+        "短剧",
+        "漫剧",
+        "女频恋爱",
+        "反转爽剧",
+        "脑洞悬疑",
+        "年代穿越",
+        "古装仙侠",
+        "现代都市"
+      ]
     },
     {
       "key": "红果短剧2",
       "name": "🍎红果║短剧|官方备用",
-      "type": 3,
-      "api": "csp_HongGuoBak",
-      "jar": "https://cdn.jsdelivr.net/gh/amygoTV/MyTV@master/spider/hg_v133.txt;md5;e30b95eea8d34d370ea1a825d7ce4f32",
+      "type": 1,
+      "api": "https://api.juliang.live/api/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
-      "changeable": 0
+      "changeable": 0,
+      "categories": [
+        "短剧",
+        "漫剧",
+        "AI漫剧",
+        "古装仙侠短剧",
+        "年代穿越短剧",
+        "脑洞悬疑短剧",
+        "现代都市短剧",
+        "女频恋爱短剧",
+        "其他短剧"
+      ]
     },
     {
       "key": "红果短剧CMS",
