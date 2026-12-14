@@ -57,9 +57,9 @@
   "http://175.24.134.198:1234/673168185"
  ],
  "CCTV13": [
-  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476899.m3u8",
   "http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "http://111.4.59.41:60901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=0&authid=0"
+  "http://111.4.59.41:60901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=0&authid=0",
+  "http://192.151.150.154/live/cctv13hd.m3u8"
  ],
  "CCTV14": [
   "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476900.m3u8",
@@ -71,14 +71,10 @@
   "http://116.237.170.51:7788/673168223"
  ],
  "浙江卫视": [
-  "http://120.238.84.45:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8",
   "http://112.27.5.218:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
-  "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
-  "http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
   "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
-  "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8"
+  "http://192.151.150.154/live/zjws4k.m3u8",
+  "http://173.208.212.130:8181/720p/zjws.m3u8"
  ],
  "湖南卫视": [
   "http://124.165.251.82:85/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0"
@@ -255,12 +251,7 @@
  ],
  "游戏风云": [],
  "睛彩篮球": [],
- "高尔夫网球": [
-  "http://107.150.60.122/live/gefwq.m3u8",
-  "http://173.208.212.130:8181/720p/gefwq.m3u8",
-  "http://198.204.228.26/live/gefwq.m3u8",
-  "http://192.151.150.154/live/gefwq.m3u8"
- ],
+ "高尔夫网球": [],
  "CHC动作电影": [
   "http://192.151.150.154/live/chcdz.m3u8"
  ],

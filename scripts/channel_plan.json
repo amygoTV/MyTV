@@ -187,10 +187,9 @@
     "CCTV13": {
       "group": "央视频道",
       "order": 13,
-      "ipv4": [
-        "http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8",
-        "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476899.m3u8"
+                        "ipv4": [
+                                "http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://192.151.150.154/live/cctv13hd.m3u8"
       ],
       "ipv6": []
     },
@@ -263,20 +262,12 @@
     "浙江卫视": {
       "group": "卫视频道",
       "order": 1,
-      "ipv4": [
-        "http://120.238.84.45:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8",
-        "http://112.27.5.218:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
-        "http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8",
-        "http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8",
-        "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
-        "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8",
-        "http://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
-        "http://120.238.94.82:9901/tsfile/live/1075_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://218.13.139.26:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://218.13.170.98:9901/tsfile/live/1006_1.m3u8",
-        "http://36.110.54.118:866/hls/25/index.m3u8"
+                        "ipv4": [
+                                "http://112.27.5.218:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0",
+                                "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
+                                "http://ali-xwl.cztv.com/live/channel4k2160p.m3u8",
+        "http://192.151.150.154/live/zjws4k.m3u8",
+        "http://173.208.212.130:8181/720p/zjws.m3u8"
       ],
       "ipv6": []
     },
@@ -730,12 +721,7 @@
     "高尔夫网球": {
       "group": "体育频道",
       "order": 4,
-      "ipv4": [
-        "http://107.150.60.122/live/gefwq.m3u8",
-        "http://173.208.212.130:8181/1080p/gefwq.m3u8",
-        "http://173.208.212.130:8181/720p/gefwq.m3u8",
-        "http://198.204.228.26/live/gefwq.m3u8",
-        "http://192.151.150.154/live/gefwq.m3u8"
+                  "ipv4": [
       ],
       "ipv6": []
     },
