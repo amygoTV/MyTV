@@ -2017,5 +2017,65 @@
   "seg_ttfb_ms": 29.8,
   "total_ms": 29.8,
   "ttfb_ms": 29.8
+ },
+ "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708863.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 645.6,
+  "ttfb_ms": 645.6,
+  "total_ms": 645.6
+ },
+ "http://59.39.89.130:60901/tsfile/live/0125_18.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": false,
+  "seg_ttfb_ms": 247.1,
+  "ttfb_ms": 247.1,
+  "total_ms": 247.1
+ },
+ "http://116.237.170.51:7788/947472502": {
+  "is_m3u8": false,
+  "seg_ttfb_ms": 404.8,
+  "ttfb_ms": 404.8,
+  "total_ms": 404.8
+ },
+ "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708822.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 794.4,
+  "ttfb_ms": 794.4,
+  "total_ms": 794.4
+ },
+ "http://ali-xwl.cztv.com/live/channel4k2160p.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 54.6,
+  "ttfb_ms": 54.6,
+  "total_ms": 54.6
+ },
+ "http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 98.9,
+  "ttfb_ms": 98.9,
+  "total_ms": 98.9
+ },
+ "http://120.238.94.82:9901/tsfile/live/1075_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": false,
+  "seg_ttfb_ms": 110.7,
+  "ttfb_ms": 110.7,
+  "total_ms": 110.7
+ },
+ "https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 210.3,
+  "ttfb_ms": 210.3,
+  "total_ms": 210.3
+ },
+ "https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 283.8,
+  "ttfb_ms": 283.8,
+  "total_ms": 283.8
+ },
+ "https://event.pull.hebtv.com:443/live/live101.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 217.8,
+  "ttfb_ms": 217.8,
+  "total_ms": 217.8
  }
 }
