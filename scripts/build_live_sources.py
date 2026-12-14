@@ -39,6 +39,7 @@ import re
 import sys
 import time
 import urllib.request
+import urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -47,6 +48,37 @@ import live_groups
 REPO = os.path.dirname(HERE)
 
 UA_PLAYER = 'okHttp/Mursor-1.4.0.0'
+# ⭐ mgtv(hlsal-ldvt.qing.mgtv.com 等)拉 playlist 须浏览器 UA：
+#    okhttp/3.15 被 Tengine UA ACL 判 blacklist 返回 403（2026-12-13 实测）。
+UA_BROWSER = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
+              '(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36')
+
+# ⭐⭐ 直播 vs 回放唯一硬判据 = m3u8 playlist 结构，不是节目内容（2026-12-13 用户纠正）：
+#    直播 = MEDIA-SEQUENCE 序号百万级滚动 + 无 EXT-X-ENDLIST + 2~3 个 6s 切片滑动窗；
+#    VOD/回放 = SEQUENCE:0 + 有 ENDLIST + 巨大完整切片表。
+#    播综艺≠回放；节目时点反常仅对「确定性节目（春晚/贺岁）」成立，常规综艺重播不算。
+#    CI 只做「结构性回放特征」初筛（静态路径 + playlist 文本），抽帧终判仍靠人工。
+REPLAY_PATH_RE = re.compile(
+    r'(/t/20\d{2}/\d{1,2}/\d{1,2}/|/bs[34]/video-hls/|timeshift|/vod/|/replay/)', re.I)
+REPLAY_ENDLIST_SEQ0 = ('#EXT-X-ENDLIST', '#EXT-X-MEDIA-SEQUENCE:0')
+
+# ⭐ 污染 IP：固定画面冒充各卫视，抽帧一眼可识别，CI 层直接拒（与 ad_blacklist 双保险）。
+#    精确列出，避免整段 CIDR 连坐误杀（黑名单曾因此连坐 29 条）。
+# ⚠️ 禁止「整 IP 前缀」判定：这三 IP 上仍有人工抽帧确认合法保留的教育台/港澳台源
+#    （如 107.150.60.122/live/chcjt、38.75.136.137:98/gslb/dsdqpub/gdty）。
+#    污染源一律走 scripts/ad_blacklist.txt 的逐条精确正则；整 IP 拦会连坐误杀 29+ 条。
+POLLUTED_HOSTS = ()
+
+# ⭐ URL 中文 path 必须 percent-encode，但 query 原样：
+#    &→%26 会让 ffmpeg 打开失败、29 条误判不可播（2026-12-13 踩坑）。
+def safe_url(url):
+    """只编码 path，query/fragment 原样保留。"""
+    try:
+        p = urllib.parse.urlsplit(url)
+        return urllib.parse.urlunsplit((p.scheme, p.netloc,
+                                        urllib.parse.quote(p.path), p.query, p.fragment))
+    except Exception:
+        return url
 
 # ---------------------------------------------------------------- 分辨率质量排序（v1.6.37）
 # 用户要求「高清源前面、标清台放后面」。判定依据是 scripts/resolution_map.json
@@ -200,7 +232,11 @@ def is_ipv6(url):
     return bool(re.match(r'https?://\[[0-9a-fA-F:]+\]', url))
 
 
-def fetch(url, timeout=30, ua=UA_PLAYER, tries=3):
+def fetch(url, timeout=30, ua=None, tries=3):
+    url = safe_url(url)
+    # mgtv 源用 okhttp UA 会被 403；按 host 自动切浏览器 UA
+    if ua is None:
+        ua = UA_BROWSER if 'mgtv.com' in url else UA_PLAYER
     last = None
     for _ in range(tries):
         try:
@@ -237,12 +273,28 @@ def parse_m3u(text):
     return out
 
 
+def is_polluted(url):
+    """污染 IP 固定画面源：CI 层直接拒（人工抽帧已确认冒充各卫视）。"""
+    return any(h in url for h in POLLUTED_HOSTS)
+
+
+def is_replay_by_path(url):
+    """结构性回放特征（静态路径）：时移 /t/YYYY/M/D/、回放域名路径。
+    注意：仅路径特征，判据优先级低于 playlist 结构；不靠节目内容猜。"""
+    return bool(REPLAY_PATH_RE.search(url))
+
+
 def playable(url, timeout=8):
     if is_ipv6(url):
         return False
-    url = url.split('#', 1)[0]
+    url = safe_url(url.split('#', 1)[0])
+    if is_polluted(url):
+        return False
+    if is_replay_by_path(url):
+        return False
+    ua = UA_BROWSER if 'mgtv.com' in url else UA_PLAYER
     req = urllib.request.Request(url, headers={
-        'User-Agent': UA_PLAYER, 'Accept': '*/*', 'Range': 'bytes=0-8191'})
+        'User-Agent': ua, 'Accept': '*/*', 'Range': 'bytes=0-8191'})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
             if r.status not in (200, 206):
@@ -251,6 +303,12 @@ def playable(url, timeout=8):
             if not body:
                 return False
             if b'#EXTM3U' in body:
+                # ⭐⭐ 结构性回放判据：ENDLIST + MEDIA-SEQUENCE:0 同时出现 = VOD。
+                #    直播流只有 2~3 个 6s 切片滑动窗、无 ENDLIST。
+                #    okhttp UA 拉 mgtv playlist 会 403，上面已按 host 切 UA。
+                txt = body.decode('utf-8', 'ignore')
+                if all(x in txt for x in REPLAY_ENDLIST_SEQ0):
+                    return False
                 return True
             # FLV 直流（虎牙/斗鱼/YY 一起看房间返回的就是 FLV，不是 m3u8）
             if body[:3] == b'FLV':
@@ -265,8 +323,13 @@ def playable(url, timeout=8):
 
 
 def probe_many(urls, workers, label=''):
-    """探测一组 URL，返回可播的 URL 集合（保序去重）。"""
-    uniq = list(dict.fromkeys(u.split('#', 1)[0] for u in urls))
+    """探测一组 URL，返回可播的 URL 集合（保序去重）。
+
+    ⭐ 限频误杀防护：并发探测（CI 里 workers=32）会触发源站限频，
+    整批 FAIL 不代表真死链。对失败项做低并发串行复核，挽回被误杀的源
+    （2026-12-13 踩坑：124.165.251.82 并发 32 时 14 条全挂，单测 200/193ms）。
+    """
+    uniq = list(dict.fromkeys(safe_url(u.split('#', 1)[0]) for u in urls))
     alive = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as ex:
         futs = {ex.submit(playable, u): u for u in uniq}
@@ -277,6 +340,16 @@ def probe_many(urls, workers, label=''):
                     alive.append(u)
             except Exception:
                 pass
+    failed = [u for u in uniq if u not in alive]
+    # 复核上限：避免真死链把 CI 拖长；限频误杀通常成批出现，抽样复核即可挽回。
+    if failed:
+        rescued = []
+        for u in failed[:60]:
+            if playable(u, timeout=10):
+                rescued.append(u)
+        if rescued:
+            print('    [%s] 单线程复核挽回 %d 条（限频误杀）' % (label, len(rescued)), flush=True)
+            alive.extend(rescued)
     order = {u: i for i, u in enumerate(uniq)}
     alive.sort(key=lambda u: order[u])
     if label:
