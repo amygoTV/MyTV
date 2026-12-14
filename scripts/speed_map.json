@@ -72,10 +72,10 @@
   "ttfb_ms": 1083.8
  },
  "http://107.150.60.122/live/cctv4hd.m3u8": {
-  "is_m3u8": false,
-  "seg_ttfb_ms": null,
-  "total_ms": 1036.2,
-  "ttfb_ms": 1036.2
+  "is_m3u8": true,
+  "seg_ttfb_ms": 936.2,
+  "total_ms": 936.2,
+  "ttfb_ms": 936.2
  },
  "http://107.150.60.122/live/cctv5hd.m3u8": {
   "is_m3u8": false,
@@ -1837,5 +1837,35 @@
   "seg_ttfb_ms": 98.7,
   "total_ms": 98.7,
   "ttfb_ms": 98.7
+ },
+ "http://8.138.7.223/so/tool/live/20261201111447_00027.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 36.5,
+  "total_ms": 36.5,
+  "ttfb_ms": 36.5
+ },
+ "http://8.138.7.223/tv/jsws4k.php": {
+  "is_m3u8": false,
+  "seg_ttfb_ms": 122.6,
+  "total_ms": 122.6,
+  "ttfb_ms": 122.6
+ },
+ "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476896.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 578.9,
+  "total_ms": 578.9,
+  "ttfb_ms": 578.9
+ },
+ "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708868.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 614.4,
+  "total_ms": 614.4,
+  "ttfb_ms": 614.4
+ },
+ "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708825.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 514.4,
+  "total_ms": 514.4,
+  "ttfb_ms": 514.4
  }
 }

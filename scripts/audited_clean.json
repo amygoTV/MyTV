@@ -12,6 +12,7 @@
   "http://116.237.170.51:7788/624878271"
  ],
  "CCTV4": [
+  "http://107.150.60.122/live/cctv4hd.m3u8",
   "http://124.165.251.82:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://116.237.170.51:7788/608807419"
  ],
@@ -38,6 +39,7 @@
   "http://112.27.5.218:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "CCTV10": [
+  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476896.m3u8",
   "http://120.198.86.186:9901/tsfile/live/1092_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://112.27.5.218:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://116.237.170.51:7788/624878405"
@@ -82,6 +84,7 @@
   "http://120.238.84.45:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "安徽卫视": [
+  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708868.m3u8",
   "http://120.238.84.45:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "重庆卫视": [
@@ -258,6 +261,7 @@
   "http://xch819.cn:7788/923287154"
  ],
  "吉林卫视": [
+  "http://8.138.7.223/so/tool/live/20261201111447_00027.m3u8",
   "http://120.238.84.45:9901/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://116.237.170.51:7788/947472500"
  ],
@@ -266,6 +270,7 @@
   "http://116.237.170.51:7788/630291707"
  ],
  "青海卫视": [
+  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708825.m3u8",
   "http://124.165.251.82:85/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://112.27.5.218:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://116.237.170.51:7788/947472506",
@@ -321,6 +326,7 @@
   "http://120.238.84.45:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "江苏卫视": [
+  "http://8.138.7.223/tv/jsws4k.php",
   "http://120.238.84.45:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://112.27.5.218:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],

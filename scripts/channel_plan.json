@@ -97,7 +97,8 @@
       "ipv4": [
         "http://116.237.170.51:7788/608807419",
         "http://124.165.251.82:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://120.238.94.82:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "http://120.238.94.82:9901/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://107.150.60.122/live/cctv4hd.m3u8"
       ],
       "ipv6": []
     },
@@ -154,7 +155,8 @@
       "ipv4": [
         "http://112.27.5.218:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://116.237.170.51:7788/624878405",
-        "http://120.198.86.186:9901/tsfile/live/1092_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "http://120.198.86.186:9901/tsfile/live/1092_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476896.m3u8"
       ],
       "ipv6": []
     },
@@ -265,6 +267,7 @@
       "group": "卫视频道",
       "order": 2,
       "ipv4": [
+        "http://8.138.7.223/tv/jsws4k.php",
         "http://120.238.84.45:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://112.27.5.218:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://120.196.235.42:9901/tsfile/live/1050_1.m3u8?key=txiptv&playlive=1&authid=0"
@@ -294,7 +297,8 @@
       "order": 5,
       "ipv4": [
         "http://120.238.84.45:9901/tsfile/live/1060_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://124.228.160.3:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "http://124.228.160.3:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708868.m3u8"
       ],
       "ipv6": []
     },
@@ -409,6 +413,7 @@
       "group": "卫视频道",
       "order": 17,
       "ipv4": [
+        "http://8.138.7.223/so/tool/live/20261201111447_00027.m3u8",
         "http://120.238.84.45:9901/tsfile/live/1066_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://116.237.170.51:7788/947472500",
         "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0"
@@ -537,7 +542,8 @@
         "http://112.27.5.218:9901/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://116.237.170.51:7788/947472506",
         "http://58.56.162.102:4466/newlive/live/hls/42/live.m3u8",
-        "http://124.165.251.82:85/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "http://124.165.251.82:85/tsfile/live/0140_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708825.m3u8"
       ],
       "ipv6": []
     },

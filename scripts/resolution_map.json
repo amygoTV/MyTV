@@ -102,9 +102,9 @@
   "ok": false
  },
  "http://107.150.60.122/live/cctv4hd.m3u8": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
+  "w": 1280,
+  "h": 720,
+  "tier": "HD",
   "ok": true
  },
  "http://107.150.60.122/live/cctv6hd.m3u8": {
@@ -3741,6 +3741,36 @@
   "w": 1920,
   "h": 1080,
   "tier": "FHD",
+  "ok": true
+ },
+ "http://8.138.7.223/so/tool/live/20261201111447_00027.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://8.138.7.223/tv/jsws4k.php": {
+  "w": 3840,
+  "h": 2160,
+  "tier": "4K",
+  "ok": true
+ },
+ "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476896.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708868.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708825.m3u8": {
+  "w": 1280,
+  "h": 720,
+  "tier": "HD",
   "ok": true
  }
 }
