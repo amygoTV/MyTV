@@ -786,10 +786,10 @@
   "ttfb_ms": 81.6
  },
  "http://173.208.212.130:8181/1080p/cctv17.m3u8": {
-  "is_m3u8": false,
-  "seg_ttfb_ms": 1204.9,
-  "total_ms": 2236.7,
-  "ttfb_ms": 1031.8
+  "is_m3u8": true,
+  "seg_ttfb_ms": 920.9,
+  "total_ms": 920.9,
+  "ttfb_ms": 920.9
  },
  "http://173.208.212.130:8181/1080p/cctv4.m3u8": {
   "is_m3u8": false,
@@ -1867,5 +1867,155 @@
   "seg_ttfb_ms": 514.4,
   "total_ms": 514.4,
   "ttfb_ms": 514.4
+ },
+ "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476899.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 584.1,
+  "total_ms": 584.1,
+  "ttfb_ms": 584.1
+ },
+ "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476900.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 567.4,
+  "total_ms": 567.4,
+  "ttfb_ms": 567.4
+ },
+ "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476883.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 569.2,
+  "total_ms": 569.2,
+  "ttfb_ms": 569.2
+ },
+ "http://192.151.150.154/live/cctv3hd.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 939.2,
+  "total_ms": 939.2,
+  "ttfb_ms": 939.2
+ },
+ "http://116.237.170.51:7788/641886773": {
+  "is_m3u8": false,
+  "seg_ttfb_ms": 325.9,
+  "total_ms": 325.9,
+  "ttfb_ms": 325.9
+ },
+ "http://114.228.118.207:7788/641886773": {
+  "is_m3u8": false,
+  "seg_ttfb_ms": 340.0,
+  "total_ms": 340.0,
+  "ttfb_ms": 340.0
+ },
+ "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476888.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 712.9,
+  "total_ms": 712.9,
+  "ttfb_ms": 712.9
+ },
+ "http://173.208.234.146/live/cctv5p.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 966.2,
+  "total_ms": 966.2,
+  "ttfb_ms": 966.2
+ },
+ "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476891.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 693.7,
+  "total_ms": 693.7,
+  "ttfb_ms": 693.7
+ },
+ "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476893.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 757.6,
+  "total_ms": 757.6,
+  "ttfb_ms": 757.6
+ },
+ "http://iptv.acgomo.top//proxy/gxtv-gxws.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 454.6,
+  "total_ms": 454.6,
+  "ttfb_ms": 454.6
+ },
+ "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708864.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 543.1,
+  "total_ms": 543.1,
+  "ttfb_ms": 543.1
+ },
+ "http://218.13.139.26:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 40.2,
+  "total_ms": 40.2,
+  "ttfb_ms": 40.2
+ },
+ "http://218.13.170.98:9901/tsfile/live/1006_1.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 51.9,
+  "total_ms": 51.9,
+  "ttfb_ms": 51.9
+ },
+ "http://36.110.54.118:866/hls/25/index.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 88.6,
+  "total_ms": 88.6,
+  "ttfb_ms": 88.6
+ },
+ "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476198.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 682.0,
+  "total_ms": 682.0,
+  "ttfb_ms": 682.0
+ },
+ "http://113.195.172.192:1808/hls/204/index.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 60.9,
+  "total_ms": 60.9,
+  "ttfb_ms": 60.9
+ },
+ "http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8?a=1000&amp;d=83b26bacf5397c013aff782b2c4287d0&amp;k=c99bdac76cff6ddc27e750ba689b7d5b&amp;t=1704368408": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 28.2,
+  "total_ms": 28.2,
+  "ttfb_ms": 28.2
+ },
+ "https://ali-xwl.cztv.com/live/channel08720Pnew.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 47.7,
+  "total_ms": 47.7,
+  "ttfb_ms": 47.7
+ },
+ "https://ali-xwl.cztv.com/live/channel081080Pnew.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 52.4,
+  "total_ms": 52.4,
+  "ttfb_ms": 52.4
+ },
+ "http://iptv.acgomo.top//relay/qinghai-amdo.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 470.2,
+  "total_ms": 470.2,
+  "ttfb_ms": 470.2
+ },
+ "http://112.92.129.96:9898/hls/139/index.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 44.8,
+  "total_ms": 44.8,
+  "ttfb_ms": 44.8
+ },
+ "http://120.238.94.82:9901/tsfile/live/1086_1.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 62.1,
+  "total_ms": 62.1,
+  "ttfb_ms": 62.1
+ },
+ "http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 34.8,
+  "total_ms": 34.8,
+  "ttfb_ms": 34.8
+ },
+ "http://8.138.7.223/so/tool/live/20261201111421_00019.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 29.8,
+  "total_ms": 29.8,
+  "ttfb_ms": 29.8
  }
 }

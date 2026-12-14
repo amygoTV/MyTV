@@ -8,6 +8,8 @@
   "http://221.226.51.220:50081/newlive/live/hls/2/live.m3u8"
  ],
  "CCTV3": [
+  "http://192.151.150.154/live/cctv3hd.m3u8",
+  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476883.m3u8",
   "http://124.165.251.82:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://116.237.170.51:7788/624878271"
  ],
@@ -22,6 +24,10 @@
   "http://116.237.170.51:7788/641886683"
  ],
  "CCTV5+": [
+  "http://173.208.234.146/live/cctv5p.m3u8",
+  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476888.m3u8",
+  "http://114.228.118.207:7788/641886773",
+  "http://116.237.170.51:7788/641886773",
   "http://120.238.84.45:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://120.76.248.139/live/bfgd/4200000246.m3u8"
  ],
@@ -31,11 +37,13 @@
   "http://112.27.5.218:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "CCTV7": [
+  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476891.m3u8",
   "http://124.165.251.82:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://120.70.60.179:9901/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://112.27.5.218:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "CCTV9": [
+  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476893.m3u8",
   "http://112.27.5.218:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "CCTV10": [
@@ -49,10 +57,12 @@
   "http://175.24.134.198:1234/673168185"
  ],
  "CCTV13": [
+  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476899.m3u8",
   "http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://111.4.59.41:60901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=0&authid=0"
  ],
  "CCTV14": [
+  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476900.m3u8",
   "http://124.165.251.82:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://116.237.170.51:7788/624878440"
  ],
@@ -74,13 +84,18 @@
   "http://124.165.251.82:85/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "北京卫视": [
+  "http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8",
   "http://116.237.170.51:7788/630287636"
  ],
  "湖北卫视": [
+  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476198.m3u8",
   "http://120.238.84.45:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://112.27.5.218:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "黑龙江卫视": [
+  "http://36.110.54.118:866/hls/25/index.m3u8",
+  "http://218.13.170.98:9901/tsfile/live/1006_1.m3u8",
+  "http://218.13.139.26:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://120.238.84.45:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "安徽卫视": [
@@ -97,6 +112,8 @@
   "http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "广西卫视": [
+  "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708864.m3u8",
+  "http://iptv.acgomo.top//proxy/gxtv-gxws.m3u8",
   "http://120.238.84.45:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://112.27.5.218:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
@@ -162,6 +179,7 @@
   "https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476996.m3u8"
  ],
  "厦门卫视": [
+  "http://8.138.7.223/so/tool/live/20261201111421_00019.m3u8",
   "http://183.11.239.36:808/hls/17/index.m3u8",
   "http://120.198.86.186:9901/tsfile/live/1093_1.m3u8?key=txiptv&playlive=1&authid=0",
   "http://121.199.48.54/live1/jsbv2b.m3u8?id=xmws&usign=ylrAEd0VjmOW3BhAenKV4A"
@@ -246,10 +264,13 @@
  ],
  "中天新闻台": [],
  "劲爆体育": [
+  "http://120.238.94.82:9901/tsfile/live/1086_1.m3u8",
+  "http://112.92.129.96:9898/hls/139/index.m3u8",
   "http://192.151.150.154/live/jbtyhd.m3u8",
   "http://38.75.136.137:98/gslb/dsdqpub/jbtyhd.m3u8?auth=testpub"
  ],
  "云南卫视": [
+  "http://113.195.172.192:1808/hls/204/index.m3u8",
   "http://124.90.45.52:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "CCTV-5": [
@@ -323,6 +344,7 @@
   "http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "CCTV17": [
+  "http://173.208.212.130:8181/1080p/cctv17.m3u8",
   "http://120.238.84.45:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "江苏卫视": [
@@ -349,6 +371,12 @@
   "http://120.198.86.186:9901/tsfile/live/1091_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "安多卫视": [
+  "http://iptv.acgomo.top//relay/qinghai-amdo.m3u8",
   "http://107.150.60.122/live/adws.m3u8"
+ ],
+ "浙江少儿": [
+  "https://ali-xwl.cztv.com/live/channel081080Pnew.m3u8",
+  "https://ali-xwl.cztv.com/live/channel08720Pnew.m3u8",
+  "http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8?a=1000&amp;d=83b26bacf5397c013aff782b2c4287d0&amp;k=c99bdac76cff6ddc27e750ba689b7d5b&amp;t=1704368408"
  ]
 }
