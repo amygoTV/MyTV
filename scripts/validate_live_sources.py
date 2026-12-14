@@ -38,7 +38,22 @@ for stream in (sys.stdout, sys.stderr):
 #   * 电视台分组只剔除广告/购物/测试/博彩名称（台标正确的正常频道保留）；
 #   * 影视轮播/B站/体育房间名沿用既有垃圾过滤。
 BLACKLIST_FILE = Path("scripts/ad_blacklist.txt")
-FILES = ("TVLives.txt", "TVLives_v2.txt")
+FILES = ("TVLives.txt", "TVLives_v2.txt", "BiliLive.txt", "BiliLive_v2.txt",
+         "LiveSports.txt", "LiveSports_v2.txt")
+
+# 构建侧同源规则（2026-12-13 固化到 CI）：结构性回放特征 / 污染 IP / 内网 IPv6。
+# 判据优先级：playlist 结构(ENDLIST/SEQUENCE/切片数) > 确定性节目时点 > 画面内容。
+REPLAY_PATH_RE = re.compile(
+    r"(/t/20\d{2}/\d{1,2}/\d{1,2}/|/bs[34]/video-hls/|timeshift|/vod/|/replay/)", re.I)
+# ⚠️ 不用整 IP 判定：这三 IP 上有人工核验合法保留的源（教育台/港澳台），
+#    整 IP 拦会连坐误杀。污染源一律靠上面的 ad_blacklist.txt 逐条精确正则。
+POLLUTED_HOSTS = ()
+# v1.8.34 决策：2409:8087 移动 IPTV 内网专供公网不可达，全清；公网 IPv6 须当场实测出口。
+INTRANET_V6_RE = re.compile(r"2409:8087|PLTV/88888888|accountinfo|GuardEncType", re.I)
+
+
+def is_intranet_v6(url):
+    return bool(INTRANET_V6_RE.search(url))
 
 
 def log(msg):
@@ -225,7 +240,16 @@ def main():
                 bad.append("%s:%d 广告/垃圾频道名残留 %r" % (f, ln, name[:50]))
             if any(p.search(url) for p in blacklist):
                 bad.append("%s:%d 命中广告黑名单: %s" % (f, ln, url[:90]))
-    log("广告黑名单校验完成（%d 条规则）" % len(blacklist))
+            # 结构性回放源（时移路径/春晚固定回放域名）——回放不算直播
+            if REPLAY_PATH_RE.search(url):
+                bad.append("%s:%d 结构性回放源（非直播）: %s" % (f, ln, url[:90]))
+            # 污染 IP：固定画面冒充各卫视，抽帧已确认
+            if any(h in url for h in POLLUTED_HOSTS):
+                bad.append("%s:%d 污染 IP 固定画面源: %s" % (f, ln, url[:90]))
+            # 内网专供 IPv6（公网不可达）——v1.8.34 全清，防回潮
+            if is_v6(url) and is_intranet_v6(url):
+                bad.append("%s:%d 内网专供 IPv6（公网不可达）: %s" % (f, ln, url[:90]))
+    log("广告黑名单 + 回放/污染IP/内网IPv6 校验完成（黑名单 %d 条）" % len(blacklist))
 
     for f in FILES:
         if not Path(f).exists():
@@ -239,7 +263,7 @@ def main():
             log("%s 格式 OK（%d 组 / %d 行）" % (
                 f, len(o2), sum(len(v) for v in g2.values())))
 
-    for f in ("TVLives.txt",):
+    for f in ("TVLives.txt", "BiliLive.txt", "LiveSports.txt"):
         v2 = Path(f[:-4] + "_v2.txt")
         if not v2.exists():
             bad.append("%s 缺失（配置引用的新路径）" % v2)
