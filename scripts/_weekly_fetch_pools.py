@@ -21,13 +21,30 @@ POOLS = [
  'https://iptv.acgomo.top/interface.m3u',
  'https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u',
  'https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV@main/live_platforms.m3u',
+ # 用户 2026-12-14 新增途径（live.zbds.top/tv/iptv4.m3u 已在上方，不重复加）
+ 'https://guovin.github.io/iptv-api/result.m3u',
+ 'https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u',
+ 'https://raw.githubusercontent.com/yy-niuma/live-tv/main/output/all_merged.m3u',
 ]
+
+# raw.githubusercontent.com 在本机直连会被 reset；登记保留用户原 URL，
+# 实际抓取自动切 jsDelivr（ghfast 对 fanmingming 返回 403，故统一用 jsDelivr）
+_RAW_RE = re.compile(
+    r'^https://raw\.githubusercontent\.com/([^/]+)/([^/]+)/(?:refs/heads/)?([^/]+)/(.+)$')
+
+
+def mirror(u):
+    m = _RAW_RE.match(u)
+    if not m:
+        return u  # 已带 ghfast 代理的 URL 不重复处理
+    owner, repo, branch, path = m.groups()
+    return 'https://cdn.jsdelivr.net/gh/%s/%s@%s/%s' % (owner, repo, branch, path)
 
 
 def fetch(u):
     try:
         r = urllib.request.urlopen(
-            urllib.request.Request(u, headers={'User-Agent': UA}), timeout=35)
+            urllib.request.Request(mirror(u), headers={'User-Agent': UA}), timeout=35)
         return u, r.read().decode('utf-8', 'ignore'), None
     except Exception as e:
         return u, '', str(e)[:60]
