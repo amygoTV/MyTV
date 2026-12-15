@@ -26,6 +26,8 @@
     "CCTV15",
     "CCTV16",
     "CCTV17",
+    "CCTV4K",
+    "CCTV8K",
     "CETV1"
   ],
   "paid_order": [],
@@ -69,17 +71,16 @@
       "order": 0,
       "ipv4": [
         "http://124.165.251.82:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://112.27.5.218:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0"
-      ],
+        "http://112.27.5.218:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://112.123.243.37:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0"],
       "ipv6": []
     },
     "CCTV2": {
       "group": "央视频道",
       "order": 1,
       "ipv4": [
-        "http://221.226.51.220:50081/newlive/live/hls/2/live.m3u8",
-        "http://124.165.251.82:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0"
-      ],
+        "http://124.165.251.82:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://112.123.243.37:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0"],
       "ipv6": []
     },
     "CCTV3": {
@@ -188,9 +189,10 @@
       "group": "央视频道",
       "order": 13,
                         "ipv4": [
-                                "http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://192.151.150.154/live/cctv13hd.m3u8"
-      ],
+        "http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://192.151.150.154/live/cctv13hd.m3u8",
+        "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://173.208.234.146/live/cctv13.m3u8"],
       "ipv6": []
     },
     "CCTV14": {
@@ -287,8 +289,7 @@
       "order": 3,
       "ipv4": [
         "http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8"
-      ],
+        "http://192.151.150.154/live/dfwshd.m3u8"],
       "ipv6": []
     },
     "北京卫视": {
@@ -787,11 +788,8 @@
       "order": 5,
       "ipv4": [
         "http://ali-xwl.cztv.com/live/channel08720Plxw.m3u8",
-        "http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8",
-        "http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8?a=1000&amp;d=83b26bacf5397c013aff782b2c4287d0&amp;k=c99bdac76cff6ddc27e750ba689b7d5b&amp;t=1704368408",
         "https://ali-xwl.cztv.com/live/channel08720Pnew.m3u8",
-        "https://ali-xwl.cztv.com/live/channel081080Pnew.m3u8"
-      ],
+        "https://ali-xwl.cztv.com/live/channel081080Pnew.m3u8"],
       "ipv6": []
     },
     "风云足球": {
@@ -844,6 +842,71 @@
       "order": 91,
       "ipv4": [
         "https://event.pull.hebtv.com:443/live/live101.m3u8"
+      ],
+      "ipv6": []
+    },
+    "CCTV4K": {
+      "group": "央视频道",
+      "order": 18,
+      "ipv4": [
+        "http://107.150.60.122/live/cctv4k.m3u8",
+        "http://192.151.150.154/live/cctv4k.m3u8"
+      ],
+      "ipv6": []
+    },
+    "CCTV8K": {
+      "group": "央视频道",
+      "order": 19,
+      "ipv4": [
+        "http://107.150.60.122/live/cctv8k.m3u8",
+        "http://192.151.150.154/live/cctv8k.m3u8"
+      ],
+      "ipv6": []
+    },
+    "农林卫视": {
+      "group": "卫视频道",
+      "order": 92,
+      "ipv4": [
+        "http://175.24.134.198:1234/956904896",
+        "http://116.237.170.51:7788/956904896"
+      ],
+      "ipv6": []
+    },
+    "兵团卫视": {
+      "group": "卫视频道",
+      "order": 93,
+      "ipv4": [
+        "http://175.24.134.198:1234/956923145",
+        "http://116.237.170.51:7788/956923145"
+      ],
+      "ipv6": []
+    },
+    "大湾区卫视": {
+      "group": "卫视频道",
+      "order": 94,
+      "ipv4": [
+        "http://183.11.239.36:808/hls/132/index.m3u8",
+        "http://107.150.60.122/live/nfws.m3u8"
+      ],
+      "ipv6": []
+    },
+    "三沙卫视": {
+      "group": "卫视频道",
+      "order": 95,
+      "ipv4": [
+        "http://183.11.239.36:808/hls/76/index.m3u8",
+        "http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8",
+        "http://116.237.170.51:7788/961023778",
+        "http://114.228.118.207:7788/961023778"
+      ],
+      "ipv6": []
+    },
+    "海峡卫视": {
+      "group": "卫视频道",
+      "order": 96,
+      "ipv4": [
+        "http://175.24.134.198:1234/849119120",
+        "http://116.237.170.51:7788/849119120"
       ],
       "ipv6": []
     }
