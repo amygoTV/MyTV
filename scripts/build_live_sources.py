@@ -53,11 +53,13 @@ UA_PLAYER = 'okHttp/Mursor-1.4.0.0'
 UA_BROWSER = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
               '(KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36')
 
-# ⭐⭐ 直播 vs 回放唯一硬判据 = m3u8 playlist 结构，不是节目内容（2026-12-13 用户纠正）：
-#    直播 = MEDIA-SEQUENCE 序号百万级滚动 + 无 EXT-X-ENDLIST + 2~3 个 6s 切片滑动窗；
-#    VOD/回放 = SEQUENCE:0 + 有 ENDLIST + 巨大完整切片表。
-#    播综艺≠回放；节目时点反常仅对「确定性节目（春晚/贺岁）」成立，常规综艺重播不算。
-#    CI 只做「结构性回放特征」初筛（静态路径 + playlist 文本），抽帧终判仍靠人工。
+# ⭐⭐ 回放判据（2026-12-13 固化；2026-12-15 v1.8.45 用户纠正，详见 docs/直播源巡检规则.md 第十二节）：
+#    结构判据只用于剔除「确定性 VOD」= SEQUENCE:0 + ENDLIST + 巨大完整切片表，
+#    或静态时移路径（/t/YYYY/M/D/、/bs3/video-hls/ 春晚回放）——它不能证明是直播。
+#    ⭐ 回看台（台标对但播旧内容）与真直播结构完全一致（无 ENDLIST、序号百万级、2~3 个 6s 滑窗），
+#       结构上无法区分，必须靠节目时效判：画面内嵌日期≠今天 / 画面时钟回溯 / 多源同画面播旧剧集旧赛事。
+#       "播综艺≠回放" 旧结论已作废（v1.8.45：庆余年第二季/大江大河2/2022 旧赛事均为回看台）。
+#    CI 只做结构性回放特征初筛（静态路径 + playlist 文本），回看台靠抽帧人工终判。
 REPLAY_PATH_RE = re.compile(
     r'(/t/20\d{2}/\d{1,2}/\d{1,2}/|/bs[34]/video-hls/|timeshift|/vod/|/replay/)', re.I)
 REPLAY_ENDLIST_SEQ0 = ('#EXT-X-ENDLIST', '#EXT-X-MEDIA-SEQUENCE:0')

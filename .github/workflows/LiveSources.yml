@@ -10,9 +10,13 @@ name: Live Sources Rebuild
 #   scripts/build_live_sources.py  过滤 + 探测 + 组装
 #   scripts/validate_live_sources.py  格式/广告台名称/黑名单/保底频道/顺序/NewTV 分类校验（失败不提交）
 #
-# ⭐⭐ 直播源筛选硬规则（2026-12-13 固化进 build/validate 脚本，改脚本前先读 .workbuddy/memory/MEMORY.md）：
-#   1. 直播 vs 回放 = m3u8 playlist 结构（SEQUENCE 百万级滚动 + 无 ENDLIST + 2~3 个 6s 切片），
-#      不是节目内容——播综艺≠回放；结构化回放特征（/t/YYYY/M/D/ 时移、/bs3/video-hls/ 春晚回放）直接拒。
+# ⭐⭐ 直播源筛选硬规则（2026-12-13 固化；2026-12-15 v1.8.45 纠正回看判据，
+#     改脚本前先读 .workbuddy/memory/MEMORY.md 与 docs/直播源巡检规则.md 第十二节）：
+#   1. ⭐ 回看台判据 = 节目时效，不是 m3u8 结构（v1.8.45 用户纠正）：回看台同样无 ENDLIST、
+#      MEDIA-SEQUENCE 巨大、2~3 个 6s 切片滑窗，与真直播结构上无法区分；必须看画面内嵌日期≠今天、
+#      时钟回溯、或多源同画面播旧剧集/旧赛事（庆余年/大江大河/2022 旧赛事均为回看台）。
+#      结构判据（/t/YYYY/M/D/ 时移、/bs3/video-hls/ 春晚回放、ENDLIST+SEQUENCE:0）只剔除确定性 VOD，
+#      **不能证明是直播**；"播综艺≠回放" 旧结论已作废。CI 结构初筛只兜底，回看台靠抽帧人工终判。
 #   2. mgtv 拉 playlist 必须浏览器 UA（okhttp/3.15 被 Tengine UA ACL 403），build 按 host 自动切 UA。
 #   3. URL 中文 path percent-encode、query 原样（& 不能编码成 %26，曾误判 29 条）——build safe_url()。
 #   4. 并发探测触发源站限频 → 整批 FAIL 不等于死链：probe_many 对失败项做单线程复核挽回（≤60 条）。

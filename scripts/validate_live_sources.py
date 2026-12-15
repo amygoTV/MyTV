@@ -41,8 +41,10 @@ BLACKLIST_FILE = Path("scripts/ad_blacklist.txt")
 FILES = ("TVLives.txt", "TVLives_v2.txt", "BiliLive.txt", "BiliLive_v2.txt",
          "LiveSports.txt", "LiveSports_v2.txt")
 
-# 构建侧同源规则（2026-12-13 固化到 CI）：结构性回放特征 / 污染 IP / 内网 IPv6。
-# 判据优先级：playlist 结构(ENDLIST/SEQUENCE/切片数) > 确定性节目时点 > 画面内容。
+# 构建侧同源规则（2026-12-13 固化到 CI；2026-12-15 v1.8.45 纠正回看判据）：
+#   结构性回放特征 / 污染 IP / 内网 IPv6。
+#   结构判据(ENDLIST/SEQUENCE:0/静态时移路径)只剔除确定性 VOD，不能证明是直播；
+#   回看台与真直播结构一致，靠节目时效(画面日期/时钟/旧剧集)判，CI 无法自动甄别、交人工抽帧终判。
 REPLAY_PATH_RE = re.compile(
     r"(/t/20\d{2}/\d{1,2}/\d{1,2}/|/bs[34]/video-hls/|timeshift|/vod/|/replay/)", re.I)
 # ⚠️ 不用整 IP 判定：这三 IP 上有人工核验合法保留的源（教育台/港澳台），
