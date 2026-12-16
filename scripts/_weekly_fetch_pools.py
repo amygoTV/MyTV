@@ -25,6 +25,13 @@ POOLS = [
  'https://guovin.github.io/iptv-api/result.m3u',
  'https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u',
  'https://raw.githubusercontent.com/yy-niuma/live-tv/main/output/all_merged.m3u',
+ # 2026-12-16 扩充：GitHub 搜索新发现的中文字段成品源池（活跃聚合仓）
+ 'https://raw.githubusercontent.com/vbskycn/iptv/master/tv/iptv4.m3u',
+ 'https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u',
+ 'https://raw.githubusercontent.com/YanG-1989/m3u/main/Migu.m3u',
+ 'https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/CCTV.m3u',
+ 'https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/CCTV+%E5%8D%AB%E8%A7%86-%E4%B8%8A%E6%B5%B7%E8%81%94%E9%80%9A.m3u',
+ 'https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV.m3u',
 ]
 
 # raw.githubusercontent.com 在本机直连会被 reset；登记保留用户原 URL，
