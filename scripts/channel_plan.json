@@ -289,7 +289,7 @@
       "order": 3,
       "ipv4": [
         "http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://192.151.150.154/live/dfwshd.m3u8"
+        "http://39.165.39.49:19901/tsfile/live/1128_1.m3u8?key=txiptv&playlive=0&authid=0"
       ],
       "ipv6": []
     },
