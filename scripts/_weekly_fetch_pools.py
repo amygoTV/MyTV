@@ -14,11 +14,6 @@ POOLS = [
  'https://raw.githubusercontent.com/CCSH/IPTV/main/live.txt',
  'https://cdn.jsdelivr.net/gh/YueChan/Live@main/IPTV.m3u',
  'https://live.zbds.top/tv/iptv4.m3u',
- 'https://peterhchina.github.io/iptv/bililive.m3u',
- 'https://peterhchina.github.io/iptv/huyayqk.m3u',
- 'https://peterhchina.github.io/iptv/douyuyqk.m3u',
- 'https://peterhchina.github.io/iptv/yylunbo.m3u',
- 'https://iptv.acgomo.top/interface.m3u',
  'https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u',
  'https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV@main/live_platforms.m3u',
  # 用户 2026-12-14 新增途径（live.zbds.top/tv/iptv4.m3u 已在上方，不重复加）
