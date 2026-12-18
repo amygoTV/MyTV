@@ -110,8 +110,8 @@ http://120.238.84.45:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&authid=0
 http://112.27.5.218:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
 http://120.198.84.146:9901/tsfile/live/1061_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="卫视",广东卫视
-http://120.238.84.45:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 http://112.27.5.218:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
+http://120.238.84.45:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=1&authid=0
 http://173.208.234.146/live/nfws.m3u8
 http://192.151.150.154/live/gdws4k.m3u8
 http://107.150.60.122/live/gdwshd.m3u8
@@ -241,9 +241,9 @@ http://114.228.118.207:7788/961023778
 http://116.237.170.51:7788/849119120
 http://iptv.acgomo.top//relay/fjtv-province-665248523855695872.m3u8
 #EXTINF:-1 group-title="港澳台",凤凰香港
-http://120.238.94.82:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
 http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
 http://45.192.97.170:8880/play/37305.m3u8
+http://120.238.94.82:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="港澳台",凤凰卫视
 http://221.7.175.154:8445/tsfile/live/1020_1.m3u8
 #EXTINF:-1 group-title="港澳台",凤凰资讯
