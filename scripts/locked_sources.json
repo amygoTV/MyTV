@@ -1,0 +1,15 @@
+{
+ "_note": "人工抽帧核验/用户确认的锁定源：巡检脚本(_weekly_patch_plan.py)禁止删除或替换；validate 强制存在。仅经用户明确确认才可修改。",
+ "_reason": "v1.8.52/v1.8.55 踩坑：巡检仅凭分辨率/速度表把 CCTV4K/8K 人工核验源换成彩条测试卡(cctv4ka)，每晚 Action 忠实重建权威表→修好的源被覆盖。",
+ "channels": {
+  "CCTV4K": [
+   "http://8.134.101.151/cctvnews.php?id=cctv4k",
+   "http://104.152.209.49:8181/720p/cctv4k.m3u8"
+ ],
+  "CCTV8K": [
+   "http://104.152.209.49:8181/720p/cctv8k.m3u8",
+   "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k",
+   "http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub"
+ ]
+ }
+}
