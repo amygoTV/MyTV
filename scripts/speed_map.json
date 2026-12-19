@@ -12,10 +12,10 @@
   "ttfb_ms": 501.2
  },
  "http://107.150.60.122/live/ahwshd.m3u8": {
-  "is_m3u8": false,
+  "is_m3u8": true,
   "seg_ttfb_ms": null,
-  "total_ms": 1043.0,
-  "ttfb_ms": 1043.0
+  "total_ms": 970,
+  "ttfb_ms": 970
  },
  "http://107.150.60.122/live/cctv10hd.m3u8": {
   "is_m3u8": false,
@@ -144,10 +144,10 @@
   "ttfb_ms": 1028.9
  },
  "http://107.150.60.122/live/cqwshd.m3u8": {
-  "is_m3u8": false,
+  "is_m3u8": true,
   "seg_ttfb_ms": null,
-  "total_ms": 1067.2,
-  "ttfb_ms": 1067.2
+  "total_ms": 945,
+  "ttfb_ms": 945
  },
  "http://107.150.60.122/live/dfwshd.m3u8": {
   "is_m3u8": false,
@@ -162,10 +162,10 @@
   "ttfb_ms": 1096.4
  },
  "http://107.150.60.122/live/gdwshd.m3u8": {
-  "is_m3u8": false,
+  "is_m3u8": true,
   "seg_ttfb_ms": null,
-  "total_ms": 1164.4,
-  "ttfb_ms": 1164.4
+  "total_ms": 978,
+  "ttfb_ms": 978
  },
  "http://107.150.60.122/live/gswshd.m3u8": {
   "is_m3u8": false,
@@ -2137,12 +2137,6 @@
   "total_ms": 321.4,
   "ttfb_ms": 321.4
  },
- "http://107.150.60.122/live/ahwshd.m3u8": {
-  "is_m3u8": true,
-  "seg_ttfb_ms": null,
-  "total_ms": 970,
-  "ttfb_ms": 970
- },
  "http://173.208.234.146/live/nfws.m3u8": {
   "is_m3u8": true,
   "seg_ttfb_ms": null,
@@ -2154,12 +2148,6 @@
   "seg_ttfb_ms": null,
   "total_ms": 967,
   "ttfb_ms": 967
- },
- "http://107.150.60.122/live/gdwshd.m3u8": {
-  "is_m3u8": true,
-  "seg_ttfb_ms": null,
-  "total_ms": 978,
-  "ttfb_ms": 978
  },
  "http://192.151.150.154/live/gdwshd.m3u8": {
   "is_m3u8": true,
@@ -2178,12 +2166,6 @@
   "seg_ttfb_ms": null,
   "total_ms": 186,
   "ttfb_ms": 186
- },
- "http://107.150.60.122/live/cqwshd.m3u8": {
-  "is_m3u8": true,
-  "seg_ttfb_ms": null,
-  "total_ms": 945,
-  "ttfb_ms": 945
  },
  "http://221.7.49.226:50085/tsfile/live/0017_8.m3u8?key=txiptv&playlive=1&authid=0": {
   "is_m3u8": true,
@@ -2209,12 +2191,6 @@
   "total_ms": 953,
   "ttfb_ms": 953
  },
- "http://107.150.60.122/live/cctv4ka.m3u8": {
-  "is_m3u8": true,
-  "seg_ttfb_ms": null,
-  "total_ms": 996,
-  "ttfb_ms": 996
- },
  "http://173.208.234.146/live/cctv7.m3u8": {
   "is_m3u8": true,
   "seg_ttfb_ms": null,
@@ -2226,5 +2202,35 @@
   "seg_ttfb_ms": null,
   "total_ms": 985,
   "ttfb_ms": 985
+ },
+ "http://8.134.101.151/cctvnews.php?id=cctv4k": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 596,
+  "ttfb_ms": 596
+ },
+ "http://104.152.209.49:8181/720p/cctv4k.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 1704,
+  "ttfb_ms": 1704
+ },
+ "http://104.152.209.49:8181/720p/cctv8k.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 1700,
+  "ttfb_ms": 1700
+ },
+ "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 1512,
+  "ttfb_ms": 1512
+ },
+ "http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 1043,
+  "ttfb_ms": 1043
  }
 }
