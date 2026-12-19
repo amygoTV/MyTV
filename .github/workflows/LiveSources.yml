@@ -9,6 +9,14 @@ name: Live Sources Rebuild
 #   scripts/channel_plan.json      权威频道表（保底频道/顺序/保底源）
 #   scripts/build_live_sources.py  过滤 + 探测 + 组装
 #   scripts/validate_live_sources.py  格式/广告台名称/黑名单/保底频道/顺序/NewTV 分类校验（失败不提交）
+#   scripts/locked_sources.json      人工核验源锁定表（CCTV4K/8K 等）：禁止巡检删除/替换，validate 强制存在
+#
+# ⭐⭐ 锁定源机制（v1.8.55，防「已修好的源被覆盖」）：每晚 Action 只按权威表重建、不改权威表；
+#    v1.8.53 巡检曾仅凭分辨率/速度把 CCTV4K/8K 人工核验源换成彩条测试卡 cctv4ka，之后每晚忠实重建
+#    → 修好的源被覆盖。五道防线：① 判死源头 _weekly_confirm_dead.py 豁免锁定源；② 黑名单源头
+#    _weekly_apply_audit.py 跳过命中锁定源规则；③ 写表门禁 _weekly_patch_plan.py 拒绝删/替换+回滚；
+#    ④ build_live_sources.py 锁定源直通（跳过探测视为存活）；⑤ validate_live_sources.py 权威表/产物
+#    任一缺锁定源即 VALIDATION FAILED 不提交。详见 docs/直播源巡检规则.md 第十三节。
 #
 # ⭐⭐ 直播源筛选硬规则（2026-12-13 固化；2026-12-15 v1.8.45 纠正回看判据，
 #     改脚本前先读 .workbuddy/memory/MEMORY.md 与 docs/直播源巡检规则.md 第十二节）：
@@ -111,7 +119,8 @@ jobs:
           # probe-limit 控制探测总量，避免 CI 上全量(800+)探测超时；权威频道表保底不受影响
           python3 scripts/build_live_sources.py --out-dir . --workers 32 --probe-limit "${{ inputs.probe_limit || '500' }}"
 
-      - name: Validate output (format / ad / must-have / order / NewTV groups)
+      # 含 v1.8.55 锁定源硬校验：权威表/产物任一缺 locked_sources.json 登记的源即失败不提交。
+      - name: Validate output (format / ad / must-have / order / locked / NewTV groups)
         run: python3 scripts/validate_live_sources.py
 
       # ⚠️ 必须在 Commit 之前跑：此时 HEAD 还是「重建前」的版本，
