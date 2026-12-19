@@ -827,7 +827,7 @@
       "order": 18,
       "ipv4": [
         "http://8.134.101.151/cctvnews.php?id=cctv4k",
-        "http://107.150.60.122/live/cctv4ka.m3u8"
+        "http://104.152.209.49:8181/720p/cctv4k.m3u8"
       ],
       "ipv6": []
     },
@@ -835,7 +835,9 @@
       "group": "央视频道",
       "order": 19,
       "ipv4": [
-        "http://104.152.209.49:8181/720p/cctv8k.m3u8"
+        "http://104.152.209.49:8181/720p/cctv8k.m3u8",
+        "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8k",
+        "http://38.75.136.137:98/gslb/dsdqpub/cctv8k.m3u8?auth=testpub"
       ],
       "ipv6": []
     },
