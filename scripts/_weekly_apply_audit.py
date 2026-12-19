@@ -99,15 +99,27 @@ def main():
     print('audited_clean.json: %d 频道 / 新增 %d 条结论' % (len(old), added))
 
     # 2) ad_blacklist.txt —— 追加精确规则（CRLF）
+    # v1.8.56 锁定源保护：任何命中锁定源的黑名单规则一律跳过，
+    # 防止人工核验源被误拉黑后 build 过滤→产物缺源→validate 失败。
+    lock_file = ROOT / 'scripts/locked_sources.json'
+    locked_urls = set()
+    if lock_file.exists():
+        for _urls in json.loads(lock_file.read_text('utf-8')).get('channels', {}).values():
+            locked_urls.update(_urls)
     b = BL.read_bytes().decode('utf-8')
     lines = ['', '# 2026-12-04 每周巡检抽帧终判（ffmpeg -ss 10 + 台标放大读字，逐条精确列出）']
+    n_add = 0
     for comment, pat in BLACK_ADD:
+        if any(__import__('re').search(pat, u) for u in locked_urls):
+            print('  [LOCK] 跳过命中锁定源的黑名单规则: %s' % comment)
+            continue
         lines.append('# ' + comment)
         lines.append(pat)
+        n_add += 1
     block = '\r\n'.join(lines) + '\r\n'
     if '2026-12-04 每周巡检抽帧终判' not in b:
         BL.write_bytes((b.rstrip('\r\n') + '\r\n' + block).encode('utf-8'))
-    print('ad_blacklist.txt: 新增 %d 条精确规则' % len(BLACK_ADD))
+    print('ad_blacklist.txt: 新增 %d 条精确规则' % n_add)
 
 
 if __name__ == '__main__':
