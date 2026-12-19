@@ -161,6 +161,30 @@ def main():
         for name, url in rows:
             flat.setdefault(canon(name), []).append((name, url))
 
+    # v1.8.55 硬校验：人工抽帧核验/用户确认的锁定源必须在权威表和产物中同时存在。
+    # 踩坑：v1.8.53 巡检把 CCTV4K/8K 修好的源换成彩条测试卡，每晚 Action 忠实重建
+    # 权威表 → 修好的源被覆盖回退。此处任一锁定源缺失即 CI 失败，不允许提交。
+    lock_file = Path("scripts/locked_sources.json")
+    if lock_file.exists():
+        locked = json.loads(lock_file.read_text(encoding="utf-8")).get("channels", {})
+        for ch, urls in locked.items():
+            meta = guaranteed.get(ch)
+            if not meta:
+                bad.append("锁定频道 %s 不在权威频道表中" % ch)
+                continue
+            plan_urls = set(meta.get("ipv4", []))
+            for u in urls:
+                if u not in plan_urls:
+                    bad.append("权威表 %s 缺锁定源（被巡检/人工误删）: %s" % (ch, u[:90]))
+                prod_urls = [x[1] for x in flat.get(canon(ch), [])]
+                if u not in prod_urls:
+                    bad.append("产物 %s 缺锁定源（重建被覆盖）: %s" % (ch, u[:90]))
+        if not bad:
+            log("锁定源校验通过：%d 频道 / %d 条全部在位" % (
+                len(locked), sum(len(v) for v in locked.values())))
+    else:
+        warn.append("scripts/locked_sources.json 缺失，锁定源校验未启用")
+
     # 不可变组（央视/卫视）：缺一个即失败；可变组：无资源允许删减，只警告。
     imm_names = set(n for g in frozen.values() for n in g)
     missing_imm = [n for n in imm_names if canon(n) not in flat]
