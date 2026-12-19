@@ -507,12 +507,23 @@ def build_tvlives(plan, special, out_dir, workers, probe_limit, max_per_source, 
     # 已在人工核验阶段确认台标，且 rtp/组播地址逐条 urlopen 必然超时，
     # 不再重复探测（避免 CI 每晚卡死），全部直接视为存活。
     PREVERIFIED_GROUPS = ('体育频道', '少儿动漫')
+    # v1.8.55：锁定源=人工抽帧核验/用户确认过的源，CI 探测偶发 302 落地超时
+    # 不能把它过滤掉（否则修好的源又被"忠实重建"覆盖）。锁定源一律视为存活。
+    lock_file = os.path.join(HERE, 'locked_sources.json')
+    locked_urls = set()
+    if os.path.exists(lock_file):
+        try:
+            with open(lock_file, encoding='utf-8') as f:
+                for urls in json.load(f).get('channels', {}).values():
+                    locked_urls.update(clean_url(u) for u in urls)
+        except Exception:
+            pass
     v4_tasks, v6_map = [], {}
     for name, meta in channels.items():
         if meta.get('group') in PREVERIFIED_GROUPS:
             continue
         for u in meta['ipv4']:
-            if not is_ipv6(u):
+            if not is_ipv6(u) and clean_url(u) not in locked_urls:
                 v4_tasks.append((name, clean_url(u)))
         if meta['ipv6']:
             # v1.6.44：不再截断 IPv6 数量（用户「源的个数不是强制要求」），
@@ -521,6 +532,7 @@ def build_tvlives(plan, special, out_dir, workers, probe_limit, max_per_source, 
     if probe_limit > 0 and len(v4_tasks) > probe_limit:
         v4_tasks = v4_tasks[:probe_limit]
     alive_urls = set(probe_many([u for _, u in v4_tasks], workers, '保底IPv4'))
+    alive_urls.update(locked_urls)  # 锁定源直通：视为存活，避免偶发超时被过滤/沉底
 
     group_items = {g: [] for g in groups_order}
     index = {}
