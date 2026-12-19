@@ -43,8 +43,16 @@ def check(url):
 def main():
     urls = [l.strip() for l in (ROOT / 'scripts/_weekly_urls.txt').read_text('utf-8').splitlines() if l.strip()]
     alive = json.loads((ROOT / 'scripts/_weekly_speed_fresh.json').read_text('utf-8'))
-    dead = [u for u in urls if u not in alive]
-    print('首轮不可达 %d 条，二次复核...' % len(dead), flush=True)
+    # v1.8.56 锁定源保护：人工抽帧核验源永不进判死清单。
+    # 踩坑：v1.8.55 门禁加在 patch_plan，但若判死清单源头就把锁定源写进去，
+    # patch_plan 预检会命中锁定源→直接终止整个巡检。保护必须前移到源头。
+    lock_file = ROOT / 'scripts/locked_sources.json'
+    locked_urls = set()
+    if lock_file.exists():
+        for _urls in json.loads(lock_file.read_text('utf-8')).get('channels', {}).values():
+            locked_urls.update(_urls)
+    dead = [u for u in urls if u not in alive and u not in locked_urls]
+    print('首轮不可达 %d 条（锁定源 %d 条已豁免判死），二次复核...' % (len(dead), len(locked_urls)), flush=True)
     final_dead, rescued = [], []
     with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
         for u, ok, how in ex.map(check, dead):
