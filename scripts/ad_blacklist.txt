@@ -69,7 +69,7 @@ bp-resource-dfl\.bestv\.cn/148/3/video\.m3u8
 bp-resource-dfl\.bestv\.cn/155/3/video\.m3u8
 198\.204\.228\.26/live/dfwshd\.m3u8
 192\.151\.150\.154/live/dfwshd\.m3u8
-63\.141\.230\.178:82/gslb/zbdq5\.m3u8\?id=dfwshd
+# [2026-12-22 v1.8.59] 解禁：63入口(id=dfwshd)连续抽帧3次=东方卫视正常节目(FHD/红D台标/无购物/实时)，v1.6.9 错台系 bestv/107.150 池，本条落地 208.110.86.66 内容已变
 
 # 2026-11-22 Livelist 源逐帧核验（按"台标正确即可加入"标准）：
 # 以下为台标错误/无台标测试卡，保持拉黑：
@@ -446,3 +446,7 @@ txmov2\.a\.kwimgs\.com/upic/
 107\.150\.60\.122/live/cctv4ka\.m3u8
 # [2026-12-22 v1.8.58] CCTV13 源3 ali-m-l cztv lantian/channel21 = 回看台（EXT-X-PROGRAM-DATE-TIME 2023-01-19，画面旧日期），非直播，精确拉黑
 ali-m-l\.cztv\.com/channels/lantian/channel21/1080p\.m3u8
+# [2026-12-22 v1.8.59] 北京卫视源1 = 死源（多次返回"链接请求出错"JSON，非流），精确拉黑
+116\.237\.170\.51:7788/630287636
+# [2026-12-22 v1.8.59] 北京卫视源3 = 纯音频广播（连续3切片仅AAC音轨无视频），精确拉黑
+satellitepull\.cnr\.cn/live/wxbtv/playlist\.m3u8
