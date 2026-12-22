@@ -283,8 +283,9 @@
       "group": "卫视频道",
       "order": 3,
       "ipv4": [
+        "http://39.165.39.49:19901/tsfile/live/1128_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://39.165.39.49:19901/tsfile/live/1128_1.m3u8?key=txiptv&playlive=0&authid=0"
+        "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd"
       ],
       "ipv6": []
     },
@@ -292,9 +293,9 @@
       "group": "卫视频道",
       "order": 4,
       "ipv4": [
-        "http://116.237.170.51:7788/630287636",
         "http://120.198.84.146:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8"
+        "http://198.204.228.26/live/bjwshd.m3u8",
+        "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd"
       ],
       "ipv6": []
     },
