@@ -444,3 +444,5 @@ txmov2\.a\.kwimgs\.com/upic/
 107\.150\.60\.122/live/cctv164k\.m3u8
 # [2026-12-19 v1.8.55] CCTV4K cctv4ka 107 = 抽帧为彩条测试卡/静物摆拍，非正常直播（巡检误补入）
 107\.150\.60\.122/live/cctv4ka\.m3u8
+# [2026-12-22 v1.8.58] CCTV13 源3 ali-m-l cztv lantian/channel21 = 回看台（EXT-X-PROGRAM-DATE-TIME 2023-01-19，画面旧日期），非直播，精确拉黑
+ali-m-l\.cztv\.com/channels/lantian/channel21/1080p\.m3u8
