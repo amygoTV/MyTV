@@ -744,10 +744,10 @@
   "ok": false
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=bjwshd": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": false
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
  },
  "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226959/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EGrVNEZREjuNVKiTJo2mtwg%7EtP4-l0lmSfjwLWEfK_el1vH_mv-s1zo4AQJwdedaVwG9xkuFTDg8J26cwOrNJzn20BErrHdLhuZ9EzLUCD3PMW-OMx4MGteHV2vLeW6BqoY%2CEND": {
   "w": 0,
@@ -3845,12 +3845,6 @@
   "tier": "FHD",
   "ok": true
  },
- "http://satellitepull.cnr.cn/live/wxbtv/playlist.m3u8": {
-  "w": 0,
-  "h": 0,
-  "tier": "UNKNOWN",
-  "ok": true
- },
  "http://8.138.7.223/so/tool/live/20261201111421_00019.m3u8": {
   "w": 720,
   "h": 576,
@@ -4146,6 +4140,30 @@
   "ok": true
  },
  "http://iptv.acgomo.top//relay/ysp-cctv13.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://120.198.84.146:9901/tsfile/live/1063_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://198.204.228.26/live/bjwshd.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://39.165.39.49:19901/tsfile/live/1128_1.m3u8?key=txiptv&playlive=0&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=dfwshd": {
   "w": 1920,
   "h": 1080,
   "tier": "FHD",
