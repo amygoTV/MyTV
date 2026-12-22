@@ -1768,9 +1768,9 @@
  },
  "http://124.165.251.82:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "is_m3u8": true,
-  "seg_ttfb_ms": 95.4,
-  "total_ms": 95.4,
-  "ttfb_ms": 95.4
+  "seg_ttfb_ms": null,
+  "total_ms": 169,
+  "ttfb_ms": 169
  },
  "http://124.165.251.82:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "is_m3u8": true,
@@ -2038,8 +2038,8 @@
  "http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "is_m3u8": true,
   "seg_ttfb_ms": null,
-  "total_ms": 84.8,
-  "ttfb_ms": 84.8
+  "total_ms": 105,
+  "ttfb_ms": 105
  },
  "http://173.208.234.146/live/cctv13.m3u8": {
   "is_m3u8": true,
@@ -2232,5 +2232,17 @@
   "seg_ttfb_ms": null,
   "total_ms": 1043,
   "ttfb_ms": 1043
+ },
+ "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": 102,
+  "total_ms": 102,
+  "ttfb_ms": 102
+ },
+ "http://iptv.acgomo.top//relay/ysp-cctv13.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 1010,
+  "ttfb_ms": 790
  }
 }
