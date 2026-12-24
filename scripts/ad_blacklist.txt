@@ -450,3 +450,5 @@ ali-m-l\.cztv\.com/channels/lantian/channel21/1080p\.m3u8
 116\.237\.170\.51:7788/630287636
 # [2026-12-22 v1.8.59] 北京卫视源3 = 纯音频广播（连续3切片仅AAC音轨无视频），精确拉黑
 satellitepull\.cnr\.cn/live/wxbtv/playlist\.m3u8
+# [2026-12-24 v1.8.60] 北京卫视源2 198.204.228.26/live/bjwshd.m3u8：301 落地 47.97.252.137:81/applive/zmt.m3u8?app=tvzb0004，120秒tile抽帧15/15帧全屏白内障药品购物广告（咨询热线 400-788-3916），无BRTV台标，精确拉黑
+198\.204\.228\.26/live/bjwshd\.m3u8
