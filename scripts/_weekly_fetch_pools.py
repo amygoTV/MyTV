@@ -28,6 +28,17 @@ POOLS = [
  'https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/CCTV.m3u',
  'https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/CCTV+%E5%8D%AB%E8%A7%86-%E4%B8%8A%E6%B5%B7%E8%81%94%E9%80%9A.m3u',
  'https://raw.githubusercontent.com/akiralereal/iptv/main/IPTV.m3u',
+
+ # 2026-12-25 用户指定新增源池仓库（imDazui/best-fan/Supprise0901/hujingguang）
+ 'https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%9B%BD%E5%86%85%E7%94%B5%E8%A7%86%E5%8F%B0202509.m3u',
+ 'https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%9B%BD%E5%86%85%E5%9C%B0%E6%96%B9%E5%8F%B0.m3u',
+ 'https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/1300%E4%B8%AA%E7%9B%B4%E6%92%AD%E6%BA%90%E5%85%A8%E9%83%A8%E6%9C%89%E6%95%88%E3%80%90%E5%85%A8%E9%83%A84k%E8%80%81%E7%94%B5%E8%84%91%E5%88%AB%E7%94%A8%E3%80%91.m3u8',
+ 'https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/GGTV424%E4%B8%AA%E6%BA%90%E5%85%A8%E9%83%A8%E5%8F%AF%E7%94%A8.m3u',
+ 'https://raw.githubusercontent.com/imDazui/Tvlist-awesome-m3u-m3u8/master/m3u/%E5%A4%AE%E8%A7%86%2B%E5%8D%AB%E8%A7%86%2BNewTV%E5%B9%BF%E8%A5%BF%E7%A7%BB%E5%8A%A8%E6%BA%90.m3u',
+ 'https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_all.m3u8',
+ 'https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt',
+ 'https://raw.githubusercontent.com/hujingguang/ChinaIPTV/master/cnTV1_ALL.m3u8',
+ 'https://raw.githubusercontent.com/hujingguang/ChinaIPTV/master/cnTV2_GuoNei.m3u8',
 ]
 
 # raw.githubusercontent.com 在本机直连会被 reset；登记保留用户原 URL，
