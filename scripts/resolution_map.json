@@ -1,4 +1,40 @@
 {
+ "http://116.77.33.98:44330/tsfile/live/1004_1.m3u8?key=txiptv&playlive=0&authid=0": {
+  "w": 1280,
+  "h": 720,
+  "tier": "HD",
+  "ok": true
+ },
+ "http://173.208.212.130:8181/720p/cctv17hd.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://139.155.176.95:1905/849119120": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://112.99.193.34:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 720,
+  "h": 576,
+  "tier": "SD",
+  "ok": true
+ },
+ "http://192.151.150.154/live/snwshd.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "https://tylive.kan0512.com/norecord/csztv4k_fhd.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
  "http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226894/1.m3u8?": {
   "w": 0,
   "h": 0,
