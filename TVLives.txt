@@ -47,11 +47,12 @@ CCTV-14,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476900.
 CCTV-14,http://116.237.170.51:7788/624878440
 CCTV-15,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476901.m3u8
 CCTV-15,http://116.237.170.51:7788/673168223
-CCTV-16,http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-16,http://120.198.86.186:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV-16,http://219.159.91.10:8801/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-16,http://120.198.84.146:9901/tsfile/live/1087_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-17,http://120.238.84.45:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV-17,http://173.208.212.130:8181/1080p/cctv17.m3u8
+CCTV-17,http://173.208.212.130:8181/720p/cctv17hd.m3u8
 CCTV4K,http://8.134.101.151/cctvnews.php?id=cctv4k
 CCTV4K,http://104.152.209.49:8181/720p/cctv4k.m3u8
 CCTV8K,http://104.152.209.49:8181/720p/cctv8k.m3u8
@@ -113,6 +114,7 @@ CETV-1,http://110.72.84.64:808/hls/129/index.m3u8
 辽宁卫视,http://120.238.94.82:9901/tsfile/live/1077_1.m3u8?key=txiptv&playlive=1&authid=0
 辽宁卫视,http://116.237.170.51:7788/630291707
 贵州卫视,http://112.27.5.218:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
+贵州卫视,http://112.99.193.34:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=1&authid=0
 贵州卫视,http://120.238.94.82:9901/tsfile/live/1081_1.m3u8?key=txiptv&playlive=1&authid=0
 黑龙江卫视,http://120.238.84.45:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&authid=0
 黑龙江卫视,http://120.238.94.82:9901/tsfile/live/1075_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -123,6 +125,7 @@ CETV-1,http://110.72.84.64:808/hls/129/index.m3u8
 吉林卫视,http://116.237.170.51:7788/947472500
 陕西卫视,http://112.27.5.218:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
 陕西卫视,http://124.165.251.82:85/tsfile/live/0136_1.m3u8?key=txiptv&playlive=1&authid=0
+陕西卫视,http://192.151.150.154/live/snwshd.m3u8
 重庆卫视,http://107.150.60.122/live/cqwshd.m3u8
 重庆卫视,http://120.238.94.82:9901/tsfile/live/1078_1.m3u8?key=txiptv&playlive=1&authid=0
 重庆卫视,http://120.196.235.42:9901/tsfile/live/1068_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -172,6 +175,7 @@ CETV-1,http://110.72.84.64:808/hls/129/index.m3u8
 延边卫视,http://gmxw.7766.org:808/hls/15/index.m3u8
 苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
 苏州4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
+苏州4K,https://tylive.kan0512.com/norecord/csztv4k_fhd.m3u8
 河北4K,https://event.pull.hebtv.com:443/live/live101.m3u8
 农林卫视,http://116.237.170.51:7788/956904896
 兵团卫视,http://116.237.170.51:7788/956923145
@@ -180,6 +184,7 @@ CETV-1,http://110.72.84.64:808/hls/129/index.m3u8
 三沙卫视,http://221.226.51.220:50081/newlive/live/hls/38/live.m3u8
 三沙卫视,http://116.237.170.51:7788/961023778
 三沙卫视,http://114.228.118.207:7788/961023778
+海峡卫视,http://139.155.176.95:1905/849119120
 海峡卫视,http://116.237.170.51:7788/849119120
 海峡卫视,http://iptv.acgomo.top//relay/fjtv-province-665248523855695872.m3u8
 港澳台,#genre#
@@ -238,6 +243,7 @@ CHC影迷电影,http://124.165.188.116:7788/952383261
 发现之旅,http://gslbmgsplive.miguvideo.com/wd_r3/cnr/faxianzhilv/2000/index.m3u8?msisdn=cefab90145aa5f1acc1a0e758027c366&mdspid=&spid=699004&netType=0&sid=5500212893&pid=2028597139&timestamp=20261213072404&Channel_ID=0116_2600034600-99000-201600010010028&ProgramID=624878970&ParentNodeID=-99&assertID=5500212893&client_ip=39.103.155.149&SecurityKey=20261213072404&promotionId=&mvid=5100001701&mcid=500020&playurlVersion=WX-A1-9.12.1-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&puData=1989c91572dc4b445034bf9c1986c73c&ddCalcu=c139v78ac9l6ca899115c792fdbc443b0454&sv=10004&ct=android
 世界地理,http://111.61.236.247:9081/hls/62/index.m3u8
 体育频道,#genre#
+广东体育,http://116.77.33.98:44330/tsfile/live/1004_1.m3u8?key=txiptv&playlive=0&authid=0
 央视台球,http://173.208.212.130:8181/720p/ystq.m3u8
 劲爆体育,http://112.92.129.96:9898/hls/139/index.m3u8
 劲爆体育,http://120.238.94.82:9901/tsfile/live/1086_1.m3u8
