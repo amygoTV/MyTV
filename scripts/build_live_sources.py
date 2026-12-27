@@ -98,6 +98,12 @@ _TIER_SCORE = {'4K': 4, 'FHD': 3, 'HD': 2, 'SD': 1, 'UNKNOWN': 0}
 # 速度数据来自 scripts/probe_speed.py 的实测（TTFB 首字节时间 + 首个分片首字节），
 # 不靠 URL 字样猜——同一条线路不同时间测出的速度能差好几倍。
 SPEED_MAP_FILE = os.path.join(HERE, 'speed_map.json')
+# v1.8.63：4K 频道信号源登记表。
+# 背景：resolution_map.json 由 probe_resolution.py 按像素分档整体覆盖生成，
+# 只能表达「4K(3840+)/FHD(1920+)/HD/SD」，无法表达「这是 4K 频道的节目源
+# （台标带 4K 角标）但码流被压成 1080p」。用户 2026-12-27 指出东方卫视源3
+# 台标显示 4K 应前置，故独立成表：台标核验通过的 4K 频道源排在该频道最前。
+UHD_MAP_FILE = os.path.join(HERE, 'uhd_channel_map.json')
 # 速度分档：<300ms 很快 / <800ms 较快 / <2000ms 一般 / 之后慢 / 未测
 _SPEED_FAST = 300.0
 _SPEED_MED = 800.0
@@ -120,6 +126,19 @@ def load_speed_map():
         return {}
 
 
+def load_uhd_map():
+    """返回 4K 频道信号源 URL 集合（台标带 4K 角标，码流可能仍是 1080p）。"""
+    try:
+        with open(UHD_MAP_FILE, encoding='utf-8') as f:
+            data = json.load(f)
+    except Exception:
+        return set()
+    urls = set()
+    for lst in (data.get('channels') or {}).values():
+        urls.update(clean_url(u) for u in lst or [])
+    return urls
+
+
 def _speed_score(info):
     """响应速度档位分值（越大越快）。未测速返回 0（沉底但仍在 IPv6 之上）。"""
     if not info:
@@ -136,31 +155,38 @@ def _speed_score(info):
     return 1
 
 
-def sort_by_quality(urls, res_map, speed_map=None):
-    """同一频道内排序：**分辨率 > 同清晰度内响应速度 > IPv6 沉底**（v1.8.10）。
+def sort_by_quality(urls, res_map, speed_map=None, uhd_map=None):
+    """同一频道内排序：**4K 频道信号 > 分辨率 > 同清晰度内响应速度 > IPv6 沉底**（v1.8.63）。
 
     历史：v1.6.37 起按分辨率排（4K>FHD>HD>SD）；v1.6.44 曾把响应速度提到
     第一优先级。v1.7.2 用户明确改为「高清优先、同清晰度看流畅度」，但当时
     只同步了规则文档与巡检提示词，代码未跟上；v1.8.10 把排序键改回分辨率优先，
     使 CI 每日重建与用户规则一致（此前巡检按高清排好后，次日重建会被代码按速度排回去）。
 
+    v1.8.63：新增最高优先级维度 **4K 频道信号**（uhd_map）。台标带「4K」角标的
+    频道源（如东方卫视 4K 频道，码流被压成 1080p）在像素分档里只能算 FHD，
+    会排到普通 FHD 线路之后；用户明确要求这类源前置，故单独提一档。
+
     分档策略（避免毫秒级抖动把顺序冲得忽快忽慢）：
+      0. 4K 频道信号（台标带 4K 角标）—— 最高
       1. 分辨率档位（4K>FHD>HD>SD>UNKNOWN）——高清源永远在前
       2. 同分辨率档内按速度档位（很快/较快/一般/慢/未测）
       3. 同分辨率同速度档保持传入顺序（稳定排序）
     IPv6 无出口环境实测不到速度与分辨率，一律沉底。
     """
     speed_map = speed_map or {}
+    uhd_map = uhd_map or set()
 
     def key(u):
         if is_ipv6(u):
             # IPv6 沉底：分辨率 -1 + 速度 -1，显式标记排在所有 IPv4 之后
-            return (-1, -1, 0)
+            return (-1, -1, 0, 0)
+        uhd = 1 if clean_url(u) in uhd_map else 0
         rs = _TIER_SCORE.get((res_map.get(u) or {}).get('tier', 'UNKNOWN'), 0)
         sp = _speed_score(speed_map.get(u))
-        return (rs, sp, 0)
+        return (uhd, rs, sp, 0)
 
-    # 降序：分辨率档 → 速度档；IPv6 的 -1 保证永远垫底
+    # 降序：4K 频道信号 → 分辨率档 → 速度档；IPv6 的 -1 保证永远垫底
     return sorted(urls, key=key, reverse=True)
 
 # ---------------------------------------------------------------- 上游源
@@ -466,6 +492,7 @@ def build_special_lives(out_dir, workers, probe_limit):
 
     res_map = load_resolution_map()
     speed_map = load_speed_map()
+    uhd_map = load_uhd_map()
     out = {'movie': {}, 'sports': {}}
     for name, urls in movie.items():
         # 线路已在抽帧核验阶段实测可播，且污染源已进黑名单；不再重复探测
@@ -473,7 +500,7 @@ def build_special_lives(out_dir, workers, probe_limit):
         clean = [clean_url(u) for u in urls if not is_blacklisted(u)]
         if not clean:
             continue
-        ordered = sort_by_quality(clean, res_map, speed_map)
+        ordered = sort_by_quality(clean, res_map, speed_map, uhd_map)
         out['movie'].setdefault(name, []).extend(ordered)
     print('  => 影视轮播 %d 频道 / 体育 %d 频道（权威表 %d 频道）' % (
         len(out['movie']), len(out['sports']), len(movie)), flush=True)
@@ -485,6 +512,7 @@ def build_tvlives(plan, special, out_dir, workers, probe_limit, max_per_source, 
     channels = plan['channels']
     res_map = load_resolution_map()
     speed_map = load_speed_map()
+    uhd_map = load_uhd_map()
     print('  分辨率质量表：%d 条实测记录' % len(res_map), flush=True)
     print('  响应速度表：%d 条实测记录' % len(speed_map), flush=True)
 
@@ -550,12 +578,12 @@ def build_tvlives(plan, special, out_dir, workers, probe_limit, max_per_source, 
             # v1.8.10：同一频道的线路可能来自多次 add（保底 + 影视组补充），
             # 合并后必须重新按「分辨率 > 同档速度 > IPv6」整体排序，否则会出现
             # 「高清—标清—高清」的乱序（风云剧场曾因此不满足单调）。
-            item['urls'] = sort_by_quality(item['urls'], res_map, speed_map)
+            item['urls'] = sort_by_quality(item['urls'], res_map, speed_map, uhd_map)
         else:
             index[key] = len(group_items[group])
             group_items[group].append({
                 'name': disp,
-                'urls': sort_by_quality([u for u in urls if u], res_map, speed_map),
+                'urls': sort_by_quality([u for u in urls if u], res_map, speed_map, uhd_map),
                 'order': index[key],
             })
 
@@ -574,7 +602,7 @@ def build_tvlives(plan, special, out_dir, workers, probe_limit, max_per_source, 
                 if not is_blacklisted(u)]
         # v1.8.10：同一频道内线路按「分辨率 > 同档速度 > IPv6 沉底」排序。
         # 频道间顺序由上面的 sorted_channels(channels, plan) 决定，不受影响。
-        urls = sort_by_quality(urls, res_map, speed_map)
+        urls = sort_by_quality(urls, res_map, speed_map, uhd_map)
         add(GROUP_MAP.get(meta['group'], meta['group']), name, urls)
 
     # 4) 公网影视轮播 / 体育（每晚实测）
