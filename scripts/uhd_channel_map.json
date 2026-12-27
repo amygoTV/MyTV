@@ -1,0 +1,11 @@
+{
+ "_note": "4K 频道信号源登记：台标带 4K 角标（4K 频道节目源），但码流为 1080p 承载。排序时优先于普通 FHD 线路。仅经抽帧核验台标后登记。注：bp-resource-dfl.bestv.cn/148/3 虽实测为东方卫视4K台标，但该 URL 历史被拉黑（错台记录），未经用户书面解禁不得登记。",
+ "_reason": "v1.8.63 用户指出东方卫视源3 台标显示 4K 应前置；resolution_map 的 tier 由 probe_resolution.py 覆盖生成（只按像素分档），无法表达「4K 频道信号」，故独立成表。",
+ "channels": {
+  "东方卫视": [
+   "http://107.150.60.122/live/dfws4k.m3u8",
+   "http://45.192.97.170:8880/play/10115.m3u8",
+   "http://38.75.136.137:98/gslb/dsdqbv/dfws4k.m3u8?auth=test20251009"
+  ]
+ }
+}
