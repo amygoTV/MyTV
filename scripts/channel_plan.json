@@ -281,9 +281,12 @@
       "group": "卫视频道",
       "order": 3,
       "ipv4": [
+        "http://45.192.97.170:8880/play/10115.m3u8",
+        "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+        "http://107.150.60.122/live/dfws4k.m3u8",
+        "http://38.75.136.137:98/gslb/dsdqbv/dfws4k.m3u8?auth=test20251009",
         "http://39.165.39.49:19901/tsfile/live/1128_1.m3u8?key=txiptv&playlive=0&authid=0",
-        "http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://107.150.60.122/live/dfws4k.m3u8"
+        "http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0"
       ],
       "ipv6": []
     },
@@ -667,7 +670,8 @@
       "group": "体育频道",
       "order": 0,
       "ipv4": [
-        "http://116.77.33.98:44330/tsfile/live/1004_1.m3u8?key=txiptv&playlive=0&authid=0"
+        "http://183.62.8.58:50085/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://120.238.94.82:9901/tsfile/live/1012_1.m3u8?key=txiptv"
       ],
       "ipv6": []
     },
@@ -675,13 +679,16 @@
       "group": "体育频道",
       "order": 1,
       "ipv4": [
+        "http://183.11.239.36:808/hls/73/index.m3u8"
       ],
       "ipv6": []
     },
     "游戏风云": {
       "group": "体育频道",
       "order": 2,
-      "ipv4": [],
+      "ipv4": [
+        "http://183.11.239.36:808/hls/73/index.m3u8"
+      ],
       "ipv6": []
     },
     "睛彩篮球": {
@@ -729,8 +736,7 @@
       "ipv4": [
         "http://112.27.5.218:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://112.27.5.218:9901/tsfile/live/faacts/1035_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://107.150.60.122/live/btvkk.m3u8",
-        "http://120.198.86.186:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "http://107.150.60.122/live/btvkk.m3u8"
       ],
       "ipv6": []
     },
@@ -747,7 +753,8 @@
       "ipv4": [
         "http://120.196.235.42:9901/tsfile/live/1041_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://120.238.94.82:9901/tsfile/live/1097_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://112.92.129.96:9898/hls/12/index.m3u8"
+        "http://112.92.129.96:9898/hls/12/index.m3u8",
+        "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIAJIA/G_JIAJIA.m3u8"
       ],
       "ipv6": []
     },
@@ -792,6 +799,16 @@
       "ipv4": [
         "http://120.238.94.82:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://112.92.129.96:9898/hls/122/index.m3u8"
+      ],
+      "ipv6": []
+    },
+    "TVBPEARL": {
+      "group": "港澳台频道",
+      "order": 50,
+      "ipv4": [
+        "http://112.92.129.96:9898/hls/110/index.m3u8",
+        "http://120.238.84.45:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://116.77.33.98:44330/tsfile/live/1009_1.m3u8?key=txiptv&playlive=0&authid=0"
       ],
       "ipv6": []
     },
