@@ -1239,10 +1239,10 @@
   "ttfb_ms": 127.1
  },
  "http://61.162.52.6:8088/newlive/live/hls/60/live.m3u8": {
-  "is_m3u8": false,
-  "seg_ttfb_ms": 989.5,
-  "total_ms": 1155.7,
-  "ttfb_ms": 166.2
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 145,
+  "ttfb_ms": 145
  },
  "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=adws": {
   "is_m3u8": false,
@@ -1912,8 +1912,8 @@
  "http://221.7.49.226:50085/tsfile/live/0017_8.m3u8?key=txiptv&playlive=1&authid=0": {
   "is_m3u8": true,
   "seg_ttfb_ms": null,
-  "total_ms": 205,
-  "ttfb_ms": 205
+  "total_ms": 145,
+  "ttfb_ms": 145
  },
  "http://8.134.101.151/cctvnews.php?id=cctv4k": {
   "is_m3u8": true,
@@ -2092,8 +2092,8 @@
  "http://107.150.60.122/live/dfws4k.m3u8": {
   "is_m3u8": true,
   "seg_ttfb_ms": null,
-  "total_ms": 920,
-  "ttfb_ms": 920
+  "total_ms": 479,
+  "ttfb_ms": 479
  },
  "http://120.237.39.10:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&down=1": {
   "is_m3u8": true,
@@ -2128,8 +2128,8 @@
  "http://112.27.5.218:9901/tsfile/live/faacts/1035_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "is_m3u8": true,
   "seg_ttfb_ms": null,
-  "total_ms": 654,
-  "ttfb_ms": 654
+  "total_ms": 89,
+  "ttfb_ms": 89
  },
  "http://107.150.60.122/live/btvkk.m3u8": {
   "is_m3u8": true,
@@ -2140,8 +2140,8 @@
  "http://112.92.129.96:9898/hls/12/index.m3u8": {
   "is_m3u8": true,
   "seg_ttfb_ms": null,
-  "total_ms": 52,
-  "ttfb_ms": 52
+  "total_ms": 51,
+  "ttfb_ms": 51
  },
  "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8": {
   "is_m3u8": true,
@@ -2248,8 +2248,8 @@
  "http://112.99.193.34:9901/tsfile/live/1034_1.m3u8?key=txiptv&playlive=1&authid=0": {
   "is_m3u8": true,
   "seg_ttfb_ms": null,
-  "total_ms": 156,
-  "ttfb_ms": 156
+  "total_ms": 161,
+  "ttfb_ms": 161
  },
  "http://192.151.150.154/live/fyyy.m3u8": {
   "is_m3u8": true,
@@ -2402,10 +2402,10 @@
   "ttfb_ms": 991
  },
  "http://120.198.86.186:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&authid=0": {
-  "is_m3u8": false,
+  "is_m3u8": true,
   "seg_ttfb_ms": null,
-  "total_ms": 62,
-  "ttfb_ms": 62
+  "total_ms": 78,
+  "ttfb_ms": 78
  },
  "http://192.151.150.154/live/chcjt.m3u8": {
   "is_m3u8": true,
@@ -2418,5 +2418,203 @@
   "seg_ttfb_ms": null,
   "total_ms": 949,
   "ttfb_ms": 949
+ },
+ "http://45.192.97.170:8880/play/10115.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 118,
+  "ttfb_ms": 118
+ },
+ "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 210,
+  "ttfb_ms": 210
+ },
+ "http://38.75.136.137:98/gslb/dsdqbv/dfws4k.m3u8?auth=test20251009": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 584,
+  "ttfb_ms": 584
+ },
+ "http://110.53.235.13:19901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 97,
+  "ttfb_ms": 97
+ },
+ "http://218.77.84.102:85/tsfile/live/149/2005_1.m3u8?key=txiptv": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 69,
+  "ttfb_ms": 69
+ },
+ "http://218.77.84.102:85/tsfile/live/148/2004_1.m3u8?key=txiptv": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 84,
+  "ttfb_ms": 84
+ },
+ "http://218.77.84.102:85/tsfile/live/146/2002_1.m3u8?key=txiptv": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 69,
+  "ttfb_ms": 69
+ },
+ "http://110.53.235.13:19901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 94,
+  "ttfb_ms": 94
+ },
+ "http://110.53.235.13:19901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 67,
+  "ttfb_ms": 67
+ },
+ "http://218.77.84.102:85/tsfile/live/147/2003_1.m3u8?key=txiptv": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 96,
+  "ttfb_ms": 96
+ },
+ "http://218.77.84.102:85/tsfile/live/151/2007_1.m3u8?key=txiptv": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 108,
+  "ttfb_ms": 108
+ },
+ "http://183.11.239.36:808/hls/171/index.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 53,
+  "ttfb_ms": 53
+ },
+ "http://dassby.qqff.top:99/live/%E6%A2%A8%E5%9B%AD/index.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 119,
+  "ttfb_ms": 119
+ },
+ "http://112.92.129.96:9898/hls/110/index.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 53,
+  "ttfb_ms": 53
+ },
+ "http://120.238.84.45:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 77,
+  "ttfb_ms": 77
+ },
+ "http://116.77.33.98:44330/tsfile/live/1009_1.m3u8?key=txiptv&playlive=0&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 269,
+  "ttfb_ms": 269
+ },
+ "http://183.62.8.58:50085/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 40,
+  "ttfb_ms": 40
+ },
+ "http://120.238.94.82:9901/tsfile/live/1012_1.m3u8?key=txiptv": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 74,
+  "ttfb_ms": 74
+ },
+ "http://112.27.5.218:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 95,
+  "ttfb_ms": 95
+ },
+ "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIAJIA/G_JIAJIA.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 43,
+  "ttfb_ms": 43
+ },
+ "http://221.7.49.226:50085/tsfile/live/0018_4.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 124,
+  "ttfb_ms": 124
+ },
+ "http://120.76.248.139/live/bfgd/4200000176.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 34,
+  "ttfb_ms": 34
+ },
+ "http://183.11.239.36:808/hls/12/index.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 54,
+  "ttfb_ms": 54
+ },
+ "http://120.76.248.139/live/bfgd/4200000224.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 23,
+  "ttfb_ms": 23
+ },
+ "http://183.11.239.36:808/hls/92/index.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 39,
+  "ttfb_ms": 39
+ },
+ "http://183.11.239.36:808/hls/26/index.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 50,
+  "ttfb_ms": 50
+ },
+ "http://110.53.235.13:10085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 57,
+  "ttfb_ms": 57
+ },
+ "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_FAXIANZL/G_FAXIANZL.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 42,
+  "ttfb_ms": 42
+ },
+ "http://120.238.84.45:9901/tsfile/live/1096_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 67,
+  "ttfb_ms": 67
+ },
+ "http://221.7.49.226:50085/tsfile/live/0017_7.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 110,
+  "ttfb_ms": 110
+ },
+ "http://120.238.84.45:9901/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 86,
+  "ttfb_ms": 86
+ },
+ "http://139.155.176.95:1905/952383261": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 398,
+  "ttfb_ms": 398
+ },
+ "http://183.11.239.36:808/hls/73/index.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 51,
+  "ttfb_ms": 51
  }
 }
