@@ -3824,7 +3824,7 @@
  "http://221.7.49.226:50085/tsfile/live/0017_8.m3u8?key=txiptv&playlive=1&authid=0": {
   "w": 1920,
   "h": 1080,
-  "tier": "HD",
+  "tier": "FHD",
   "ok": true
  },
  "http://8.134.101.151/cctvnews.php?id=cctv4k": {
@@ -4320,6 +4320,204 @@
   "ok": true
  },
  "http://192.151.150.154/live/dsjchd.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://45.192.97.170:8880/play/10115.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://38.75.136.137:98/gslb/dsdqbv/dfws4k.m3u8?auth=test20251009": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://110.53.235.13:19901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://218.77.84.102:85/tsfile/live/149/2005_1.m3u8?key=txiptv": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://218.77.84.102:85/tsfile/live/148/2004_1.m3u8?key=txiptv": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://218.77.84.102:85/tsfile/live/146/2002_1.m3u8?key=txiptv": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://110.53.235.13:19901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://110.53.235.13:19901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://218.77.84.102:85/tsfile/live/147/2003_1.m3u8?key=txiptv": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://218.77.84.102:85/tsfile/live/151/2007_1.m3u8?key=txiptv": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://183.11.239.36:808/hls/171/index.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://dassby.qqff.top:99/live/%E6%A2%A8%E5%9B%AD/index.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://112.92.129.96:9898/hls/110/index.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://120.238.84.45:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://116.77.33.98:44330/tsfile/live/1009_1.m3u8?key=txiptv&playlive=0&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://183.62.8.58:50085/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://120.238.94.82:9901/tsfile/live/1012_1.m3u8?key=txiptv": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://112.27.5.218:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIAJIA/G_JIAJIA.m3u8": {
+  "w": 720,
+  "h": 576,
+  "tier": "SD",
+  "ok": true
+ },
+ "http://221.7.49.226:50085/tsfile/live/0018_4.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://120.76.248.139/live/bfgd/4200000176.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://183.11.239.36:808/hls/12/index.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://120.76.248.139/live/bfgd/4200000224.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://183.11.239.36:808/hls/92/index.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://183.11.239.36:808/hls/26/index.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://110.53.235.13:10085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_FAXIANZL/G_FAXIANZL.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://120.238.84.45:9901/tsfile/live/1096_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://221.7.49.226:50085/tsfile/live/0017_7.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://120.238.84.45:9901/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://139.155.176.95:1905/952383261": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://183.11.239.36:808/hls/73/index.m3u8": {
   "w": 1920,
   "h": 1080,
   "tier": "FHD",
