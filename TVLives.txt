@@ -122,8 +122,8 @@ CETV-1,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-1-HQ/G_CETV-1-HQ.m
 重庆卫视,http://173.208.212.130:8181/1080p/cqwshd.m3u8
 东南卫视,http://iptv.acgomo.top//relay/fjtv-province-665248966136664064.m3u8
 广西卫视,http://120.238.84.45:9901/tsfile/live/1067_1.m3u8?key=txiptv&playlive=1&authid=0
-广西卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708864.m3u8
 广西卫视,http://iptv.acgomo.top//proxy/gxtv-gxws.m3u8
+广西卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708864.m3u8
 广西卫视,http://112.27.5.218:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
 云南卫视,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/708863.m3u8
 云南卫视,http://124.90.45.52:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
@@ -177,9 +177,9 @@ CETV-1,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CETV-1-HQ/G_CETV-1-HQ.m
 海峡卫视,http://107.150.60.122/live/hxws.m3u8
 海峡卫视,http://iptv.acgomo.top//relay/fjtv-province-665248523855695872.m3u8
 港澳台,#genre#
-凤凰香港,http://120.238.94.82:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
 凤凰香港,http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
 凤凰香港,http://45.192.97.170:8880/play/37305.m3u8
+凤凰香港,http://120.238.94.82:9901/tsfile/live/1062_1.m3u8?key=txiptv&playlive=1&authid=0
 凤凰资讯,http://120.234.44.98:18180/TV00000000000000000009@HHZT
 凤凰资讯,http://120.237.39.10:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&down=1
 凤凰资讯,http://183.236.161.115:8960/live1171.m3u8
