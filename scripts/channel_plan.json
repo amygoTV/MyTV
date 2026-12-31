@@ -91,6 +91,7 @@
       "group": "央视频道",
       "order": 2,
       "ipv4": [
+        "http://120.76.248.139/live/bfgd/4200000062.m3u8",
         "http://124.165.251.82:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0"
       ],
       "ipv6": []
@@ -170,6 +171,10 @@
       "group": "央视频道",
       "order": 11,
       "ipv4": [
+        "http://59.172.112.202:8000/hls/11/index.m3u8",
+        "http://58.54.146.106:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://124.228.160.201:9901/tsfile/live/0011_2.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://219.147.245.238:25480/newlive/live/hls/12/live.m3u8",
         "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8"
       ],
       "ipv6": []
@@ -281,10 +286,9 @@
       "group": "卫视频道",
       "order": 3,
       "ipv4": [
-        "http://45.192.97.170:8880/play/10115.m3u8",
-        "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
         "http://107.150.60.122/live/dfws4k.m3u8",
-        "http://38.75.136.137:98/gslb/dsdqbv/dfws4k.m3u8?auth=test20251009",
+        "http://112.123.243.37:50085/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0",
+        "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
         "http://39.165.39.49:19901/tsfile/live/1128_1.m3u8?key=txiptv&playlive=0&authid=0",
         "http://120.238.84.45:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&authid=0"
       ],
@@ -449,6 +453,9 @@
       "group": "卫视频道",
       "order": 20,
       "ipv4": [
+        "http://120.76.248.139/live/bfgd/4200000483.m3u8",
+        "http://61.138.99.166:10080/hls/88/index.m3u8",
+        "http://112.99.193.34:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://iptv.acgomo.top//relay/fjtv-province-665248966136664064.m3u8"
       ],
       "ipv6": []
@@ -855,6 +862,8 @@
       "group": "卫视频道",
       "order": 92,
       "ipv4": [
+        "http://120.76.248.139/live/bfgd/4200000122.m3u8",
+        "http://8.138.7.223/%25E3%2580%2590%25E5%2585%25AC%25E4%25BC%2597%25E5%258F%25B7%25EF%25BC%259A%25E6%25A6%25B4%25E8%258A%2592%25E7%2594%25B5%25E8%25A7%2586%25E3%2580%2591/%25E5%2586%259C%25E6%259E%2597%25E5%258D%25AB%25E8%25A7%2586.m3u8",
         "http://116.237.170.51:7788/956904896"
       ],
       "ipv6": []
@@ -873,6 +882,7 @@
       "group": "卫视频道",
       "order": 94,
       "ipv4": [
+        "http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1",
         "http://107.150.60.122/live/nfws.m3u8"
       ],
       "ipv6": []
