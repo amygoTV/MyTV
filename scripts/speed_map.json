@@ -2616,5 +2616,89 @@
   "seg_ttfb_ms": null,
   "total_ms": 51,
   "ttfb_ms": 51
+ },
+ "http://120.76.248.139/live/bfgd/4200000062.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 72,
+  "ttfb_ms": 72
+ },
+ "http://59.172.112.202:8000/hls/11/index.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 118,
+  "ttfb_ms": 118
+ },
+ "http://58.54.146.106:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 159,
+  "ttfb_ms": 159
+ },
+ "http://124.228.160.201:9901/tsfile/live/0011_2.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 96,
+  "ttfb_ms": 96
+ },
+ "http://219.147.245.238:25480/newlive/live/hls/12/live.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 627,
+  "ttfb_ms": 627
+ },
+ "http://120.76.248.139/live/bfgd/4200000483.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 44,
+  "ttfb_ms": 44
+ },
+ "http://61.138.99.166:10080/hls/88/index.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 109,
+  "ttfb_ms": 109
+ },
+ "http://112.99.193.34:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 590,
+  "ttfb_ms": 590
+ },
+ "http://120.76.248.139/live/bfgd/4200000122.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 40,
+  "ttfb_ms": 40
+ },
+ "http://8.138.7.223/%25E3%2580%2590%25E5%2585%25AC%25E4%25BC%2597%25E5%258F%25B7%25EF%25BC%259A%25E6%25A6%25B4%25E8%258A%2592%25E7%2594%25B5%25E8%25A7%2586%25E3%2580%2591/%25E5%2586%259C%25E6%259E%2597%25E5%258D%25AB%25E8%25A7%2586.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 50,
+  "ttfb_ms": 50
+ },
+ "http://8.138.7.223/so/tool/live/20261205082325_00022.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 40,
+  "ttfb_ms": 40
+ },
+ "http://192.151.150.154/live/chchd.m3u8": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 995,
+  "ttfb_ms": 995
+ },
+ "http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 83,
+  "ttfb_ms": 83
+ },
+ "http://112.123.243.37:50085/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0": {
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 479,
+  "ttfb_ms": 479
  }
 }
