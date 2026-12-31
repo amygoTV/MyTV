@@ -4522,5 +4522,89 @@
   "h": 1080,
   "tier": "FHD",
   "ok": true
+ },
+ "http://120.76.248.139/live/bfgd/4200000062.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://59.172.112.202:8000/hls/11/index.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://58.54.146.106:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://124.228.160.201:9901/tsfile/live/0011_2.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 720,
+  "h": 576,
+  "tier": "SD",
+  "ok": true
+ },
+ "http://219.147.245.238:25480/newlive/live/hls/12/live.m3u8": {
+  "w": 1280,
+  "h": 720,
+  "tier": "HD",
+  "ok": true
+ },
+ "http://120.76.248.139/live/bfgd/4200000483.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://61.138.99.166:10080/hls/88/index.m3u8": {
+  "w": 720,
+  "h": 576,
+  "tier": "SD",
+  "ok": true
+ },
+ "http://112.99.193.34:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0": {
+  "w": 720,
+  "h": 576,
+  "tier": "SD",
+  "ok": true
+ },
+ "http://120.76.248.139/live/bfgd/4200000122.m3u8": {
+  "w": 720,
+  "h": 576,
+  "tier": "SD",
+  "ok": true
+ },
+ "http://8.138.7.223/%25E3%2580%2590%25E5%2585%25AC%25E4%25BC%2597%25E5%258F%25B7%25EF%25BC%259A%25E6%25A6%25B4%25E8%258A%2592%25E7%2594%25B5%25E8%25A7%2586%25E3%2580%2591/%25E5%2586%259C%25E6%259E%2597%25E5%258D%25AB%25E8%25A7%2586.m3u8": {
+  "w": 720,
+  "h": 404,
+  "tier": "SD",
+  "ok": true
+ },
+ "http://8.138.7.223/so/tool/live/20261205082325_00022.m3u8": {
+  "w": 640,
+  "h": 360,
+  "tier": "SD",
+  "ok": true
+ },
+ "http://192.151.150.154/live/chchd.m3u8": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
+ },
+ "http://112.123.243.37:50085/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0": {
+  "w": 1920,
+  "h": 1080,
+  "tier": "FHD",
+  "ok": true
  }
 }
