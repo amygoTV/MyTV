@@ -92,7 +92,8 @@
       "order": 2,
       "ipv4": [
         "http://120.76.248.139/live/bfgd/4200000062.m3u8",
-        "http://124.165.251.82:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "http://124.165.251.82:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://112.123.243.37:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0"
       ],
       "ipv6": []
     },
