@@ -318,10 +318,10 @@
   "ttfb_ms": 1814.2
  },
  "http://112.123.243.37:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0": {
-  "is_m3u8": false,
-  "seg_ttfb_ms": 4130.1,
-  "total_ms": 5943.3,
-  "ttfb_ms": 1813.2
+  "is_m3u8": true,
+  "seg_ttfb_ms": null,
+  "total_ms": 124,
+  "ttfb_ms": 124
  },
  "http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0": {
   "is_m3u8": false,
