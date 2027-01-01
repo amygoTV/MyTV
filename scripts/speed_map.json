@@ -2089,12 +2089,6 @@
   "total_ms": 102,
   "ttfb_ms": 102
  },
- "http://107.150.60.122/live/dfws4k.m3u8": {
-  "is_m3u8": true,
-  "seg_ttfb_ms": null,
-  "total_ms": 479,
-  "ttfb_ms": 479
- },
  "http://120.237.39.10:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&down=1": {
   "is_m3u8": true,
   "seg_ttfb_ms": null,
