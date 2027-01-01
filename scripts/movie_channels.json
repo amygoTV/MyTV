@@ -4,54 +4,40 @@
   "http://120.238.84.45:9901/tsfile/live/1094_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "CHC家庭影院": [
-  "http://192.151.150.154/live/chcjt.m3u8",
   "http://61.162.52.6:8088/newlive/live/hls/60/live.m3u8"
  ],
  "CHC影迷电影": [
-  "http://139.155.176.95:1905/952383261",
-  "http://192.151.150.154/live/chchd.m3u8" ],
+  "http://116.52.173.24:1234/952383261"
+ ],
  "怀旧剧场": [
   "http://111.61.236.247:9081/hls/67/index.m3u8",
-  "http://192.151.150.154/live/hjjc.m3u8",
-  "http://107.150.60.122/live/hjjc.m3u8",
   "http://120.76.248.139/live/bfgd/4200000224.m3u8",
   "http://183.11.239.36:808/hls/92/index.m3u8"
  ],
  "第一剧场": [
-  "http://120.198.84.146:9901/tsfile/live/1076_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "http://221.7.49.226:50085/tsfile/live/0018_4.m3u8?key=txiptv&playlive=1&authid=0"
+  "http://120.198.84.146:9901/tsfile/live/1076_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
- "都市剧场": [
-  "http://192.151.150.154/live/dsjchd.m3u8"
- ],
- "风云剧场": [
-  "http://221.7.49.226:50085/tsfile/live/0017_7.m3u8?key=txiptv&playlive=1&authid=0"
- ],
+ "都市剧场": [],
+ "风云剧场": [],
  "兵器科技": [
-  "http://192.151.150.154/live/gfjs.m3u8",
-  "http://120.238.84.45:9901/tsfile/live/1096_1.m3u8?key=txiptv&playlive=1&authid=0"
+  "http://120.238.84.45:9901/tsfile/live/1096_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "http://107.150.60.122/live/gfjs.m3u8"
  ],
  "女性时尚": [
   "http://120.76.248.139/live/bfgd/4200000176.m3u8",
   "http://183.11.239.36:808/hls/12/index.m3u8"
  ],
- "风云音乐": [
-  "http://221.7.49.226:50085/tsfile/live/0017_8.m3u8?key=txiptv&playlive=1&authid=0",
-  "http://192.151.150.154/live/fyyy.m3u8",
-  "http://173.208.212.130:8181/1080p/fyyy.m3u8"
- ],
+ "风云音乐": [],
  "老故事": [
-  "http://183.11.239.36:808/hls/26/index.m3u8",
-  "http://110.53.235.13:10085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0"
+  "http://110.53.235.13:10085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "http://116.52.173.24:1234/884121956"
  ],
  "发现之旅": [
-  "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_FAXIANZL/G_FAXIANZL.m3u8"
+  "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_FAXIANZL/G_FAXIANZL.m3u8",
+  "http://116.52.173.24:1234/624878970"
  ],
  "世界地理": [
-  "http://111.61.236.247:9081/hls/62/index.m3u8",
-  "http://173.208.212.130:8181/1080p/sjdl.m3u8",
-  "http://192.151.150.154/live/sjdl.m3u8",
-  "http://120.238.84.45:9901/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0"
+  "http://111.61.236.247:9081/hls/62/index.m3u8"
  ],
  "湖南电影": [
   "http://110.53.235.13:19901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0",
@@ -62,19 +48,19 @@
  ],
  "湖南经视": [
   "http://218.77.84.102:85/tsfile/live/146/2002_1.m3u8?key=txiptv",
-  "http://110.53.235.13:19901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0"
+  "http://110.53.235.13:19901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0",
+  "https://p8.vzan.com/slowlive/415983998730568937/live.m3u8"
  ],
  "湖南都市": [
-  "http://110.53.235.13:19901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0",
-  "http://218.77.84.102:85/tsfile/live/147/2003_1.m3u8?key=txiptv"
+  "http://110.53.235.13:19901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0"
  ],
  "湖南娱乐": [
   "http://218.77.84.102:85/tsfile/live/151/2007_1.m3u8?key=txiptv",
-  "http://8.138.7.223/so/tool/live/20261205082325_00022.m3u8" ],
+  "http://8.138.7.223/so/tool/live/20261205082325_00022.m3u8",
+  "http://192.151.150.154/live/hnyl.m3u8"
+ ],
  "金鹰纪实": [
   "http://183.11.239.36:808/hls/171/index.m3u8"
  ],
- "梨园": [
-  "http://dassby.qqff.top:99/live/%E6%A2%A8%E5%9B%AD/index.m3u8"
- ]
+ "梨园": []
 }
