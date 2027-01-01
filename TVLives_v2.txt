@@ -140,7 +140,7 @@ CETV-1,http://39.165.39.49:85/tsfile/live/1090_1.m3u8?key=txiptv&playlive=0&auth
 宁夏卫视,http://111.61.236.247:9081/hls/51/index.m3u8
 甘肃卫视,http://118.193.115.2:9901/tsfile/live/0139_2.m3u8?key=txiptv
 甘肃卫视,https://live.gstv.com.cn/live/oxfhvoy.m3u8
-青海卫视,http://8.138.7.223/so/tool/live/20261205082241_00019.m3u8
+青海卫视,http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/947472506
 西藏卫视,http://live.wjyanghu.com/live/CH1.m3u8
 西藏卫视,http://183.11.239.36:808/hls/64/index.m3u8
 西藏卫视,http://120.196.235.42:9901/tsfile/live/1084_1.m3u8?key=txiptv&playlive=1&authid=0

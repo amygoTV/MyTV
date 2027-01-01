@@ -4403,10 +4403,10 @@
   "tier": "SD",
   "ok": true
  },
- "http://8.138.7.223/so/tool/live/20261205082241_00019.m3u8": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
+ "http://111.230.238.223:1905/u/hukQA3yBfGka2ir5SWppdiN0/947472506": {
+  "w": 854,
+  "h": 480,
+  "tier": "SD",
   "ok": true
  }
 }
