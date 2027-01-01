@@ -3995,12 +3995,6 @@
   "tier": "FHD",
   "ok": true
  },
- "http://107.150.60.122/live/dfws4k.m3u8": {
-  "w": 1920,
-  "h": 1080,
-  "tier": "FHD",
-  "ok": true
- },
  "http://120.237.39.10:9901/tsfile/live/1037_1.m3u8?key=txiptv&playlive=1&down=1": {
   "w": 720,
   "h": 576,
