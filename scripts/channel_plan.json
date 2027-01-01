@@ -287,7 +287,6 @@
       "group": "卫视频道",
       "order": 3,
       "ipv4": [
-        "http://107.150.60.122/live/dfws4k.m3u8",
         "http://112.123.243.37:50085/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0",
         "https://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
         "http://39.165.39.49:19901/tsfile/live/1128_1.m3u8?key=txiptv&playlive=0&authid=0",
